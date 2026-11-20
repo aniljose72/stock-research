@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $46.47 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $31.3B
+- **Current Price**: $45.47 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $30.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $37.57 - $151.00
-- **RSI**: 44.5
-- **SMA20/SMA50**: $55.94 / $61.36
-- **Bollinger Bands**: $45.21 - $66.67 (Width: 38.4%, %B: 0.059)
+- **RSI**: 43.6
+- **SMA20/SMA50**: $55.89 / $61.34
+- **Bollinger Bands**: $44.96 - $66.81 (Width: 39.1%, %B: 0.023)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $45.21 - $66.67 (Width: 38.4%)
-- %B: 0.06 - Near lower band
+- BB: $44.96 - $66.81 (Width: 39.1%)
+- %B: 0.02 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| AST SpaceMobile Just Plunged 44% in a Month as Space Stocks Face a Hard Landing: Could ASTS Stock Re | Neutral | 2026-11-20 14:04 |
+| What Could Send Rocket Lab Stock Higher? | Neutral | 2026-11-20 13:46 |
+| Jim Cramer now sees a buying opportunity in beaten-down space stock | Neutral | 2026-11-20 12:47 |
+| Intuitive Machines vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? | Neutral | 2026-11-20 12:20 |
 | SpaceX Falls 5%, Breaks Below IPO Price as Lenders Reportedly Balk at Musk’s Orbital AI Chip Plans;  | Neutral | 2026-11-20 08:52 |
-| Protolabs Appoints Frank Klein to Board of Directors | Neutral | 2026-11-20 08:00 |
-| Rocket Lab Missed on Q3 Earnings -- and That's Great News | Neutral | 2026-11-20 06:47 |
-| ARK Autonomous Tech & Robotics (ARKQ) Buys $34.6 Million More Tesla on Nov. 18 | Neutral | 2026-11-20 05:04 |
-| SpaceX Holds Its Orbit As Space Stocks Fall Back To Earth — Inside A Rough Week For FLY, ASTS, RKLB  | Neutral | 2026-11-20 00:58 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $46.47 | 100% upside to mean PT $93.15 |
+| Strong Buy | $45.47 | 105% upside to mean PT $93.15 |
 
 > **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
 

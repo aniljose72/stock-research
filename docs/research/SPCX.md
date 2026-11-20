@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $128.62 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1746.8B
-- **P/E Ratio**: 559.22
+- **Current Price**: $128.85 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1750.0B
+- **P/E Ratio**: 560.24
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.4
-- **SMA20/SMA50**: $139.22 / $147.73
-- **Bollinger Bands**: $127.25 - $151.19 (Width: 17.2%, %B: 0.057)
+- **RSI**: 44.6
+- **SMA20/SMA50**: $139.23 / $147.73
+- **Bollinger Bands**: $127.30 - $151.16 (Width: 17.1%, %B: 0.065)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $127.25 - $151.19 (Width: 17.2%)
-- %B: 0.06 - Near lower band
+- RSI 45 - Neutral
+- BB: $127.30 - $151.16 (Width: 17.1%)
+- %B: 0.07 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing | Neutral | 2026-11-20 10:02 |
-| FAA Narrows Cause Of Nationwide Outage, Congress Questions $50 Billion Funding Request | Neutral | 2026-11-20 09:58 |
-| SpaceX Sells $32 Bil Of Debt For AI Chips. But Yields, Orbital Deployment Raise Concerns. | Neutral | 2026-11-20 09:32 |
-| 830: “GTA VI” Sales Soar as Anthropic Shares Tumble Post-IPO | Neutral | 2026-11-20 09:29 |
-| Billionaire Dan Loeb Exited Amazon and Opened $1 Billion in Meta, Nvidia and Microsoft Stakes | Neutral | 2026-11-20 09:28 |
+| Funds With Anthropic Exposure Got Off To a Rough Start. More Trouble May Be on The Way | Neutral | 2026-11-20 13:45 |
+| Ripple’s CEO Says Investors Sold XRP and Bitcoin to Buy Anthropic Shares | Neutral | 2026-11-20 13:01 |
+| Forget SpaceX: This Stock Could Be the Real Winner of the Space Race | Neutral | 2026-11-20 12:50 |
+| Jim Cramer now sees a buying opportunity in beaten-down space stock | Neutral | 2026-11-20 12:47 |
+| Sector Update: Tech Stocks Drop Friday Afternoon | Neutral | 2026-11-20 12:37 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $128.62 | 100% upside to mean PT $257.50 |
+| Strong Buy | $128.85 | 100% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 
