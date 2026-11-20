@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $129.25 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1755.4B
-- **P/E Ratio**: 561.96
+- **Current Price**: $128.62 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1746.8B
+- **P/E Ratio**: 559.22
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.8
-- **SMA20/SMA50**: $139.25 / $147.74
-- **Bollinger Bands**: $127.39 - $151.11 (Width: 17.0%, %B: 0.078)
+- **RSI**: 44.4
+- **SMA20/SMA50**: $139.22 / $147.73
+- **Bollinger Bands**: $127.25 - $151.19 (Width: 17.2%, %B: 0.057)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $127.39 - $151.11 (Width: 17.0%)
-- %B: 0.08 - Near lower band
+- RSI 44 - Neutral
+- BB: $127.25 - $151.19 (Width: 17.2%)
+- %B: 0.06 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Anthropic just went public. Here's what SpaceX and Facebook IPOs tell us about where the stock goes  | Neutral | 2026-11-20 07:54 |
-| ANT Stock Down 20% From Listing Day High: Cathie Wood Says Confidence In Anthropic ‘Has Not Been Sha | Neutral | 2026-11-20 07:43 |
-| Cameron County Rejects SpaceX Data Center Tax Break | Neutral | 2026-11-20 07:05 |
-| Musk Slams Nvidia’s Board for Kicking “Michael Jordan Off Your Team.” Cramer Sees a Fight Over Chip  | Neutral | 2026-11-20 07:05 |
-| ’A generational company’: William Blair starts Anthropic stock at Buy | Neutral | 2026-11-20 07:03 |
+| Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing | Neutral | 2026-11-20 10:02 |
+| FAA Narrows Cause Of Nationwide Outage, Congress Questions $50 Billion Funding Request | Neutral | 2026-11-20 09:58 |
+| SpaceX Sells $32 Bil Of Debt For AI Chips. But Yields, Orbital Deployment Raise Concerns. | Neutral | 2026-11-20 09:32 |
+| 830: “GTA VI” Sales Soar as Anthropic Shares Tumble Post-IPO | Neutral | 2026-11-20 09:29 |
+| Billionaire Dan Loeb Exited Amazon and Opened $1 Billion in Meta, Nvidia and Microsoft Stakes | Neutral | 2026-11-20 09:28 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $129.25 | 99% upside to mean PT $257.50 |
+| Strong Buy | $128.62 | 100% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 
