@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $50.99 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $34.3B
+- **Current Price**: $48.20 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $32.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $37.57 - $151.00
-- **RSI**: 46.2
-- **SMA20/SMA50**: $56.24 / $61.69
-- **Bollinger Bands**: $46.33 - $66.16 (Width: 35.2%, %B: 0.235)
+- **RSI**: 46.0
+- **SMA20/SMA50**: $56.02 / $61.40
+- **Bollinger Bands**: $45.59 - $66.46 (Width: 37.3%, %B: 0.125)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 46 - Neutral
-- BB: $46.33 - $66.16 (Width: 35.2%)
-- %B: 0.23 - Middle range
+- BB: $45.59 - $66.46 (Width: 37.3%)
+- %B: 0.12 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Protolabs Appoints Frank Klein to Board of Directors | Neutral | 2026-11-20 08:00 |
+| Rocket Lab Missed on Q3 Earnings -- and That's Great News | Neutral | 2026-11-20 06:47 |
 | ARK Autonomous Tech & Robotics (ARKQ) Buys $34.6 Million More Tesla on Nov. 18 | Neutral | 2026-11-20 05:04 |
 | SpaceX Holds Its Orbit As Space Stocks Fall Back To Earth — Inside A Rough Week For FLY, ASTS, RKLB  | Neutral | 2026-11-20 00:58 |
 | Rocket Lab (RKLB) Stock Could Be Overvalued On Record Backlog Growth | Neutral | 2026-11-19 12:16 |
-| AST SpaceMobile Is Down 37% in a Month. Can B. Riley’s Upgrade Get ASTS Stock Back to $48? | Neutral | 2026-11-19 11:03 |
-| Jim Cramer Says Rocket Lab Has ‘Gotten Too Cheap’ Just After Its Electron Rocket Hit 100 Launches Fa | Neutral | 2026-11-19 10:34 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $50.99 | 83% upside to mean PT $93.15 |
+| Strong Buy | $48.20 | 93% upside to mean PT $93.15 |
 
 > **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
 
