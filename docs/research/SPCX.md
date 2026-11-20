@@ -1,20 +1,20 @@
 ---
 title: "SPCX (SpaceX) Analysis"
-date: 2026-11-19 13:00:20 UTC-05:00
+date: 2026-11-19 15:30:21 UTC-05:00
 categories: [Research]
 tags: [SPCX, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-19 13:00:20 UTC-05:00 (US Central Time)
+> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $136.35 (2026-11-19 13:00:20 UTC-05:00)
-- **Market Cap**: $1851.8B
-- **P/E Ratio**: 592.83
+- **Current Price**: $138.43 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1880.0B
+- **P/E Ratio**: 601.87
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 51.3
-- **SMA20/SMA50**: $140.06 / $148.14
-- **Bollinger Bands**: $128.54 - $151.58 (Width: 16.4%, %B: 0.339)
+- **RSI**: 53.0
+- **SMA20/SMA50**: $140.16 / $148.18
+- **Bollinger Bands**: $128.75 - $151.58 (Width: 16.3%, %B: 0.424)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -25,27 +25,27 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Analyst Targets
-- **Mean Target**: $257.50 (2026-11-19 13:00:20 UTC-05:00)
+- **Mean Target**: $257.50 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $800.00 / $70.00
 - **Ratings**: Strong Buy: 8, Buy: 24, Hold: 6, Sell: 2, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $128.54 - $151.58 (Width: 16.4%)
-- %B: 0.34 - Middle range
+- RSI 53 - Neutral
+- BB: $128.75 - $151.58 (Width: 16.3%)
+- %B: 0.42 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Ripple CEO Blames Anthropic IPO for Crypto Selloff, Predicts Rally | Neutral | 2026-11-19 13:48 |
-| Billionaire Stanley Druckenmiller Cut TSMC 94% in One Quarter, Leaving Just $14.9 Million | Neutral | 2026-11-19 13:46 |
-| ‘SpaceX Has Gone All In With Nvidia’: Nvidia’s Biggest Customer Is Also Its Biggest Stock Holding at | Neutral | 2026-11-19 13:42 |
-| Anthropic pulled off the biggest IPO ever. What that means, by the numbers | Neutral | 2026-11-19 13:37 |
-| Anthropic vs. SpaceX: How 2026's Two Biggest IPOs Stack Up. | Neutral | 2026-11-19 13:35 |
+| Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Friday; Sandisk, AMD to Decline | Neutral | 2026-11-20 05:32 |
+| Anthropic Stock Falls as Reality Hits Home | Neutral | 2026-11-20 05:21 |
+| iShares A.I. Innovation and Tech Active ETF (BAI) Buys $14.3 Million More AMD on Nov. 18 | Neutral | 2026-11-20 05:04 |
+| ARK Autonomous Tech & Robotics (ARKQ) Buys $34.6 Million More Tesla on Nov. 18 | Neutral | 2026-11-20 05:04 |
+| Tesla Stock Gets An HSBC Upgrade — But Analyst Says Strategic Logic Of TSLA-SPCX Merger Is ‘Limited’ | Neutral | 2026-11-20 05:02 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $136.35 | 89% upside to mean PT $257.50 |
+| Strong Buy | $138.43 | 86% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 

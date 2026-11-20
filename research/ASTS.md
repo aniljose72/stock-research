@@ -1,20 +1,20 @@
 ---
 title: "ASTS (AST SpaceMobile) Analysis"
-date: 2026-11-19 13:00:20 UTC-05:00
+date: 2026-11-19 15:30:21 UTC-05:00
 categories: [Research]
 tags: [ASTS, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-19 13:00:20 UTC-05:00 (US Central Time)
+> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $25.50 (2026-11-19 13:00:20 UTC-05:00)
+- **Current Price**: $25.55 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $10.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $25.16 - $133.86
-- **RSI**: 28.7
+- **RSI**: 28.8
 - **SMA20/SMA50**: $35.03 / $46.83
-- **Bollinger Bands**: $24.05 - $46.01 (Width: 62.7%, %B: 0.066)
+- **Bollinger Bands**: $24.06 - $46.01 (Width: 62.6%, %B: 0.068)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -25,15 +25,15 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Analyst Targets
-- **Mean Target**: $63.35 (2026-11-19 13:00:20 UTC-05:00)
+- **Mean Target**: $63.35 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $108.00 / $39.00
-- **Ratings**: Strong Buy: 1, Buy: 4, Hold: 6, Sell: 1, Strong Sell: 1
+- **Ratings**: Strong Buy: 1, Buy: 5, Hold: 5, Sell: 1, Strong Sell: 1
 
 ---
 
 ## Technical Notes
 - RSI 29 - Oversold
-- BB: $24.05 - $46.01 (Width: 62.7%)
+- BB: $24.06 - $46.01 (Width: 62.6%)
 - %B: 0.07 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Stock Climbs After B. Riley Upgrade, Analyst Says Rocket Risk Is Priced In | Neutral | 2026-11-19 03:21 |
-| AST SpaceMobile: The Market May Have Gone Too Far | Neutral | 2026-11-19 03:13 |
-| 11 Communication Services Stocks Moving In Thursday's Pre-Market Session | Neutral | 2026-11-19 02:05 |
-| ASTS Stock Jumps Overnight Despite New Shares For Engines And Spectrum — Bulls Cheer ULA’s Amazon La | Neutral | 2026-11-18 23:57 |
-| AST SpaceMobile Sinks 8% as New Offering Filing Revives Dilution Fears | Neutral | 2026-11-18 15:42 |
+| AST SpaceMobile Is Down 37% in a Month. Can B. Riley’s Upgrade Get ASTS Stock Back to $48? | Neutral | 2026-11-19 11:03 |
+| Why AST SpaceMobile Stock Just Popped | Neutral | 2026-11-19 10:36 |
+| AST SpaceMobile Rises 5% as B. Riley Upgrades, Says Launch and Funding Risks Are “Already Priced In” | Neutral | 2026-11-19 10:16 |
+| ASTS Stock Gets A Breather After Relentless Sell-Off: B. Riley Says Launch Delays, Funding Risks Are | Neutral | 2026-11-19 08:50 |
+| Musk: SpaceX Has a “Monopoly” in Space. That’s Bad News for Amazon’s Leo. But Also Bad for SpaceX | Neutral | 2026-11-19 08:50 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $25.50 | 148% upside to mean PT $63.35 |
+| Strong Buy | $25.55 | 148% upside to mean PT $63.35 |
 
 > **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
 
