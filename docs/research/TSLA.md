@@ -1,56 +1,67 @@
 ---
 title: "TSLA (Tesla) Analysis"
-date: 2026-11-07 16:52:22 UTC-05:00
+date: 2026-11-19 15:30:21 UTC-05:00
 categories: [Research]
 tags: [TSLA, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-07 16:52:22 UTC-05:00 (US Central Time)
+> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $N/A (2026-11-07 16:52:22 UTC-05:00)
-- **Market Cap**: $N/AB
-- **P/E Ratio**: N/A
-- **52-Week Range**: $N/A - $N/A
-- **RSI**: N/A
-- **SMA20/SMA50**: $N/A / $N/A
-- **Bollinger Bands**: $N/A - $N/A (Width: N/A%, %B: N/A)
+- **Current Price**: $345.82 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1366.9B
+- **P/E Ratio**: 380.02
+- **52-Week Range**: $297.38 - $498.83
+- **RSI**: 33.3
+- **SMA20/SMA50**: $384.80 / $375.64
+- **Bollinger Bands**: $348.02 - $421.57 (Width: 19.1%, %B: -0.030)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mixed analyst sentiment
+- **Consensus**: Mean PT: $417.53; Median PT: $436.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $N/A (2026-11-07 16:52:22 UTC-05:00)
-- **High/Low**: $N/A / $N/A
-- **Ratings**: Strong Buy: 0, Buy: 0, Hold: 0, Sell: 0, Strong Sell: 0
+- **Mean Target**: $417.53 (2026-11-19 15:30:21 UTC-05:00)
+- **High/Low**: $600.00 / $128.11
+- **Ratings**: Strong Buy: 5, Buy: 15, Hold: 23, Sell: 1, Strong Sell: 0
 
 ---
 
 ## Technical Notes
+- RSI 33 - Neutral
+- BB: $348.02 - $421.57 (Width: 19.1%)
+- %B: -0.03 - Near lower band
+- SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-|  | Neutral | Recent |
+| J.P. Morgan Says Tesla’s Robotaxi Fleet Could Match Waymo’s Miles by Late 2027 With 18,000 Cars. The | Neutral | 2026-11-22 07:32 |
+| ‘I Feel Pretty Foolish’: Elon Musk Wishes He Could ‘Rewind’ the Clock After $500 Million Bet on Repu | Neutral | 2026-11-22 06:30 |
+| Not Lucid. Not Ford. The EV Stock Most Likely to Catch Every Refunded Cybertruck Buyer. | Neutral | 2026-11-22 06:27 |
+| Elon Musk's Tesla and SpaceX Each Formed a Special Committee to Explore a Merger as His AI Spending  | Neutral | 2026-11-22 04:20 |
+| Jason Calacanis Will “Catch Every Knife” With SpaceX, Tesla and Google. Only Some Are Cheap | Neutral | 2026-11-22 04:03 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
+| DEFA14A | 2026-11-20 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926130698/tm267596d16_defa14a.htm) |
+| DEFA14A | 2026-11-19 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926130227/tm267596d15_defa14a.htm) |
+| DEFA14A | 2026-11-18 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926129807/tm267596d14_defa14a.htm) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Research Needed | TBD | Insufficient data for recommendation |
+| Strong Buy | $345.82 | 21% upside to mean PT $417.53 |
 
-> **Consensus**: Mixed analyst sentiment
+> **Consensus**: Mean PT: $417.53; Median PT: $436.00; Analysts leaning bullish
 
 ---
 
@@ -58,7 +69,7 @@ tags: [TSLA, Finance, Analysis]
 
 | Horizon | Conviction | Max Position | Key Risk |
 |---------|------------|--------------|----------|
-| 3-12 months | Low | 2-5% | Monitor news flow and technical levels |
+| 3-12 months | Medium | 2-5% | Monitor news flow and technical levels |
 
 ---
 

@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $22.84 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $9.2B
+- **Current Price**: $23.27 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $9.3B
 - **P/E Ratio**: N/A
-- **52-Week Range**: $22.80 - $133.86
-- **RSI**: 30.4
-- **SMA20/SMA50**: $34.19 / $46.09
-- **Bollinger Bands**: $22.19 - $46.18 (Width: 70.2%, %B: 0.027)
+- **52-Week Range**: $22.72 - $133.86
+- **RSI**: 30.8
+- **SMA20/SMA50**: $34.21 / $46.10
+- **Bollinger Bands**: $22.30 - $46.12 (Width: 69.7%, %B: 0.041)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 30 - Neutral
-- BB: $22.19 - $46.18 (Width: 70.2%)
-- %B: 0.03 - Near lower band
+- RSI 31 - Neutral
+- BB: $22.30 - $46.12 (Width: 69.7%)
+- %B: 0.04 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| BUZZ Investing: AI Reassessment Drives Tech Rotation, BUZZ Index Declines | Neutral | 2026-11-20 04:03 |
-| DRNZ Vs. JEDI: The Pure Drone Play Is Still The Buy | Neutral | 2026-11-20 03:00 |
-| AST SpaceMobile Is Down 37% in a Month. Can B. Riley’s Upgrade Get ASTS Stock Back to $48? | Neutral | 2026-11-19 11:03 |
-| Why AST SpaceMobile Stock Just Popped | Neutral | 2026-11-19 10:36 |
-| AST SpaceMobile Rises 5% as B. Riley Upgrades, Says Launch and Funding Risks Are “Already Priced In” | Neutral | 2026-11-19 10:16 |
+| Musk Says AT&T and Verizon May “Lose Some Revenue” as Starlink’s Phone Service Gets 40x the Bandwidt | Neutral | 2026-11-21 11:20 |
+| Musk Says Starlink “Started With a Speech in Seattle.” Eleven Years Later, It Has 13.6 Million Users | Neutral | 2026-11-21 07:20 |
+| Dell, HP Earnings In Focus In A Muted Week For Markets | Neutral | 2026-11-21 05:00 |
+| Could AST SpaceMobile Actually Climb 106%? Or Is B. Riley Totally Wrong? | Neutral | 2026-11-21 00:55 |
+| AST SpaceMobile: Launch Issues, But Most Likely Delays Rather Than Complete Breakdowns | Neutral | 2026-11-20 23:49 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $22.84 | 177% upside to mean PT $63.35 |
+| Strong Buy | $23.27 | 172% upside to mean PT $63.35 |
 
 > **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
 

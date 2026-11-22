@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $45.47 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $45.42 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $30.6B
 - **P/E Ratio**: N/A
-- **52-Week Range**: $37.57 - $151.00
+- **52-Week Range**: $39.30 - $151.00
 - **RSI**: 43.6
 - **SMA20/SMA50**: $55.89 / $61.34
-- **Bollinger Bands**: $44.96 - $66.81 (Width: 39.1%, %B: 0.023)
+- **Bollinger Bands**: $44.95 - $66.82 (Width: 39.1%, %B: 0.021)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $44.96 - $66.81 (Width: 39.1%)
+- BB: $44.95 - $66.82 (Width: 39.1%)
 - %B: 0.02 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| If You’d Invested $10,000 in Rocket Lab 5 Years Ago, Here’s How Much You’d Have Today -- Even After  | Neutral | 2026-11-21 15:43 |
+| Could AST SpaceMobile Actually Climb 106%? Or Is B. Riley Totally Wrong? | Neutral | 2026-11-21 00:55 |
+| What Does Rocket Lab (RKLB) Achieving A Mars Burn Milestone Mean Now? | Neutral | 2026-11-20 19:13 |
+| Prediction: Rocket Lab Will Triple Its Revenue by 2028. Here’s What That Would Mean for the Stock. | Neutral | 2026-11-20 17:50 |
 | AST SpaceMobile Just Plunged 44% in a Month as Space Stocks Face a Hard Landing: Could ASTS Stock Re | Neutral | 2026-11-20 14:04 |
-| What Could Send Rocket Lab Stock Higher? | Neutral | 2026-11-20 13:46 |
-| Jim Cramer now sees a buying opportunity in beaten-down space stock | Neutral | 2026-11-20 12:47 |
-| Intuitive Machines vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? | Neutral | 2026-11-20 12:20 |
-| SpaceX Falls 5%, Breaks Below IPO Price as Lenders Reportedly Balk at Musk’s Orbital AI Chip Plans;  | Neutral | 2026-11-20 08:52 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $45.47 | 105% upside to mean PT $93.15 |
+| Strong Buy | $45.42 | 105% upside to mean PT $93.15 |
 
 > **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
 

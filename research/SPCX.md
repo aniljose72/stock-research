@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $128.85 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1750.0B
-- **P/E Ratio**: 560.24
+- **Current Price**: $127.79 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1735.5B
+- **P/E Ratio**: 555.61
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.6
-- **SMA20/SMA50**: $139.23 / $147.73
-- **Bollinger Bands**: $127.30 - $151.16 (Width: 17.1%, %B: 0.065)
+- **RSI**: 43.9
+- **SMA20/SMA50**: $139.18 / $147.71
+- **Bollinger Bands**: $127.05 - $151.31 (Width: 17.4%, %B: 0.031)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $127.30 - $151.16 (Width: 17.1%)
-- %B: 0.07 - Near lower band
+- RSI 44 - Neutral
+- BB: $127.05 - $151.31 (Width: 17.4%)
+- %B: 0.03 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Funds With Anthropic Exposure Got Off To a Rough Start. More Trouble May Be on The Way | Neutral | 2026-11-20 13:45 |
-| Ripple’s CEO Says Investors Sold XRP and Bitcoin to Buy Anthropic Shares | Neutral | 2026-11-20 13:01 |
-| Forget SpaceX: This Stock Could Be the Real Winner of the Space Race | Neutral | 2026-11-20 12:50 |
-| Jim Cramer now sees a buying opportunity in beaten-down space stock | Neutral | 2026-11-20 12:47 |
-| Sector Update: Tech Stocks Drop Friday Afternoon | Neutral | 2026-11-20 12:37 |
+| ‘I Feel Pretty Foolish’: Elon Musk Wishes He Could ‘Rewind’ the Clock After $500 Million Bet on Repu | Neutral | 2026-11-22 06:30 |
+| Elon Musk’s SpaceX is betting $74 billion on AI data centers. Texas and Arizona want to know who pay | Neutral | 2026-11-22 05:25 |
+| SpaceX Orders “100 GW/Year” of Solar Equipment. Musk’s Math Puts That at $1 Trillion a Year | Neutral | 2026-11-22 05:12 |
+| From Anthropic to Nvidia, Wall Street just had a bizarre, wild week | Neutral | 2026-11-22 05:00 |
+| Elon Musk's Tesla and SpaceX Each Formed a Special Committee to Explore a Merger as His AI Spending  | Neutral | 2026-11-22 04:20 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $128.85 | 100% upside to mean PT $257.50 |
+| Strong Buy | $127.79 | 101% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 
