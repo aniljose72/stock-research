@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $127.79 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1735.5B
-- **P/E Ratio**: 555.61
+- **Current Price**: $139.37 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1892.8B
+- **P/E Ratio**: 605.96
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.9
-- **SMA20/SMA50**: $139.18 / $147.71
-- **Bollinger Bands**: $127.05 - $151.31 (Width: 17.4%, %B: 0.031)
+- **RSI**: 48.7
+- **SMA20/SMA50**: $138.80 / $147.54
+- **Bollinger Bands**: $127.22 - $150.38 (Width: 16.7%, %B: 0.525)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $127.05 - $151.31 (Width: 17.4%)
-- %B: 0.03 - Near lower band
+- RSI 49 - Neutral
+- BB: $127.22 - $150.38 (Width: 16.7%)
+- %B: 0.53 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Trump's Portfolio Discloses Up to $148 Million in September Trading | Neutral | 2026-11-23 05:41 |
-| SpaceX Shares Slip as It Sells $32 Billion of AI Chip Debt | Neutral | 2026-11-23 05:23 |
-| Alphabet Trades at “Just 18 Times Forward Earnings.” Its SpaceX and Anthropic Stakes Top $200 Billio | Neutral | 2026-11-23 05:05 |
-| What ARK Autonomous Technology & Robotics ETF (ARKQ) Bought: Tesla Leads on Thursday | Neutral | 2026-11-23 05:04 |
-| Musk: Starship’s Fuel Bill Will Drop “Below $500k” a Flight, With Payload Over 200 Tons | Neutral | 2026-11-23 05:04 |
+| Space Stocks Soar. They Have a Long Way to Go. | Neutral | 2026-11-23 07:42 |
+| Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought | Neutral | 2026-11-23 07:29 |
+| Jefferies initiates SpaceX at Buy, sees "rare combination" to gain AI share | Neutral | 2026-11-23 07:28 |
+| Tesla Bulls Banking on SpaceX “Don’t Get the Dilution Math,” Says Gary Black. Tesla Trades at 3.4x S | Neutral | 2026-11-23 07:20 |
+| SpaceX Fell Below Its IPO Price. Gene Munster Says It Trades at “10 Times Revenue” Growing 270% | Neutral | 2026-11-23 07:20 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $127.79 | 101% upside to mean PT $257.50 |
+| Strong Buy | $139.37 | 85% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 
