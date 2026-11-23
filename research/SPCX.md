@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| ‘I Feel Pretty Foolish’: Elon Musk Wishes He Could ‘Rewind’ the Clock After $500 Million Bet on Repu | Neutral | 2026-11-22 06:30 |
-| Elon Musk’s SpaceX is betting $74 billion on AI data centers. Texas and Arizona want to know who pay | Neutral | 2026-11-22 05:25 |
-| SpaceX Orders “100 GW/Year” of Solar Equipment. Musk’s Math Puts That at $1 Trillion a Year | Neutral | 2026-11-22 05:12 |
-| From Anthropic to Nvidia, Wall Street just had a bizarre, wild week | Neutral | 2026-11-22 05:00 |
-| Elon Musk's Tesla and SpaceX Each Formed a Special Committee to Explore a Merger as His AI Spending  | Neutral | 2026-11-22 04:20 |
+| Trump's Portfolio Discloses Up to $148 Million in September Trading | Neutral | 2026-11-23 05:41 |
+| SpaceX Shares Slip as It Sells $32 Billion of AI Chip Debt | Neutral | 2026-11-23 05:23 |
+| Alphabet Trades at “Just 18 Times Forward Earnings.” Its SpaceX and Anthropic Stakes Top $200 Billio | Neutral | 2026-11-23 05:05 |
+| What ARK Autonomous Technology & Robotics ETF (ARKQ) Bought: Tesla Leads on Thursday | Neutral | 2026-11-23 05:04 |
+| Musk: Starship’s Fuel Bill Will Drop “Below $500k” a Flight, With Payload Over 200 Tons | Neutral | 2026-11-23 05:04 |
 
 ## Recent SEC Filings
 

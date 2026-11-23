@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Musk Hails a “32 Hour Launch Pad Recycle” as SpaceX Sets Its Fastest Same-Pad Turnaround | Neutral | 2026-11-22 22:52 |
+| Cathie Wood Just Bought $22 Million of SpaceX Across 2 ARK Funds | Neutral | 2026-11-22 13:35 |
+| Citi Says SpaceX’s Launch Lead Is “Increasingly Becoming a 20 Year Advantage.” Starlink Is Where It  | Neutral | 2026-11-22 09:45 |
 | Musk Says AT&T and Verizon May “Lose Some Revenue” as Starlink’s Phone Service Gets 40x the Bandwidt | Neutral | 2026-11-21 11:20 |
 | Musk Says Starlink “Started With a Speech in Seattle.” Eleven Years Later, It Has 13.6 Million Users | Neutral | 2026-11-21 07:20 |
-| Dell, HP Earnings In Focus In A Muted Week For Markets | Neutral | 2026-11-21 05:00 |
-| Could AST SpaceMobile Actually Climb 106%? Or Is B. Riley Totally Wrong? | Neutral | 2026-11-21 00:55 |
-| AST SpaceMobile: Launch Issues, But Most Likely Delays Rather Than Complete Breakdowns | Neutral | 2026-11-20 23:49 |
 
 ## Recent SEC Filings
 
