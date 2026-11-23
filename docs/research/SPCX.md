@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $135.98 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1846.8B
-- **P/E Ratio**: 591.22
+- **Current Price**: $133.76 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1816.6B
+- **P/E Ratio**: 581.57
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 46.4
-- **SMA20/SMA50**: $138.63 / $147.47
-- **Bollinger Bands**: $126.99 - $150.27 (Width: 16.8%, %B: 0.386)
+- **RSI**: 44.7
+- **SMA20/SMA50**: $138.52 / $147.42
+- **Bollinger Bands**: $126.73 - $150.31 (Width: 17.0%, %B: 0.298)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $126.99 - $150.27 (Width: 16.8%)
-- %B: 0.39 - Middle range
+- RSI 45 - Neutral
+- BB: $126.73 - $150.31 (Width: 17.0%)
+- %B: 0.30 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Rallies 11% After Its Worst Week Ever as CFO Eyes Higher Electron Prices; AST SpaceMobile | Neutral | 2026-11-23 09:58 |
-| Cathie Wood Sells a High-Profile AI Stock to Bet on a New Favorite | Neutral | 2026-11-23 09:49 |
-| SpaceX Could Hit Microsoft-Scale Revenue in 2027—Then the Math and Mechanics Get Murky | Neutral | 2026-11-23 09:45 |
-| Anthropic's IPO Came With Demands That Caught Wall Street Off Guard | Neutral | 2026-11-23 09:39 |
-| SpaceX Soars 9% as Jefferies Initiates at Buy With $210 Target, Calls Its Engineering “Exceptional” | Neutral | 2026-11-23 09:33 |
+| Why Tesla Stock Stepped on the Gas Today | Neutral | 2026-11-23 13:48 |
+| Warning for SpaceX: Europe’s “Move Away From Starlink Has Already Begun,” Says Anne Applebaum | Neutral | 2026-11-23 13:24 |
+| Want to Invest in Starlink but Think SpaceX Is Too Expensive? This Might Be Another Way to Profit Fr | Neutral | 2026-11-23 13:24 |
+| Jensen Huang's return to Nvidia: Long or short accountability? | Neutral | 2026-11-23 12:59 |
+| Did Anthropic Stock's 9% Slide Make It Cheap? | Neutral | 2026-11-23 12:48 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $135.98 | 89% upside to mean PT $257.50 |
+| Strong Buy | $133.76 | 93% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 

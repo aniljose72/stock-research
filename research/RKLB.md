@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $49.99 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $33.6B
+- **Current Price**: $49.27 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $33.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.30 - $151.00
-- **RSI**: 45.9
-- **SMA20/SMA50**: $55.69 / $61.09
-- **Bollinger Bands**: $44.48 - $66.91 (Width: 40.3%, %B: 0.246)
+- **RSI**: 45.1
+- **SMA20/SMA50**: $55.66 / $61.08
+- **Bollinger Bands**: $44.36 - $66.96 (Width: 40.6%, %B: 0.217)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,9 +32,9 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $44.48 - $66.91 (Width: 40.3%)
-- %B: 0.25 - Middle range
+- RSI 45 - Neutral
+- BB: $44.36 - $66.96 (Width: 40.6%)
+- %B: 0.22 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $49.99 | 86% upside to mean PT $93.15 |
+| Strong Buy | $49.27 | 89% upside to mean PT $93.15 |
 
 > **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
 
