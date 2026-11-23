@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.37 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1892.8B
-- **P/E Ratio**: 605.96
+- **Current Price**: $135.98 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1846.8B
+- **P/E Ratio**: 591.22
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 48.7
-- **SMA20/SMA50**: $138.80 / $147.54
-- **Bollinger Bands**: $127.22 - $150.38 (Width: 16.7%, %B: 0.525)
+- **RSI**: 46.4
+- **SMA20/SMA50**: $138.63 / $147.47
+- **Bollinger Bands**: $126.99 - $150.27 (Width: 16.8%, %B: 0.386)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $127.22 - $150.38 (Width: 16.7%)
-- %B: 0.53 - Middle range
+- RSI 46 - Neutral
+- BB: $126.99 - $150.27 (Width: 16.8%)
+- %B: 0.39 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Space Stocks Soar. They Have a Long Way to Go. | Neutral | 2026-11-23 07:42 |
-| Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought | Neutral | 2026-11-23 07:29 |
-| Jefferies initiates SpaceX at Buy, sees "rare combination" to gain AI share | Neutral | 2026-11-23 07:28 |
-| Tesla Bulls Banking on SpaceX “Don’t Get the Dilution Math,” Says Gary Black. Tesla Trades at 3.4x S | Neutral | 2026-11-23 07:20 |
-| SpaceX Fell Below Its IPO Price. Gene Munster Says It Trades at “10 Times Revenue” Growing 270% | Neutral | 2026-11-23 07:20 |
+| Rocket Lab Rallies 11% After Its Worst Week Ever as CFO Eyes Higher Electron Prices; AST SpaceMobile | Neutral | 2026-11-23 09:58 |
+| Cathie Wood Sells a High-Profile AI Stock to Bet on a New Favorite | Neutral | 2026-11-23 09:49 |
+| SpaceX Could Hit Microsoft-Scale Revenue in 2027—Then the Math and Mechanics Get Murky | Neutral | 2026-11-23 09:45 |
+| Anthropic's IPO Came With Demands That Caught Wall Street Off Guard | Neutral | 2026-11-23 09:39 |
+| SpaceX Soars 9% as Jefferies Initiates at Buy With $210 Target, Calls Its Engineering “Exceptional” | Neutral | 2026-11-23 09:33 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.37 | 85% upside to mean PT $257.50 |
+| Strong Buy | $135.98 | 89% upside to mean PT $257.50 |
 
 > **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
 

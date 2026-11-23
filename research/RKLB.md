@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $50.71 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $34.1B
+- **Current Price**: $49.99 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $33.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.30 - $151.00
-- **RSI**: 46.6
-- **SMA20/SMA50**: $55.73 / $61.11
-- **Bollinger Bands**: $44.58 - $66.88 (Width: 40.0%, %B: 0.275)
+- **RSI**: 45.9
+- **SMA20/SMA50**: $55.69 / $61.09
+- **Bollinger Bands**: $44.48 - $66.91 (Width: 40.3%, %B: 0.246)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 47 - Neutral
-- BB: $44.58 - $66.88 (Width: 40.0%)
-- %B: 0.28 - Middle range
+- RSI 46 - Neutral
+- BB: $44.48 - $66.91 (Width: 40.3%)
+- %B: 0.25 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab Rallies 11% After Its Worst Week Ever as CFO Eyes Higher Electron Prices; AST SpaceMobile | Neutral | 2026-11-23 09:58 |
+| Rocket Lab Soars 10% After Its Worst Week Ever as Space Stocks Rebound | Neutral | 2026-11-23 09:02 |
 | Space Stocks Soar. They Have a Long Way to Go. | Neutral | 2026-11-23 07:42 |
+| Can Rocket Lab's $515 Million Neutron Deals Lift Its Launch Backlog? | Neutral | 2026-11-23 07:31 |
 | Rocket Lab Just Raised Prices on a Rocket It Hasn't Launched Yet. Here's What That Means for SpaceX. | Neutral | 2026-11-23 06:50 |
-| Why Did Rocket Lab Stock Fall Again? | Neutral | 2026-11-23 06:27 |
-| What ARK Autonomous Technology & Robotics ETF (ARKQ) Bought: Tesla Leads on Thursday | Neutral | 2026-11-23 05:04 |
-| Rocket Lab and Nebius Are Each About 66% Below Their Highs. I'd Buy Both and Hold Through 2030. | Neutral | 2026-11-23 03:07 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $50.71 | 84% upside to mean PT $93.15 |
+| Strong Buy | $49.99 | 86% upside to mean PT $93.15 |
 
 > **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
 
