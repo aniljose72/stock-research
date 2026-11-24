@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $133.35 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1811.0B
-- **P/E Ratio**: 579.78
+- **Current Price**: $125.50 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1704.5B
+- **P/E Ratio**: 545.67
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.4
-- **SMA20/SMA50**: $138.50 / $147.42
-- **Bollinger Bands**: $126.67 - $150.33 (Width: 17.1%, %B: 0.282)
+- **RSI**: 42.9
+- **SMA20/SMA50**: $137.35 / $147.06
+- **Bollinger Bands**: $125.17 - $149.53 (Width: 17.7%, %B: 0.014)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $126.67 - $150.33 (Width: 17.1%)
-- %B: 0.28 - Middle range
+- RSI 43 - Neutral
+- BB: $125.17 - $149.53 (Width: 17.7%)
+- %B: 0.01 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Cathie Wood Just Made $74 Million Bet on This Red-Hot Space Stock | Neutral | 2026-11-24 05:57 |
-| SpaceX and Tesla Directors Hold Talks Over Potential US$3.5 Trillion Merger | Neutral | 2026-11-24 05:19 |
-| First Trust Alerian NextGen Infra (FTQI) Buys $22 Million More Walmart on Nov. 20 | Neutral | 2026-11-24 05:03 |
-| ARK Autonomous Tech & Robotics (ARKQ) Buys $214.9 Million More Tesla on Nov. 20 | Neutral | 2026-11-24 05:03 |
-| SpaceX (SPCX) Sees $201.9 Million in Net ETF Buying on Friday | Neutral | 2026-11-24 05:01 |
+| Why Tesla-SpaceX Merger Talks Face ‘More Friction Than People Assume’ | Neutral | 2026-11-24 07:45 |
+| Tesla, SpaceX Reportedly Pick Board Members To Negotiate Elon Musk's Mega Merger | Neutral | 2026-11-24 07:44 |
+| ANT Stock Slips Below IPO Price In Premarket — Canaccord Sees Bigger AI Opportunity, 60% Upside Pote | Neutral | 2026-11-24 06:53 |
+| Elon Musk Reportedly Told Staff SpaceX Is Falling Behind in AI | Neutral | 2026-11-24 06:22 |
+| Musk Targets Starlink in All Tesla Models “Towards the End of Next Year.” China Is the Catch | Neutral | 2026-11-24 06:20 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $133.35 | 92% upside to mean PT $256.25 |
+| Strong Buy | $125.50 | 104% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
