@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $25.36 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $10.2B
+- **Current Price**: $25.67 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $10.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.72 - $133.86
-- **RSI**: 33.3
-- **SMA20/SMA50**: $33.50 / $45.41
-- **Bollinger Bands**: $21.23 - $45.77 (Width: 73.2%, %B: 0.168)
+- **RSI**: 33.9
+- **SMA20/SMA50**: $33.52 / $45.41
+- **Bollinger Bands**: $21.29 - $45.74 (Width: 73.0%, %B: 0.179)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 33 - Neutral
-- BB: $21.23 - $45.77 (Width: 73.2%)
-- %B: 0.17 - Near lower band
+- RSI 34 - Neutral
+- BB: $21.29 - $45.74 (Width: 73.0%)
+- %B: 0.18 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Musk Hails a “32 Hour Launch Pad Recycle” as SpaceX Sets Its Fastest Same-Pad Turnaround | Neutral | 2026-11-22 22:52 |
-| Cathie Wood Just Bought $22 Million of SpaceX Across 2 ARK Funds | Neutral | 2026-11-22 13:35 |
-| Citi Says SpaceX’s Launch Lead Is “Increasingly Becoming a 20 Year Advantage.” Starlink Is Where It  | Neutral | 2026-11-22 09:45 |
-| Musk Says AT&T and Verizon May “Lose Some Revenue” as Starlink’s Phone Service Gets 40x the Bandwidt | Neutral | 2026-11-21 11:20 |
-| Musk Says Starlink “Started With a Speech in Seattle.” Eleven Years Later, It Has 13.6 Million Users | Neutral | 2026-11-21 07:20 |
+| AST SpaceMobile Stock Gets FCC Approval for Direct to Device Service | Neutral | 2026-11-23 18:23 |
+| Starlink’s 40x Upgrade Targets 150Mbps to Phones. AST SpaceMobile Has a Big Problem | Neutral | 2026-11-23 17:35 |
+| BCE Sees Bigger AI Infrastructure Opportunity While Targeting Debt Reduction | Neutral | 2026-11-23 12:12 |
+| Rocket Lab Rallies 11% After Its Worst Week Ever as CFO Eyes Higher Electron Prices; AST SpaceMobile | Neutral | 2026-11-23 09:58 |
+| Rocket Lab Soars 10% After Its Worst Week Ever as Space Stocks Rebound | Neutral | 2026-11-23 09:02 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $25.36 | 150% upside to mean PT $63.35 |
+| Strong Buy | $25.67 | 147% upside to mean PT $63.35 |
 
 > **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
 

@@ -8,44 +8,44 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $49.27 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $33.2B
+- **Current Price**: $49.63 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $33.4B
 - **P/E Ratio**: N/A
-- **52-Week Range**: $39.30 - $151.00
-- **RSI**: 45.1
-- **SMA20/SMA50**: $55.66 / $61.08
-- **Bollinger Bands**: $44.36 - $66.96 (Width: 40.6%, %B: 0.217)
+- **52-Week Range**: $39.98 - $151.00
+- **RSI**: 45.5
+- **SMA20/SMA50**: $55.68 / $61.08
+- **Bollinger Bands**: $44.42 - $66.93 (Width: 40.4%, %B: 0.231)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $93.15 (2026-11-19 15:30:21 UTC-05:00)
-- **High/Low**: $127.00 / $58.00
-- **Ratings**: Strong Buy: 5, Buy: 12, Hold: 4, Sell: 0, Strong Sell: 0
+- **Mean Target**: $90.62 (2026-11-19 15:30:21 UTC-05:00)
+- **High/Low**: $127.00 / $40.00
+- **Ratings**: Strong Buy: 5, Buy: 12, Hold: 4, Sell: 1, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $44.36 - $66.96 (Width: 40.6%)
-- %B: 0.22 - Middle range
+- RSI 46 - Neutral
+- BB: $44.42 - $66.93 (Width: 40.4%)
+- %B: 0.23 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Three Reasons To Rethink AST SpaceMobile Stock Now | Neutral | 2026-11-24 05:03 |
+| Proto Labs Stock After Board Appointment What Frank Klein Could Mean | Neutral | 2026-11-23 23:18 |
+| Why Rocket Lab (RKLB) Is Up 9.2% And What's Next After $515 Million Launch Orders | Neutral | 2026-11-23 20:13 |
+| Rocket Lab: The Next SpaceX | Neutral | 2026-11-23 17:24 |
 | Rocket Lab Rallies 11% After Its Worst Week Ever as CFO Eyes Higher Electron Prices; AST SpaceMobile | Neutral | 2026-11-23 09:58 |
-| Rocket Lab Soars 10% After Its Worst Week Ever as Space Stocks Rebound | Neutral | 2026-11-23 09:02 |
-| Space Stocks Soar. They Have a Long Way to Go. | Neutral | 2026-11-23 07:42 |
-| Can Rocket Lab's $515 Million Neutron Deals Lift Its Launch Backlog? | Neutral | 2026-11-23 07:31 |
-| Rocket Lab Just Raised Prices on a Rocket It Hasn't Launched Yet. Here's What That Means for SpaceX. | Neutral | 2026-11-23 06:50 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $49.27 | 89% upside to mean PT $93.15 |
+| Strong Buy | $49.63 | 83% upside to mean PT $90.62 |
 
-> **Consensus**: Mean PT: $93.15; Median PT: $100.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
 ---
 

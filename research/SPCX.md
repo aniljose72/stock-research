@@ -8,44 +8,44 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $133.76 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1816.6B
-- **P/E Ratio**: 581.57
+- **Current Price**: $133.35 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1811.0B
+- **P/E Ratio**: 579.78
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.7
-- **SMA20/SMA50**: $138.52 / $147.42
-- **Bollinger Bands**: $126.73 - $150.31 (Width: 17.0%, %B: 0.298)
+- **RSI**: 44.4
+- **SMA20/SMA50**: $138.50 / $147.42
+- **Bollinger Bands**: $126.67 - $150.33 (Width: 17.1%, %B: 0.282)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $257.50 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $256.25 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $800.00 / $70.00
-- **Ratings**: Strong Buy: 8, Buy: 24, Hold: 6, Sell: 2, Strong Sell: 0
+- **Ratings**: Strong Buy: 8, Buy: 25, Hold: 6, Sell: 2, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $126.73 - $150.31 (Width: 17.0%)
-- %B: 0.30 - Middle range
+- RSI 44 - Neutral
+- BB: $126.67 - $150.33 (Width: 17.1%)
+- %B: 0.28 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Why Tesla Stock Stepped on the Gas Today | Neutral | 2026-11-23 13:48 |
-| Warning for SpaceX: Europe’s “Move Away From Starlink Has Already Begun,” Says Anne Applebaum | Neutral | 2026-11-23 13:24 |
-| Want to Invest in Starlink but Think SpaceX Is Too Expensive? This Might Be Another Way to Profit Fr | Neutral | 2026-11-23 13:24 |
-| Jensen Huang's return to Nvidia: Long or short accountability? | Neutral | 2026-11-23 12:59 |
-| Did Anthropic Stock's 9% Slide Make It Cheap? | Neutral | 2026-11-23 12:48 |
+| Cathie Wood Just Made $74 Million Bet on This Red-Hot Space Stock | Neutral | 2026-11-24 05:57 |
+| SpaceX and Tesla Directors Hold Talks Over Potential US$3.5 Trillion Merger | Neutral | 2026-11-24 05:19 |
+| First Trust Alerian NextGen Infra (FTQI) Buys $22 Million More Walmart on Nov. 20 | Neutral | 2026-11-24 05:03 |
+| ARK Autonomous Tech & Robotics (ARKQ) Buys $214.9 Million More Tesla on Nov. 20 | Neutral | 2026-11-24 05:03 |
+| SpaceX (SPCX) Sees $201.9 Million in Net ETF Buying on Friday | Neutral | 2026-11-24 05:01 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $133.76 | 93% upside to mean PT $257.50 |
+| Strong Buy | $133.35 | 92% upside to mean PT $256.25 |
 
-> **Consensus**: Mean PT: $257.50; Median PT: $250.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
 ---
 
