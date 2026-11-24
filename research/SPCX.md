@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $126.70 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1720.7B
-- **P/E Ratio**: 550.88
+- **Current Price**: $125.96 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1710.7B
+- **P/E Ratio**: 547.65
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.6
-- **SMA20/SMA50**: $137.41 / $147.08
-- **Bollinger Bands**: $125.46 - $149.35 (Width: 17.4%, %B: 0.052)
+- **RSI**: 43.1
+- **SMA20/SMA50**: $137.37 / $147.07
+- **Bollinger Bands**: $125.28 - $149.46 (Width: 17.6%, %B: 0.028)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $125.46 - $149.35 (Width: 17.4%)
-- %B: 0.05 - Near lower band
+- RSI 43 - Neutral
+- BB: $125.28 - $149.46 (Width: 17.6%)
+- %B: 0.03 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Lucid Rises 4% as Driverless Robotaxi Testing With Nuro and Uber Begins; Tesla Falls 2% Amid SpaceX  | Neutral | 2026-11-24 09:56 |
-| Musk: Starlink “Is Illegal” in China. A Merger Would Put It Under One Roof With Tesla’s Shanghai Pla | Neutral | 2026-11-24 09:51 |
-| Anthropic Falls Below $83 IPO Price as CEO Sells $280 Million in Shares | Neutral | 2026-11-24 09:31 |
-| Bill Ackman Says the Fed Is “About to Make Another Mistake” on Dec. 9 | Neutral | 2026-11-24 09:28 |
-| Boeing vs. Space Exploration Technologies: Which Industrials Stock Is a Better Buy for 2027? | Neutral | 2026-11-24 09:28 |
+| If SpaceX and Tesla Merge, History Says One Group of Shareholders Usually Wins. Here’s Which Side to | Neutral | 2026-11-24 13:19 |
+| Why SpaceX Dropped Again Today | Neutral | 2026-11-24 13:01 |
+| SpaceX Falls 4%, CoreWeave Down 13%, Nebius Down 11% as AI Stocks Give Back Nvidia Rally | Neutral | 2026-11-24 12:57 |
+| Solana Foundation DeFi head says utility is what makes tokenized stocks matter | Neutral | 2026-11-24 12:54 |
+| Anthropic IPO Wealth Is ‘Not Gonna Go to Crypto,’ Ram Ahluwalia Says | Neutral | 2026-11-24 12:50 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $126.70 | 102% upside to mean PT $256.25 |
+| Strong Buy | $125.96 | 103% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
