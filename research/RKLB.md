@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $45.15 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $30.4B
+- **Current Price**: $46.58 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $31.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 43.6
-- **SMA20/SMA50**: $55.02 / $60.72
-- **Bollinger Bands**: $42.90 - $67.13 (Width: 44.0%, %B: 0.093)
+- **RSI**: 44.7
+- **SMA20/SMA50**: $55.09 / $60.74
+- **Bollinger Bands**: $43.19 - $66.98 (Width: 43.2%, %B: 0.142)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $42.90 - $67.13 (Width: 44.0%)
-- %B: 0.09 - Near lower band
+- RSI 45 - Neutral
+- BB: $43.19 - $66.98 (Width: 43.2%)
+- %B: 0.14 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Why Rocket Lab Demand News Could Make ETFs Worth A Look | Neutral | 2026-11-24 09:14 |
 | Three Reasons To Rethink AST SpaceMobile Stock Now | Neutral | 2026-11-24 05:03 |
 | Mizuho Initiates Coverage On Rocket Lab with Underperform Rating, Announces Price Target of $40 | Neutral | 2026-11-24 02:44 |
+| Jim Cramer Says Rocket Lab Has Gotten “Too Cheap” After a 60% Crash | Neutral | 2026-11-24 02:00 |
 | Rocket Lab Sinks 13% in a Week. Its CFO Still Sees a “Very Strong Uplift” in Electron Prices | Neutral | 2026-11-23 23:58 |
-| Proto Labs Stock After Board Appointment What Frank Klein Could Mean | Neutral | 2026-11-23 23:18 |
-| Jim Farley’s Ford Makes Unexpected Space Move, Eyes $1.8 Trillion Opportunity With New Bet Against E | Neutral | 2026-11-23 21:39 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $45.15 | 101% upside to mean PT $90.62 |
+| Strong Buy | $46.58 | 95% upside to mean PT $90.62 |
 
 > **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
