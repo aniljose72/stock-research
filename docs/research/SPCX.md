@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $116.08 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1576.4B
-- **P/E Ratio**: 504.67
+- **Current Price**: $121.97 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1656.5B
+- **P/E Ratio**: 530.30
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.6
-- **SMA20/SMA50**: $135.90 / $146.37
-- **Bollinger Bands**: $121.06 - $150.75 (Width: 21.8%, %B: -0.168)
+- **RSI**: 48.7
+- **SMA20/SMA50**: $136.20 / $146.49
+- **Bollinger Bands**: $122.85 - $149.54 (Width: 19.6%, %B: -0.033)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $121.06 - $150.75 (Width: 21.8%)
-- %B: -0.17 - Near lower band
+- RSI 49 - Neutral
+- BB: $122.85 - $149.54 (Width: 19.6%)
+- %B: -0.03 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Not SpaceX, Not Anthropic: These Are the 2 AI Stocks I Bought During the Sell-Off | Neutral | 2026-11-25 07:35 |
-| Cathie Wood's ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally | Neutral | 2026-11-25 07:02 |
-| 3 Warning Signs as the AI Selloff Gets Ugly Again | Neutral | 2026-11-25 06:52 |
-| Jim Cramer Calls Anthropic “the Silent Killer of This Market” | Neutral | 2026-11-25 06:38 |
-| Did Rocket Lab Stock Fall On Company News? | Neutral | 2026-11-25 06:25 |
+| I’m Buying SpaceX Because There’s a Reasonable Case for $200 by January | Neutral | 2026-11-25 09:45 |
+| SpaceX Drops $738 Million of Federal Subsidies to Give Dishes “at No Cost to New Subscribers” | Neutral | 2026-11-25 09:42 |
+| Tesla and SpaceX stocks sink as merger concerns mount | Neutral | 2026-11-25 09:41 |
+| SpaceX prices $44B of GPU financing led by Apollo, Goldman Sachs | Neutral | 2026-11-25 09:15 |
+| Nasdaq 100 on pace to enter bear market as AI trade melts down: AlphaCheck | Neutral | 2026-11-25 09:09 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $116.08 | 121% upside to mean PT $256.25 |
+| Strong Buy | $121.97 | 110% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
