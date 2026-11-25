@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $125.96 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1710.7B
-- **P/E Ratio**: 547.65
+- **Current Price**: $125.81 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1708.6B
+- **P/E Ratio**: 547.00
 - **52-Week Range**: $104.83 - $225.64
 - **RSI**: 43.1
-- **SMA20/SMA50**: $137.37 / $147.07
-- **Bollinger Bands**: $125.28 - $149.46 (Width: 17.6%, %B: 0.028)
+- **SMA20/SMA50**: $137.36 / $147.06
+- **Bollinger Bands**: $125.24 - $149.48 (Width: 17.6%, %B: 0.023)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 43 - Neutral
-- BB: $125.28 - $149.46 (Width: 17.6%)
-- %B: 0.03 - Near lower band
+- BB: $125.24 - $149.48 (Width: 17.6%)
+- %B: 0.02 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| If SpaceX and Tesla Merge, History Says One Group of Shareholders Usually Wins. Here’s Which Side to | Neutral | 2026-11-24 13:19 |
-| Why SpaceX Dropped Again Today | Neutral | 2026-11-24 13:01 |
-| SpaceX Falls 4%, CoreWeave Down 13%, Nebius Down 11% as AI Stocks Give Back Nvidia Rally | Neutral | 2026-11-24 12:57 |
-| Solana Foundation DeFi head says utility is what makes tokenized stocks matter | Neutral | 2026-11-24 12:54 |
-| Anthropic IPO Wealth Is ‘Not Gonna Go to Crypto,’ Ram Ahluwalia Says | Neutral | 2026-11-24 12:50 |
+| Is Elon Musk More Systemically Important Than Jensen Huang? | Neutral | 2026-11-25 05:27 |
+| Where Will SpaceX Stock Be in 5 Years? | Neutral | 2026-11-25 05:26 |
+| Tesla and SpaceX $3.5 Trillion Merger Talks Take a Major Step Forward | Neutral | 2026-11-25 05:11 |
+| Musk: Starlink Has a “Good Chance” of Carrying “About Half of Global Traffic” | Neutral | 2026-11-25 05:09 |
+| ARK Autonomous Technology & Robotics ETF (ARKQ) Sells Tesla and SpaceX on Monday | Neutral | 2026-11-25 05:03 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $125.96 | 103% upside to mean PT $256.25 |
+| Strong Buy | $125.81 | 104% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 

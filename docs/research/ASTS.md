@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $23.59 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $23.60 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $9.5B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.52 - $133.86
 - **RSI**: 33.4
 - **SMA20/SMA50**: $32.60 / $44.71
-- **Bollinger Bands**: $20.29 - $44.92 (Width: 75.5%, %B: 0.134)
+- **Bollinger Bands**: $20.29 - $44.92 (Width: 75.5%, %B: 0.135)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -34,18 +34,18 @@ tags: [ASTS, Finance, Analysis]
 ## Technical Notes
 - RSI 33 - Neutral
 - BB: $20.29 - $44.92 (Width: 75.5%)
-- %B: 0.13 - Near lower band
+- %B: 0.14 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile: Playing Dangerous Games | Neutral | 2026-11-24 02:22 |
-| AST SpaceMobile Stock Gets FCC Approval for Direct to Device Service | Neutral | 2026-11-23 18:23 |
-| Starlink’s 40x Upgrade Targets 150Mbps to Phones. AST SpaceMobile Has a Big Problem | Neutral | 2026-11-23 17:35 |
-| BCE Sees Bigger AI Infrastructure Opportunity While Targeting Debt Reduction | Neutral | 2026-11-23 12:12 |
-| Rocket Lab Rallies 11% After Its Worst Week Ever as CFO Eyes Higher Electron Prices; AST SpaceMobile | Neutral | 2026-11-23 09:58 |
+| AST SpaceMobile Is 82% Below Its May High. A Director Just Bought $1 Million More | Neutral | 2026-11-25 03:02 |
+| ASTS Stock Eyes Worst Month Since 2024: Bulls Cheer Director’s Dip Buy And Bet On A Launch-Fueled Co | Neutral | 2026-11-24 21:41 |
+| Anduril’s Palmer Luckey: Elon Shouldn’t “Sacrifice the Existence of the Entire Starlink Network.” He | Neutral | 2026-11-24 14:05 |
+| 5 Best Affordable Growth Stocks to Buy for 2027 | Neutral | 2026-11-24 13:12 |
+| Three Reasons To Rethink AST SpaceMobile Stock Now | Neutral | 2026-11-24 05:03 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $23.59 | 169% upside to mean PT $63.35 |
+| Strong Buy | $23.60 | 168% upside to mean PT $63.35 |
 
 > **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
 

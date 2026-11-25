@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $45.90 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $45.98 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $30.9B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 44.1
+- **RSI**: 44.2
 - **SMA20/SMA50**: $55.06 / $60.73
-- **Bollinger Bands**: $43.06 - $67.05 (Width: 43.6%, %B: 0.118)
+- **Bollinger Bands**: $43.08 - $67.04 (Width: 43.5%, %B: 0.121)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $43.06 - $67.05 (Width: 43.6%)
+- BB: $43.08 - $67.04 (Width: 43.5%)
 - %B: 0.12 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,10 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab (RKLB) Has 117 Launches Booked. Barclays Has a View | Neutral | 2026-11-24 13:13 |
-| Why Rocket Lab Demand News Could Make ETFs Worth A Look | Neutral | 2026-11-24 09:14 |
-| Three Reasons To Rethink AST SpaceMobile Stock Now | Neutral | 2026-11-24 05:03 |
-| Mizuho Initiates Coverage On Rocket Lab with Underperform Rating, Announces Price Target of $40 | Neutral | 2026-11-24 02:44 |
-| Jim Cramer Says Rocket Lab Has Gotten “Too Cheap” After a 60% Crash | Neutral | 2026-11-24 02:00 |
+|  | Neutral | Recent |
+| SEC Filing: 40-APP/A | Neutral | 2019-09-10 |
+| SEC Filing: 40-APP/A | Neutral | 2019-06-03 |
+| SEC Filing: 40-APP | Neutral | 2018-10-24 |
 
 ## Recent SEC Filings
 
@@ -59,7 +58,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $45.90 | 97% upside to mean PT $90.62 |
+| Strong Buy | $45.98 | 97% upside to mean PT $90.62 |
 
 > **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
