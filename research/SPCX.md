@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $125.81 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1708.6B
-- **P/E Ratio**: 547.00
+- **Current Price**: $116.08 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1576.4B
+- **P/E Ratio**: 504.67
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.1
-- **SMA20/SMA50**: $137.36 / $147.06
-- **Bollinger Bands**: $125.24 - $149.48 (Width: 17.6%, %B: 0.023)
+- **RSI**: 44.6
+- **SMA20/SMA50**: $135.90 / $146.37
+- **Bollinger Bands**: $121.06 - $150.75 (Width: 21.8%, %B: -0.168)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 43 - Neutral
-- BB: $125.24 - $149.48 (Width: 17.6%)
-- %B: 0.02 - Near lower band
+- RSI 45 - Neutral
+- BB: $121.06 - $150.75 (Width: 21.8%)
+- %B: -0.17 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Is Elon Musk More Systemically Important Than Jensen Huang? | Neutral | 2026-11-25 05:27 |
-| Where Will SpaceX Stock Be in 5 Years? | Neutral | 2026-11-25 05:26 |
-| Tesla and SpaceX $3.5 Trillion Merger Talks Take a Major Step Forward | Neutral | 2026-11-25 05:11 |
-| Musk: Starlink Has a “Good Chance” of Carrying “About Half of Global Traffic” | Neutral | 2026-11-25 05:09 |
-| ARK Autonomous Technology & Robotics ETF (ARKQ) Sells Tesla and SpaceX on Monday | Neutral | 2026-11-25 05:03 |
+| Not SpaceX, Not Anthropic: These Are the 2 AI Stocks I Bought During the Sell-Off | Neutral | 2026-11-25 07:35 |
+| Cathie Wood's ARK Buys Anthropic as Ripple CEO Predicts Post-IPO Crypto Rally | Neutral | 2026-11-25 07:02 |
+| 3 Warning Signs as the AI Selloff Gets Ugly Again | Neutral | 2026-11-25 06:52 |
+| Jim Cramer Calls Anthropic “the Silent Killer of This Market” | Neutral | 2026-11-25 06:38 |
+| Did Rocket Lab Stock Fall On Company News? | Neutral | 2026-11-25 06:25 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $125.81 | 104% upside to mean PT $256.25 |
+| Strong Buy | $116.08 | 121% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 

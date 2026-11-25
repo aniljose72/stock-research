@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $45.98 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $30.9B
+- **Current Price**: $42.17 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $28.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 44.2
-- **SMA20/SMA50**: $55.06 / $60.73
-- **Bollinger Bands**: $43.08 - $67.04 (Width: 43.5%, %B: 0.121)
+- **RSI**: 46.4
+- **SMA20/SMA50**: $54.24 / $60.30
+- **Bollinger Bands**: $41.09 - $67.39 (Width: 48.5%, %B: 0.041)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,19 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $43.08 - $67.04 (Width: 43.5%)
-- %B: 0.12 - Near lower band
+- RSI 46 - Neutral
+- BB: $41.09 - $67.39 (Width: 48.5%)
+- %B: 0.04 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-|  | Neutral | Recent |
-| SEC Filing: 40-APP/A | Neutral | 2019-09-10 |
-| SEC Filing: 40-APP/A | Neutral | 2019-06-03 |
-| SEC Filing: 40-APP | Neutral | 2018-10-24 |
+| Did Rocket Lab Stock Fall On Company News? | Neutral | 2026-11-25 06:25 |
+| ARK Autonomous Technology & Robotics ETF (ARKQ) Sells Tesla and SpaceX on Monday | Neutral | 2026-11-25 05:03 |
+| ETFs Sold $96.9 Million of Rocket Lab (RKLB) on Monday | Neutral | 2026-11-25 05:02 |
+| World's Best Space Company SpaceX Will Soon Be 40% Better | Neutral | 2026-11-24 21:20 |
+| Mizuho Sees 14% Downside in Rocket Lab Even After Its 69% Fall From May’s High | Neutral | 2026-11-24 15:11 |
 
 ## Recent SEC Filings
 
@@ -58,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $45.98 | 97% upside to mean PT $90.62 |
+| Strong Buy | $42.17 | 115% upside to mean PT $90.62 |
 
 > **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 

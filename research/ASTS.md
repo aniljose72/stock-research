@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $23.60 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $9.5B
+- **Current Price**: $22.58 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $9.0B
 - **P/E Ratio**: N/A
-- **52-Week Range**: $22.52 - $133.86
-- **RSI**: 33.4
-- **SMA20/SMA50**: $32.60 / $44.71
-- **Bollinger Bands**: $20.29 - $44.92 (Width: 75.5%, %B: 0.135)
+- **52-Week Range**: $22.50 - $133.86
+- **RSI**: 38.0
+- **SMA20/SMA50**: $31.62 / $43.98
+- **Bollinger Bands**: $19.41 - $43.82 (Width: 77.2%, %B: 0.130)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,9 +32,9 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 33 - Neutral
-- BB: $20.29 - $44.92 (Width: 75.5%)
-- %B: 0.14 - Near lower band
+- RSI 38 - Neutral
+- BB: $19.41 - $43.82 (Width: 77.2%)
+- %B: 0.13 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
@@ -45,7 +45,7 @@ tags: [ASTS, Finance, Analysis]
 | ASTS Stock Eyes Worst Month Since 2024: Bulls Cheer Director’s Dip Buy And Bet On A Launch-Fueled Co | Neutral | 2026-11-24 21:41 |
 | Anduril’s Palmer Luckey: Elon Shouldn’t “Sacrifice the Existence of the Entire Starlink Network.” He | Neutral | 2026-11-24 14:05 |
 | 5 Best Affordable Growth Stocks to Buy for 2027 | Neutral | 2026-11-24 13:12 |
-| Three Reasons To Rethink AST SpaceMobile Stock Now | Neutral | 2026-11-24 05:03 |
+| Why Is AST SpaceMobile Stock Falling on Tuesday? | Neutral | 2026-11-24 08:01 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $23.60 | 168% upside to mean PT $63.35 |
+| Strong Buy | $22.58 | 181% upside to mean PT $63.35 |
 
 > **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
 
