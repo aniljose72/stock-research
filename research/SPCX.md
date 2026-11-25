@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $121.97 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1656.5B
-- **P/E Ratio**: 530.30
+- **Current Price**: $127.08 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1726.4B
+- **P/E Ratio**: 552.67
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 48.7
-- **SMA20/SMA50**: $136.20 / $146.49
-- **Bollinger Bands**: $122.85 - $149.54 (Width: 19.6%, %B: -0.033)
+- **RSI**: 52.8
+- **SMA20/SMA50**: $136.46 / $146.59
+- **Bollinger Bands**: $124.11 - $148.81 (Width: 18.1%, %B: 0.121)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $122.85 - $149.54 (Width: 19.6%)
-- %B: -0.03 - Near lower band
+- RSI 53 - Neutral
+- BB: $124.11 - $148.81 (Width: 18.1%)
+- %B: 0.12 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| I’m Buying SpaceX Because There’s a Reasonable Case for $200 by January | Neutral | 2026-11-25 09:45 |
-| SpaceX Drops $738 Million of Federal Subsidies to Give Dishes “at No Cost to New Subscribers” | Neutral | 2026-11-25 09:42 |
-| Tesla and SpaceX stocks sink as merger concerns mount | Neutral | 2026-11-25 09:41 |
-| SpaceX prices $44B of GPU financing led by Apollo, Goldman Sachs | Neutral | 2026-11-25 09:15 |
-| Nasdaq 100 on pace to enter bear market as AI trade melts down: AlphaCheck | Neutral | 2026-11-25 09:09 |
+| SpaceX Slashes GPU Pricing? Plus, IREN’s Selloff and CoreWeave’s Distressed Bonds | Neutral | 2026-11-25 13:57 |
+| Meta Says Muse “Raises Conversions for Advertisers.” It Already Places 51% of AI Agent Orders | Neutral | 2026-11-25 13:20 |
+| Why Alphabet Stock Is Down Today | Neutral | 2026-11-25 13:15 |
+| Why SpaceX Stock Is Down Today | Neutral | 2026-11-25 13:05 |
+| AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Ho | Neutral | 2026-11-25 13:02 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $121.97 | 110% upside to mean PT $256.25 |
+| Strong Buy | $127.08 | 102% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
