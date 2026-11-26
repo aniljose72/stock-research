@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Is Anthropic Joining the S&P 500? Here's What Investors Need to Know. | Neutral | 2026-11-26 07:23 |
-| Jensen Huang Says Grok Bot Consumption Is “Really Skyrocketing.” That’s Good News for SpaceX | Neutral | 2026-11-26 07:16 |
-| Musk to gift SpaceX shares to every child in America | Neutral | 2026-11-26 07:12 |
-| SpaceX and Elon Musk Will Each Give a Share to Every Active Trump Account | Neutral | 2026-11-26 06:38 |
-| Elon Musk warns AI’s 2027 cash shortage will be ‘nuts’ as industry could need billions more. Protect | Neutral | 2026-11-26 06:15 |
+| SpaceX Just Slid 11% in a Week. Can Elon Musk’s FCC Win for 1 Million Satellites Get SPCX Stock Back | Neutral | 2026-11-26 09:08 |
+| AST SpaceMobile Is Still Down 64% in 2026. Can Insider Buying and a B. Riley Upgrade Get ASTS Stock  | Neutral | 2026-11-26 09:04 |
+| Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion | Neutral | 2026-11-26 08:38 |
+| SpaceX Gets the First U.S. Approval for Data Centers in Space | Neutral | 2026-11-26 08:28 |
+| AST SpaceMobile Is Down 80% From Its May High. Jim Cramer Calls It “A Very Hard Stock to Own” | Neutral | 2026-11-26 08:05 |
 
 ## Recent SEC Filings
 
