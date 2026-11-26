@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $25.92 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $26.02 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $10.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 43.5
-- **SMA20/SMA50**: $31.78 / $44.04
-- **Bollinger Bands**: $20.02 - $43.55 (Width: 74.0%, %B: 0.251)
+- **RSI**: 43.7
+- **SMA20/SMA50**: $31.79 / $44.04
+- **Bollinger Bands**: $20.03 - $43.54 (Width: 74.0%, %B: 0.255)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [ASTS, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $20.02 - $43.55 (Width: 74.0%)
-- %B: 0.25 - Middle range
+- BB: $20.03 - $43.54 (Width: 74.0%)
+- %B: 0.26 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Is 82% Below Its May High. A Director Just Bought $1 Million More | Neutral | 2026-11-25 03:02 |
-| ASTS Stock Eyes Worst Month Since 2024: Bulls Cheer Director’s Dip Buy And Bet On A Launch-Fueled Co | Neutral | 2026-11-24 21:41 |
-| Anduril’s Palmer Luckey: Elon Shouldn’t “Sacrifice the Existence of the Entire Starlink Network.” He | Neutral | 2026-11-24 14:05 |
-| 5 Best Affordable Growth Stocks to Buy for 2027 | Neutral | 2026-11-24 13:12 |
-| Why Is AST SpaceMobile Stock Falling on Tuesday? | Neutral | 2026-11-24 08:01 |
+| AST SpaceMobile (ASTS) Stages Impressive Comeback From Record Low | Neutral | 2026-11-26 00:01 |
+| SPCX Stock Rebounds From 9% Drop: SpaceX Pledges Shares To Trump Accounts And Wins FCC Starmind Nod | Neutral | 2026-11-25 18:22 |
+| AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Ho | Neutral | 2026-11-25 13:02 |
+| AST SpaceMobile Issued 10 Million Shares to Firefly. What Does That Buy? | Neutral | 2026-11-25 12:56 |
+| Firefly Could Fill ‘Large Supply Gaps’ In Launch Market, Says Needham – Analyst Sees Over 100% Upsid | Neutral | 2026-11-25 09:12 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $25.92 | 144% upside to mean PT $63.35 |
+| Strong Buy | $26.02 | 143% upside to mean PT $63.35 |
 
 > **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $46.86 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $31.5B
+- **Current Price**: $47.02 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $31.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 50.8
-- **SMA20/SMA50**: $54.47 / $60.40
-- **Bollinger Bands**: $42.07 - $66.87 (Width: 45.5%, %B: 0.193)
+- **RSI**: 51.0
+- **SMA20/SMA50**: $54.48 / $60.40
+- **Bollinger Bands**: $42.11 - $66.85 (Width: 45.4%, %B: 0.198)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 51 - Neutral
-- BB: $42.07 - $66.87 (Width: 45.5%)
-- %B: 0.19 - Near lower band
+- BB: $42.11 - $66.85 (Width: 45.4%)
+- %B: 0.20 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SPCX Wins Million-Satellite Nod And Retail Attention — But ASTS Leads Space Stocks Into Thanksgiving | Neutral | 2026-11-26 02:25 |
+| Rocket Lab: The Last Chance To Buy Before Neutron Takes Flight | Neutral | 2026-11-25 23:38 |
+| RKLB Stock Rebounds Into Thanksgiving: CFO, COO And Other Execs Sell Nearly $4M In Shares Ahead Of E | Neutral | 2026-11-25 19:50 |
+| SPCX Stock Rebounds From 9% Drop: SpaceX Pledges Shares To Trump Accounts And Wins FCC Starmind Nod | Neutral | 2026-11-25 18:22 |
 | AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Ho | Neutral | 2026-11-25 13:02 |
-| 5 Beaten-Down Stocks Insiders Are Still Dumping (Even After a 50% Crash) | Neutral | 2026-11-25 12:52 |
-| Mizuho Calls Rocket Lab’s Business Model “Among Our Favorites.” It Still Sees 6% Downside | Neutral | 2026-11-25 11:05 |
-| I’m Buying SpaceX Because There’s a Reasonable Case for $200 by January | Neutral | 2026-11-25 09:45 |
-| SpaceX Slides 5% as Gary Black Warns a Tesla Bid Could Push It Below $100; Rocket Lab and AST SpaceM | Neutral | 2026-11-25 08:17 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $46.86 | 93% upside to mean PT $90.62 |
+| Strong Buy | $47.02 | 93% upside to mean PT $90.62 |
 
 > **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
