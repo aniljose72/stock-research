@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| JPMorgan Says S&P Could Waive Its Rules for a Tesla-SpaceX Merger. That’s Good News for SpaceX Holde | Neutral | 2026-11-26 05:45 |
-| SpaceX's $18.4 Billion Share Pledge Raises Dilution Questions | Neutral | 2026-11-26 05:29 |
-| Should You Buy Anthropic Stock After Its IPO? Here’s What History Says About Record-Breaking Debuts. | Neutral | 2026-11-26 05:24 |
-| SpaceX Wins FCC Approval for 1 Million AI Data Center Satellites | Neutral | 2026-11-26 05:09 |
-| 32 ETFs Add to SpaceX (SPCX) Holdings on Nov. 24 | Neutral | 2026-11-26 05:01 |
+| Is Anthropic Joining the S&P 500? Here's What Investors Need to Know. | Neutral | 2026-11-26 07:23 |
+| Jensen Huang Says Grok Bot Consumption Is “Really Skyrocketing.” That’s Good News for SpaceX | Neutral | 2026-11-26 07:16 |
+| Musk to gift SpaceX shares to every child in America | Neutral | 2026-11-26 07:12 |
+| SpaceX and Elon Musk Will Each Give a Share to Every Active Trump Account | Neutral | 2026-11-26 06:38 |
+| Elon Musk warns AI’s 2027 cash shortage will be ‘nuts’ as industry could need billions more. Protect | Neutral | 2026-11-26 06:15 |
 
 ## Recent SEC Filings
 
