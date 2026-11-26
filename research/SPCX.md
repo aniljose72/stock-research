@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Just Slid 11% in a Week. Can Elon Musk’s FCC Win for 1 Million Satellites Get SPCX Stock Back | Neutral | 2026-11-26 09:08 |
-| AST SpaceMobile Is Still Down 64% in 2026. Can Insider Buying and a B. Riley Upgrade Get ASTS Stock  | Neutral | 2026-11-26 09:04 |
-| Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion | Neutral | 2026-11-26 08:38 |
-| SpaceX Gets the First U.S. Approval for Data Centers in Space | Neutral | 2026-11-26 08:28 |
-| AST SpaceMobile Is Down 80% From Its May High. Jim Cramer Calls It “A Very Hard Stock to Own” | Neutral | 2026-11-26 08:05 |
+| SpaceX Stocks Rise 1.3% as FCC Approves 1 Million Orbital Data Center Satellites | Neutral | 2026-11-26 13:10 |
+| Goldman Sachs Stocks Edge Lower After Touching a 52-Week Low of $772.74 | Neutral | 2026-11-26 12:41 |
+| Alphabet Stocks Slip 2.13% as Credit Swaps Hit Record Amid $9.1 Billion Cash Burn | Neutral | 2026-11-26 12:26 |
+| Elon Musk doubles SpaceX share pledge for U.S. children | Neutral | 2026-11-26 12:22 |
+| Nvidia Now Has 41% of Its Stock Portfolio in SpaceX. Here’s What That Means for Nvidia Shareholders | Neutral | 2026-11-26 12:12 |
 
 ## Recent SEC Filings
 
