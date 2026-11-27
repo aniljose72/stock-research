@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Charles River Laboratories International (CRL) Positioned to Benefit as AI Accelerates Drug Discover | Neutral | 2026-11-27 09:26 |
-| Anthropic vs. SpaceX: Which Is the Better Giant IPO Buy? | Neutral | 2026-11-27 09:25 |
-| Stocks snap from a $6 trillion washout to a $3 trillion surge as Nvidia, Micron, and SpaceX bounce b | Neutral | 2026-11-27 09:12 |
-| Nvidia halts sales to SE Asia, SpaceX surges on Musk's share promise | Neutral | 2026-11-27 09:10 |
-| Anthropic Gains 4%, Climbs Back Above $83 IPO Price as Cathie Wood Keeps Buying; SpaceX Rises 3%, Ne | Neutral | 2026-11-27 09:02 |
+| SpaceX Stocks Climb 2.74% as FCC Clears One Million AI Satellites | Neutral | 2026-11-27 13:22 |
+| Don't have time to shop Black Friday? AI will do it for you | Neutral | 2026-11-27 13:18 |
+| Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years | Neutral | 2026-11-27 13:10 |
+| Dell's Strong Results Fail to Ease Concerns About AI Spending Durability, UBS Says | Neutral | 2026-11-27 12:51 |
+| Are billionaires gaining too much influence as they invest in Trump Accounts? | Neutral | 2026-11-27 12:14 |
 
 ## Recent SEC Filings
 

@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $50.90 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $34.3B
+- **Current Price**: $50.88 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $34.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 47.7
+- **RSI**: 47.6
 - **SMA20/SMA50**: $54.07 / $60.06
-- **Bollinger Bands**: $41.80 - $66.34 (Width: 45.4%, %B: 0.371)
+- **Bollinger Bands**: $41.80 - $66.34 (Width: 45.4%, %B: 0.370)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Nvidia’s Key Man Problem | Neutral | 2026-11-27 12:01 |
 | Rocket Lab (RKLB) Completed Its 101st Electron Launch | Neutral | 2026-11-27 09:10 |
 | AST SpaceMobile Gains 2% Despite Berenberg’s Price Target Cut to $30, Rocket Lab Climbs 5% After Ele | Neutral | 2026-11-27 08:04 |
 | SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today’s Price According to thi | Neutral | 2026-11-27 06:15 |
 | Rocket Lab Secures $515 Million in Neutron Launch Orders Ahead of 2027 Debut | Neutral | 2026-11-27 05:39 |
-| Huge News For Rocket Lab Stock Investors | Neutral | 2026-11-27 05:13 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $50.90 | 78% upside to mean PT $90.62 |
+| Strong Buy | $50.88 | 78% upside to mean PT $90.62 |
 
 > **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
