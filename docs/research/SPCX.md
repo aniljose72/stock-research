@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Stocks Rise 1.3% as FCC Approves 1 Million Orbital Data Center Satellites | Neutral | 2026-11-26 13:10 |
-| Goldman Sachs Stocks Edge Lower After Touching a 52-Week Low of $772.74 | Neutral | 2026-11-26 12:41 |
-| Alphabet Stocks Slip 2.13% as Credit Swaps Hit Record Amid $9.1 Billion Cash Burn | Neutral | 2026-11-26 12:26 |
-| Elon Musk doubles SpaceX share pledge for U.S. children | Neutral | 2026-11-26 12:22 |
-| Nvidia Now Has 41% of Its Stock Portfolio in SpaceX. Here’s What That Means for Nvidia Shareholders | Neutral | 2026-11-26 12:12 |
+| SpaceX Stock Jumps 7.47% as Musk Expands Share Donation Pledge | Neutral | 2026-11-27 05:30 |
+| Prediction: These Will Be Anthropic’s and SpaceX’s Stock Prices by the End of 2027 (Hint: Both Are B | Neutral | 2026-11-27 05:20 |
+| What ARK Autonomous Technology & Robotics ETF (ARKQ) Sold: Tesla Leads on Nov. 25 | Neutral | 2026-11-27 05:04 |
+| ETFs Bought $76.1 Million of SpaceX (SPCX) on Nov. 25 | Neutral | 2026-11-27 05:01 |
+| Elon Musk Hopes All Teslas Will Get SpaceX’s Starlink Connectivity—Except in China, Where It’s ‘Ille | Neutral | 2026-11-27 04:45 |
 
 ## Recent SEC Filings
 

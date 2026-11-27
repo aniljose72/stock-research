@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile (ASTS) Stages Impressive Comeback From Record Low | Neutral | 2026-11-26 00:01 |
-| SPCX Stock Rebounds From 9% Drop: SpaceX Pledges Shares To Trump Accounts And Wins FCC Starmind Nod | Neutral | 2026-11-25 18:22 |
-| AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Ho | Neutral | 2026-11-25 13:02 |
-| AST SpaceMobile Issued 10 Million Shares to Firefly. What Does That Buy? | Neutral | 2026-11-25 12:56 |
-| Firefly Could Fill ‘Large Supply Gaps’ In Launch Market, Says Needham – Analyst Sees Over 100% Upsid | Neutral | 2026-11-25 09:12 |
+| SpaceX Just Slid 11% in a Week. Can Elon Musk’s FCC Win for 1 Million Satellites Get SPCX Stock Back | Neutral | 2026-11-26 09:08 |
+| AST SpaceMobile Is Still Down 64% in 2026. Can Insider Buying and a B. Riley Upgrade Get ASTS Stock  | Neutral | 2026-11-26 09:04 |
+| AST SpaceMobile Is Down 80% From Its May High. Jim Cramer Calls It “A Very Hard Stock to Own” | Neutral | 2026-11-26 08:05 |
+| SPCX Wins Million-Satellite Nod And Retail Attention — But ASTS Leads Space Stocks Into Thanksgiving | Neutral | 2026-11-26 02:25 |
+| AT&T Is Up 10% in a Month. Steve Eisman Calls the Big Three Carriers “Uninvestable.” Who’s Right? | Neutral | 2026-11-26 02:24 |
 
 ## Recent SEC Filings
 
