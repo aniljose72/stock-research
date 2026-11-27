@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $130.89 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1778.0B
-- **P/E Ratio**: 569.22
+- **Current Price**: $133.59 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1814.3B
+- **P/E Ratio**: 580.83
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 46.9
-- **SMA20/SMA50**: $135.82 / $146.12
-- **Bollinger Bands**: $123.80 - $147.84 (Width: 17.7%, %B: 0.295)
+- **RSI**: 49.4
+- **SMA20/SMA50**: $135.96 / $146.17
+- **Bollinger Bands**: $124.11 - $147.80 (Width: 17.4%, %B: 0.400)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 47 - Neutral
-- BB: $123.80 - $147.84 (Width: 17.7%)
-- %B: 0.29 - Middle range
+- RSI 49 - Neutral
+- BB: $124.11 - $147.80 (Width: 17.4%)
+- %B: 0.40 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX stock rises after Musk pledges annual share giveaway for kids | Neutral | 2026-11-27 08:04 |
-| Stock Market Today: Dow Futures Jump 650 Points As Nvidia Rebounds; Anthropic, SpaceX, Tesla Rally ( | Neutral | 2026-11-27 08:00 |
-| SpaceX Wants AI Data Centers in Space. What Happens if They Go Bankrupt? | Neutral | 2026-11-27 07:54 |
-| Elon Musk Says All American Kids Will Get Another SpaceX Share Every Year | Neutral | 2026-11-27 07:53 |
-| Berenberg Just Cut Its AST SpaceMobile Target From $92 to $30 | Neutral | 2026-11-27 06:45 |
+| Charles River Laboratories International (CRL) Positioned to Benefit as AI Accelerates Drug Discover | Neutral | 2026-11-27 09:26 |
+| Anthropic vs. SpaceX: Which Is the Better Giant IPO Buy? | Neutral | 2026-11-27 09:25 |
+| Stocks snap from a $6 trillion washout to a $3 trillion surge as Nvidia, Micron, and SpaceX bounce b | Neutral | 2026-11-27 09:12 |
+| Nvidia halts sales to SE Asia, SpaceX surges on Musk's share promise | Neutral | 2026-11-27 09:10 |
+| Anthropic Gains 4%, Climbs Back Above $83 IPO Price as Cathie Wood Keeps Buying; SpaceX Rises 3%, Ne | Neutral | 2026-11-27 09:02 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $130.89 | 96% upside to mean PT $256.25 |
+| Strong Buy | $133.59 | 92% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
