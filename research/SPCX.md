@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $127.44 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1730.8B
-- **P/E Ratio**: 554.09
+- **Current Price**: $130.89 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1778.0B
+- **P/E Ratio**: 569.22
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 53.1
-- **SMA20/SMA50**: $136.47 / $146.59
-- **Bollinger Bands**: $124.17 - $148.77 (Width: 18.0%, %B: 0.133)
+- **RSI**: 46.9
+- **SMA20/SMA50**: $135.82 / $146.12
+- **Bollinger Bands**: $123.80 - $147.84 (Width: 17.7%, %B: 0.295)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 53 - Neutral
-- BB: $124.17 - $148.77 (Width: 18.0%)
-- %B: 0.13 - Near lower band
+- RSI 47 - Neutral
+- BB: $123.80 - $147.84 (Width: 17.7%)
+- %B: 0.29 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Stock Jumps 7.47% as Musk Expands Share Donation Pledge | Neutral | 2026-11-27 05:30 |
-| Prediction: These Will Be Anthropic’s and SpaceX’s Stock Prices by the End of 2027 (Hint: Both Are B | Neutral | 2026-11-27 05:20 |
-| What ARK Autonomous Technology & Robotics ETF (ARKQ) Sold: Tesla Leads on Nov. 25 | Neutral | 2026-11-27 05:04 |
-| ETFs Bought $76.1 Million of SpaceX (SPCX) on Nov. 25 | Neutral | 2026-11-27 05:01 |
-| Elon Musk Hopes All Teslas Will Get SpaceX’s Starlink Connectivity—Except in China, Where It’s ‘Ille | Neutral | 2026-11-27 04:45 |
+| SpaceX stock rises after Musk pledges annual share giveaway for kids | Neutral | 2026-11-27 08:04 |
+| Stock Market Today: Dow Futures Jump 650 Points As Nvidia Rebounds; Anthropic, SpaceX, Tesla Rally ( | Neutral | 2026-11-27 08:00 |
+| SpaceX Wants AI Data Centers in Space. What Happens if They Go Bankrupt? | Neutral | 2026-11-27 07:54 |
+| Elon Musk Says All American Kids Will Get Another SpaceX Share Every Year | Neutral | 2026-11-27 07:53 |
+| Berenberg Just Cut Its AST SpaceMobile Target From $92 to $30 | Neutral | 2026-11-27 06:45 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $127.44 | 101% upside to mean PT $256.25 |
+| Strong Buy | $130.89 | 96% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 

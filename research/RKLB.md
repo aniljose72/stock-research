@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $47.02 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $31.6B
+- **Current Price**: $49.36 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $33.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 51.0
-- **SMA20/SMA50**: $54.48 / $60.40
-- **Bollinger Bands**: $42.11 - $66.85 (Width: 45.4%, %B: 0.198)
+- **RSI**: 45.9
+- **SMA20/SMA50**: $53.99 / $60.03
+- **Bollinger Bands**: $41.62 - $66.36 (Width: 45.8%, %B: 0.313)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $42.11 - $66.85 (Width: 45.4%)
-- %B: 0.20 - Near lower band
+- RSI 46 - Neutral
+- BB: $41.62 - $66.36 (Width: 45.8%)
+- %B: 0.31 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today’s Price According to thi | Neutral | 2026-11-27 06:15 |
 | Rocket Lab Secures $515 Million in Neutron Launch Orders Ahead of 2027 Debut | Neutral | 2026-11-27 05:39 |
 | Huge News For Rocket Lab Stock Investors | Neutral | 2026-11-27 05:13 |
-| MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission | Neutral | 2026-11-26 19:38 |
-| Rocket Lab Stock Just Fell to Its Lowest Price in About a Year. Is It a Buy Now? | Neutral | 2026-11-26 09:43 |
-| SpaceX Just Slid 11% in a Week. Can Elon Musk’s FCC Win for 1 Million Satellites Get SPCX Stock Back | Neutral | 2026-11-26 09:08 |
+| SpaceX Wants AI Data Centers in Space. What Happens if They Go Bankrupt? | Neutral | 2026-11-27 03:54 |
+| Why Is Rocket Lab Stock Rising Today? | Neutral | 2026-11-27 03:07 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $47.02 | 93% upside to mean PT $90.62 |
+| Strong Buy | $49.36 | 84% upside to mean PT $90.62 |
 
 > **Consensus**: Mean PT: $90.62; Median PT: $100.00; Analysts leaning bullish
 
