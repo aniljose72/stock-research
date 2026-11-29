@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Stocks Climb 2.74% as FCC Clears One Million AI Satellites | Neutral | 2026-11-27 13:22 |
-| Don't have time to shop Black Friday? AI will do it for you | Neutral | 2026-11-27 13:18 |
-| Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years | Neutral | 2026-11-27 13:10 |
-| Dell's Strong Results Fail to Ease Concerns About AI Spending Durability, UBS Says | Neutral | 2026-11-27 12:51 |
-| Are billionaires gaining too much influence as they invest in Trump Accounts? | Neutral | 2026-11-27 12:14 |
+| Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports | Neutral | 2026-11-29 07:22 |
+| Nomura Lifts Its 2027 Nvidia Rack Forecast to 75,000, Mostly on SpaceX. Can SpaceX Pay for 10 More G | Neutral | 2026-11-29 06:35 |
+| Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put A | Neutral | 2026-11-29 06:27 |
+| OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle | Neutral | 2026-11-29 05:58 |
+| Robinhood Is the Real Winner in Musk’s SpaceX Share Gift to “Tens of Millions” of Kids | Neutral | 2026-11-29 05:26 |
 
 ## Recent SEC Filings
 

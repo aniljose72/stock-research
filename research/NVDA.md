@@ -8,60 +8,60 @@ tags: [NVDA, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $125.53 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $3031.2B
-- **P/E Ratio**: 13.48
+- **Current Price**: $150.49 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $3633.9B
+- **P/E Ratio**: 16.04
 - **52-Week Range**: $124.50 - $243.37
-- **RSI**: 13.7
-- **SMA20/SMA50**: $181.46 / $207.00
-- **Bollinger Bands**: $126.93 - $235.99 (Width: 60.1%, %B: -0.013)
+- **RSI**: 35.8
+- **SMA20/SMA50**: $169.32 / $202.28
+- **Bollinger Bands**: $124.82 - $213.82 (Width: 52.6%, %B: 0.288)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $244.18; Median PT: $235.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $242.43; Median PT: $240.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $244.18 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $242.43 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $425.00 / $130.00
-- **Ratings**: Strong Buy: 11, Buy: 34, Hold: 16, Sell: 2, Strong Sell: 0
+- **Ratings**: Strong Buy: 10, Buy: 39, Hold: 12, Sell: 2, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 14 - Oversold
-- BB: $126.93 - $235.99 (Width: 60.1%)
-- %B: -0.01 - Near lower band
+- RSI 36 - Neutral
+- BB: $124.82 - $213.82 (Width: 52.6%)
+- %B: 0.29 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Prediction: Anthropic Will Be the World’s Most Valuable Company by 2030 | Neutral | 2026-11-22 07:38 |
-| SOXX and DRAM Are Down Between 35.6% and 51.9% From Their Highs. Here’s an Even Better Growth Stock  | Neutral | 2026-11-22 07:35 |
-| J.P. Morgan Says Tesla’s Robotaxi Fleet Could Match Waymo’s Miles by Late 2027 With 18,000 Cars. The | Neutral | 2026-11-22 07:32 |
-| What’s Going on with The Trade Desk Stock? 3 Reasons Investors Are Losing Confidence. | Neutral | 2026-11-22 07:31 |
-| If I Were Building a Portfolio From Scratch With $10,000, I’d Anchor It With This Unassuming Value S | Neutral | 2026-11-22 07:20 |
+| Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress | Neutral | 2026-11-29 07:49 |
+| Barron’s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble | Neutral | 2026-11-29 07:47 |
+| Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge. | Neutral | 2026-11-29 07:46 |
+| Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027) | Neutral | 2026-11-29 07:35 |
+| Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subsc | Neutral | 2026-11-29 07:28 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
+| 4 | 2026-11-23 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml) |
+| 8-K | 2026-11-23 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) |
 | 144 | 2026-11-19 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000192109426001223/xsl144X01/primary_doc.xml) |
-| 8-K | 2026-11-17 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm) |
-| 13F-HR | 2026-11-16 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/xslForm13F_X02/primary_doc.xml) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $125.53 | 95% upside to mean PT $244.18 |
+| Strong Buy | $150.49 | 61% upside to mean PT $242.43 |
 
-> **Consensus**: Mean PT: $244.18; Median PT: $235.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $242.43; Median PT: $240.00; Analysts leaning bullish
 
 ---
 

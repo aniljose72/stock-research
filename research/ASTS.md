@@ -20,14 +20,14 @@ tags: [ASTS, Finance, Analysis]
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
+- **Consensus**: Mean PT: $58.18; Median PT: $46.50; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $63.35 (2026-11-19 15:30:21 UTC-05:00)
-- **High/Low**: $108.00 / $39.00
-- **Ratings**: Strong Buy: 1, Buy: 5, Hold: 5, Sell: 1, Strong Sell: 1
+- **Mean Target**: $58.18 (2026-11-19 15:30:21 UTC-05:00)
+- **High/Low**: $108.00 / $30.00
+- **Ratings**: Strong Buy: 1, Buy: 4, Hold: 6, Sell: 1, Strong Sell: 1
 
 ---
 
@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Just Slid 11% in a Week. Can Elon Musk’s FCC Win for 1 Million Satellites Get SPCX Stock Back | Neutral | 2026-11-26 09:08 |
-| AST SpaceMobile Is Still Down 64% in 2026. Can Insider Buying and a B. Riley Upgrade Get ASTS Stock  | Neutral | 2026-11-26 09:04 |
-| AST SpaceMobile Is Down 80% From Its May High. Jim Cramer Calls It “A Very Hard Stock to Own” | Neutral | 2026-11-26 08:05 |
-| SPCX Wins Million-Satellite Nod And Retail Attention — But ASTS Leads Space Stocks Into Thanksgiving | Neutral | 2026-11-26 02:25 |
-| AT&T Is Up 10% in a Month. Steve Eisman Calls the Big Three Carriers “Uninvestable.” Who’s Right? | Neutral | 2026-11-26 02:24 |
+| Salesforce, Marvell To Headline Earnings Next Week | Neutral | 2026-11-28 05:00 |
+| HubSpot, AST SpaceMobile downgraded: Wall Street's top analyst calls | Neutral | 2026-11-27 08:35 |
+| AST SpaceMobile Gains 2% Despite Berenberg’s Price Target Cut to $30, Rocket Lab Climbs 5% After Ele | Neutral | 2026-11-27 08:04 |
+| ASTS Stock’s New Target By Berenberg Shows A 67% Cut – Analyst Says Satellite Launch Delays Hurt Rev | Neutral | 2026-11-27 07:43 |
+| Berenberg Just Cut Its AST SpaceMobile Target From $92 to $30 | Neutral | 2026-11-27 06:45 |
 
 ## Recent SEC Filings
 
@@ -57,9 +57,9 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $26.85 | 136% upside to mean PT $63.35 |
+| Strong Buy | $26.85 | 117% upside to mean PT $58.18 |
 
-> **Consensus**: Mean PT: $63.35; Median PT: $51.85; Analysts leaning bullish
+> **Consensus**: Mean PT: $58.18; Median PT: $46.50; Analysts leaning bullish
 
 ---
 

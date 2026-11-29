@@ -8,13 +8,13 @@ tags: [AAPL, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $342.56 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $4978.1B
-- **P/E Ratio**: 38.15
+- **Current Price**: $358.54 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $5210.4B
+- **P/E Ratio**: 39.93
 - **52-Week Range**: $243.42 - $360.83
-- **RSI**: 53.4
-- **SMA20/SMA50**: $347.31 / $341.59
-- **Bollinger Bands**: $334.93 - $359.69 (Width: 7.1%, %B: 0.308)
+- **RSI**: 66.3
+- **SMA20/SMA50**: $349.04 / $343.27
+- **Bollinger Bands**: $335.41 - $362.66 (Width: 7.8%, %B: 0.849)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,34 +32,34 @@ tags: [AAPL, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 53 - Neutral
-- BB: $334.93 - $359.69 (Width: 7.1%)
-- %B: 0.31 - Middle range
+- RSI 66 - Neutral
+- BB: $335.41 - $362.66 (Width: 7.8%)
+- %B: 0.85 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| The App Paradigm Will “Slowly, if Not Quickly, Dissipate,” Says Mark Gurman. That’s a Problem for Ap | Neutral | 2026-11-22 06:35 |
-| “The Selloff Does Not End When Fundamentals Improve,” Warns Gene Munster. Nvidia Looks Like 2012 App | Neutral | 2026-11-22 04:07 |
-| Wall Street Week Ahead | Neutral | 2026-11-22 00:21 |
-| GTA 6's $3.79 billion debut sends Apple stock investors an unmistakable signal | Neutral | 2026-11-21 22:17 |
-| Intuit vs. Oracle: Which Technology Stock Is a Better Buy for 2027? | Neutral | 2026-11-21 18:00 |
+| Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech | Neutral | 2026-11-29 02:15 |
+| Apple's Safe-Bet Status, Telegram's Fee Fight and More: This Week in Appleverse | Neutral | 2026-11-29 02:00 |
+| Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $ | Neutral | 2026-11-28 22:23 |
+| OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at  | Neutral | 2026-11-28 22:12 |
+| OpenAI Countersues Apple Over Trade Secrets, Accuses iPhone Maker Of Pressuring Suppliers To Shun It | Neutral | 2026-11-28 20:30 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
-| 4 | 2026-11-19 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000114036126044952/xslF345X06/form4.xml) |
-| 4 | 2026-11-18 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000114036126044773/xslF345X06/form4.xml) |
-| 144 | 2026-11-16 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000192109426001188/xsl144X01/primary_doc.xml) |
+| 144 | 2026-11-27 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000195004726011560/xsl144X01/primary_doc.xml) |
+| 4 | 2026-11-25 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/xslF345X06/form4.xml) |
+| 144 | 2026-11-25 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000195004726011519/xsl144X01/primary_doc.xml) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Hold | $342.56 | Near fair value (PT $345.63) |
+| Hold | $358.54 | Near fair value (PT $345.63) |
 
 > **Consensus**: Mean PT: $345.63; Median PT: $355.00; Analysts leaning bullish
 

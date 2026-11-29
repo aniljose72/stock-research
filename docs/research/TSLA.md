@@ -8,60 +8,60 @@ tags: [TSLA, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $345.82 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1366.9B
-- **P/E Ratio**: 380.02
+- **Current Price**: $400.00 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1581.1B
+- **P/E Ratio**: 439.56
 - **52-Week Range**: $297.38 - $498.83
-- **RSI**: 33.3
-- **SMA20/SMA50**: $384.80 / $375.64
-- **Bollinger Bands**: $348.02 - $421.57 (Width: 19.1%, %B: -0.030)
+- **RSI**: 62.8
+- **SMA20/SMA50**: $381.98 / $377.84
+- **Bollinger Bands**: $348.77 - $415.19 (Width: 17.4%, %B: 0.771)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $417.53; Median PT: $436.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $419.05; Median PT: $442.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $417.53 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $419.05 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $600.00 / $128.11
-- **Ratings**: Strong Buy: 5, Buy: 15, Hold: 23, Sell: 1, Strong Sell: 0
+- **Ratings**: Strong Buy: 5, Buy: 16, Hold: 23, Sell: 1, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 33 - Neutral
-- BB: $348.02 - $421.57 (Width: 19.1%)
-- %B: -0.03 - Near lower band
+- RSI 63 - Neutral
+- BB: $348.77 - $415.19 (Width: 17.4%)
+- %B: 0.77 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| J.P. Morgan Says Tesla’s Robotaxi Fleet Could Match Waymo’s Miles by Late 2027 With 18,000 Cars. The | Neutral | 2026-11-22 07:32 |
-| ‘I Feel Pretty Foolish’: Elon Musk Wishes He Could ‘Rewind’ the Clock After $500 Million Bet on Repu | Neutral | 2026-11-22 06:30 |
-| Not Lucid. Not Ford. The EV Stock Most Likely to Catch Every Refunded Cybertruck Buyer. | Neutral | 2026-11-22 06:27 |
-| Elon Musk's Tesla and SpaceX Each Formed a Special Committee to Explore a Merger as His AI Spending  | Neutral | 2026-11-22 04:20 |
-| Jason Calacanis Will “Catch Every Knife” With SpaceX, Tesla and Google. Only Some Are Cheap | Neutral | 2026-11-22 04:03 |
+| Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress | Neutral | 2026-11-29 07:49 |
+| Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge. | Neutral | 2026-11-29 07:46 |
+| Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027) | Neutral | 2026-11-29 07:35 |
+| This Week in TSLA: Elon Musk Touts 'Superhuman' Vision, Robot Ambitions, a Potential SpaceX Merger a | Neutral | 2026-11-29 02:15 |
+| Mexico Challenges SpaceX, Cybertruck Production Faces an End and More: This Week in Mobility | Neutral | 2026-11-29 02:15 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
+| DEFA14A | 2026-11-23 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926131169/tm267596d17_defa14a.htm) |
 | DEFA14A | 2026-11-20 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926130698/tm267596d16_defa14a.htm) |
 | DEFA14A | 2026-11-19 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926130227/tm267596d15_defa14a.htm) |
-| DEFA14A | 2026-11-18 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926129807/tm267596d14_defa14a.htm) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $345.82 | 21% upside to mean PT $417.53 |
+| Hold | $400.00 | Near fair value (PT $419.05) |
 
-> **Consensus**: Mean PT: $417.53; Median PT: $436.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $419.05; Median PT: $442.00; Analysts leaning bullish
 
 ---
 
