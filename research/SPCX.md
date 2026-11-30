@@ -8,44 +8,44 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $136.76 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1857.3B
-- **P/E Ratio**: 569.83
+- **Current Price**: $136.30 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1851.1B
+- **P/E Ratio**: 567.92
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 45.0
-- **SMA20/SMA50**: $136.06 / $145.85
-- **Bollinger Bands**: $124.22 - $147.89 (Width: 17.4%, %B: 0.530)
+- **RSI**: 44.5
+- **SMA20/SMA50**: $136.04 / $145.84
+- **Bollinger Bands**: $124.20 - $147.87 (Width: 17.4%, %B: 0.511)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
+- **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $256.25 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $255.19 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $800.00 / $70.00
 - **Ratings**: Strong Buy: 8, Buy: 25, Hold: 6, Sell: 2, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $124.22 - $147.89 (Width: 17.4%)
-- %B: 0.53 - Middle range
+- RSI 44 - Neutral
+- BB: $124.20 - $147.87 (Width: 17.4%)
+- %B: 0.51 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption | Neutral | 2026-11-30 09:52 |
-| Elon Musk's companies are one big AI bet, but is Grok falling behind? | Neutral | 2026-11-30 09:44 |
-| Tesla At $400 Is A Bet, Not Today's Cash | Neutral | 2026-11-30 09:33 |
-| Tesla–SpaceX merger could happen before the end of the year: WSJ | Neutral | 2026-11-30 09:03 |
-| Musk Adds “Almost a Gigawatt” to Colossus 2. SpaceX Needs 10 More Gigawatts to Hit Its 2027 Target,  | Neutral | 2026-11-30 09:00 |
+| Tesla-SpaceX merger: Key synergies, opportunities and risks for investors | Neutral | 2026-11-30 13:18 |
+| Anthropic stock adds $350B in 3 days and heads for a record close | Neutral | 2026-11-30 13:12 |
+| SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile | Neutral | 2026-11-30 12:48 |
+| if SpaceX and Tesla both died, this is what Elon would do. | Neutral | 2026-11-30 12:34 |
+| SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy? | Neutral | 2026-11-30 12:18 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $136.76 | 87% upside to mean PT $256.25 |
+| Strong Buy | $136.30 | 87% upside to mean PT $255.19 |
 
-> **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
+> **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
 ---
 
