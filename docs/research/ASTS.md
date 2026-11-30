@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s  | Neutral | 2026-11-29 05:09 |
+| Cathie Wood Just Bought $9 Million of SpaceX | Neutral | 2026-11-29 01:52 |
 | Salesforce, Marvell To Headline Earnings Next Week | Neutral | 2026-11-28 05:00 |
 | HubSpot, AST SpaceMobile downgraded: Wall Street's top analyst calls | Neutral | 2026-11-27 08:35 |
 | AST SpaceMobile Gains 2% Despite Berenberg’s Price Target Cut to $30, Rocket Lab Climbs 5% After Ele | Neutral | 2026-11-27 08:04 |
-| ASTS Stock’s New Target By Berenberg Shows A 67% Cut – Analyst Says Satellite Launch Delays Hurt Rev | Neutral | 2026-11-27 07:43 |
-| Berenberg Just Cut Its AST SpaceMobile Target From $92 to $30 | Neutral | 2026-11-27 06:45 |
 
 ## Recent SEC Filings
 

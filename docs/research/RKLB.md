@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On | Neutral | 2026-11-30 02:16 |
 | Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s  | Neutral | 2026-11-29 05:09 |
 | Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-11-28 10:02 |
 | MarketBeat Week in Review - Nov. 23 - Nov. 27 | Neutral | 2026-11-28 06:00 |
 | Nvidia’s Key Man Problem | Neutral | 2026-11-27 12:01 |
-| Rocket Lab (RKLB) Completed Its 101st Electron Launch | Neutral | 2026-11-27 09:10 |
 
 ## Recent SEC Filings
 

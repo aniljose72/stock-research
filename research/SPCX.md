@@ -10,7 +10,7 @@ tags: [SPCX, Finance, Analysis]
 ## Current Price & Key Metrics
 - **Current Price**: $133.59 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $1814.3B
-- **P/E Ratio**: 580.83
+- **P/E Ratio**: 556.62
 - **52-Week Range**: $104.83 - $225.64
 - **RSI**: 49.4
 - **SMA20/SMA50**: $135.96 / $146.17
@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports | Neutral | 2026-11-29 07:22 |
-| Nomura Lifts Its 2027 Nvidia Rack Forecast to 75,000, Mostly on SpaceX. Can SpaceX Pay for 10 More G | Neutral | 2026-11-29 06:35 |
-| Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put A | Neutral | 2026-11-29 06:27 |
-| OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle | Neutral | 2026-11-29 05:58 |
-| Robinhood Is the Real Winner in Musk’s SpaceX Share Gift to “Tens of Millions” of Kids | Neutral | 2026-11-29 05:26 |
+| Everyone is looking at Elon wrong | Neutral | 2026-11-30 06:00 |
+| Elon Musk Says Google Wants More SpaceX Power. A $920 Million Monthly Deal Could Get Bigger | Neutral | 2026-11-30 05:24 |
+| SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports | Neutral | 2026-11-30 05:19 |
+| SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks | Neutral | 2026-11-30 05:18 |
+| Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Hold | Neutral | 2026-11-30 05:13 |
 
 ## Recent SEC Filings
 
