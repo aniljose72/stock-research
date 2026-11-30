@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $50.88 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $34.2B
+- **Current Price**: $53.85 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $36.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $39.98 - $151.00
-- **RSI**: 47.6
-- **SMA20/SMA50**: $54.07 / $60.06
-- **Bollinger Bands**: $41.80 - $66.34 (Width: 45.4%, %B: 0.370)
+- **RSI**: 44.3
+- **SMA20/SMA50**: $54.03 / $59.85
+- **Bollinger Bands**: $41.76 - $66.29 (Width: 45.4%, %B: 0.493)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 48 - Neutral
-- BB: $41.80 - $66.34 (Width: 45.4%)
-- %B: 0.37 - Middle range
+- RSI 44 - Neutral
+- BB: $41.76 - $66.29 (Width: 45.4%)
+- %B: 0.49 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX’s Falcon 9 Shift Could Strand Satellites, Deutsche Bank Warns — RKLB And FLY Could Cash In On | Neutral | 2026-11-30 02:16 |
-| Deutsche Bank Sees a 2030 “Launch Deficit” if SpaceX Keeps Starship for Itself. That’s Rocket Lab’s  | Neutral | 2026-11-29 05:09 |
-| Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-11-28 10:02 |
-| MarketBeat Week in Review - Nov. 23 - Nov. 27 | Neutral | 2026-11-28 06:00 |
-| Nvidia’s Key Man Problem | Neutral | 2026-11-27 12:01 |
+| 3 Aerospace Stocks Retail Investors Are Watching For Space And AI Exposure | Neutral | 2026-11-30 07:09 |
+| What Really Moved Rocket Lab Stock On Friday? | Neutral | 2026-11-30 07:08 |
+| Will RKLB's Neutron Manufacturing Improvements Support Its 2027 Debut? | Neutral | 2026-11-30 06:35 |
+| Could Investing $10,000 in Rocket Lab Make You a Millionaire? | Neutral | 2026-11-30 06:31 |
+| Rocket Lab’s Visibility is Precisely Why It Separates From AST Space Mobile Into 2027 | Neutral | 2026-11-30 06:15 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $50.88 | 78% upside to mean PT $90.32 |
+| Strong Buy | $53.85 | 68% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

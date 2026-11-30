@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $133.59 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1814.3B
-- **P/E Ratio**: 556.62
+- **Current Price**: $135.75 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1843.6B
+- **P/E Ratio**: 565.62
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 49.4
-- **SMA20/SMA50**: $135.96 / $146.17
-- **Bollinger Bands**: $124.11 - $147.80 (Width: 17.4%, %B: 0.400)
+- **RSI**: 43.9
+- **SMA20/SMA50**: $136.01 / $145.83
+- **Bollinger Bands**: $124.18 - $147.84 (Width: 17.4%, %B: 0.489)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $124.11 - $147.80 (Width: 17.4%)
-- %B: 0.40 - Middle range
+- RSI 44 - Neutral
+- BB: $124.18 - $147.84 (Width: 17.4%)
+- %B: 0.49 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Everyone is looking at Elon wrong | Neutral | 2026-11-30 06:00 |
-| Elon Musk Says Google Wants More SpaceX Power. A $920 Million Monthly Deal Could Get Bigger | Neutral | 2026-11-30 05:24 |
-| SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports | Neutral | 2026-11-30 05:19 |
-| SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks | Neutral | 2026-11-30 05:18 |
-| Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Hold | Neutral | 2026-11-30 05:13 |
+| Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX | Neutral | 2026-11-30 08:01 |
+| Tesla stock rises, SpaceX shares slip as merger talks advance | Neutral | 2026-11-30 07:59 |
+| Tesla and SpaceX Are Reportedly Haggling Over the Merger Price | Neutral | 2026-11-30 07:53 |
+| What Tesla Holders Pay For Beyond Cars | Neutral | 2026-11-30 07:38 |
+| SpaceX Shares Fall 2.1% as Reported Tesla Merger Talks Raise Shareholder Dilution Concerns | Neutral | 2026-11-30 07:34 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $133.59 | 92% upside to mean PT $256.25 |
+| Strong Buy | $135.75 | 89% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
