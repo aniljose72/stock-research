@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $135.75 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1843.6B
-- **P/E Ratio**: 565.62
+- **Current Price**: $136.76 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1857.3B
+- **P/E Ratio**: 569.83
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.9
-- **SMA20/SMA50**: $136.01 / $145.83
-- **Bollinger Bands**: $124.18 - $147.84 (Width: 17.4%, %B: 0.489)
+- **RSI**: 45.0
+- **SMA20/SMA50**: $136.06 / $145.85
+- **Bollinger Bands**: $124.22 - $147.89 (Width: 17.4%, %B: 0.530)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $124.18 - $147.84 (Width: 17.4%)
-- %B: 0.49 - Middle range
+- RSI 45 - Neutral
+- BB: $124.22 - $147.89 (Width: 17.4%)
+- %B: 0.53 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX | Neutral | 2026-11-30 08:01 |
-| Tesla stock rises, SpaceX shares slip as merger talks advance | Neutral | 2026-11-30 07:59 |
-| Tesla and SpaceX Are Reportedly Haggling Over the Merger Price | Neutral | 2026-11-30 07:53 |
-| What Tesla Holders Pay For Beyond Cars | Neutral | 2026-11-30 07:38 |
-| SpaceX Shares Fall 2.1% as Reported Tesla Merger Talks Raise Shareholder Dilution Concerns | Neutral | 2026-11-30 07:34 |
+| Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption | Neutral | 2026-11-30 09:52 |
+| Elon Musk's companies are one big AI bet, but is Grok falling behind? | Neutral | 2026-11-30 09:44 |
+| Tesla At $400 Is A Bet, Not Today's Cash | Neutral | 2026-11-30 09:33 |
+| Tesla–SpaceX merger could happen before the end of the year: WSJ | Neutral | 2026-11-30 09:03 |
+| Musk Adds “Almost a Gigawatt” to Colossus 2. SpaceX Needs 10 More Gigawatts to Hit Its 2027 Target,  | Neutral | 2026-11-30 09:00 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $135.75 | 89% upside to mean PT $256.25 |
+| Strong Buy | $136.76 | 87% upside to mean PT $256.25 |
 
 > **Consensus**: Mean PT: $256.25; Median PT: $247.50; Analysts leaning bullish
 
