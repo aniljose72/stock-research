@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.35 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1865.4B
-- **P/E Ratio**: 572.29
+- **Current Price**: $137.97 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1873.5B
+- **P/E Ratio**: 574.79
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.7
-- **SMA20/SMA50**: $136.17 / $145.58
-- **Bollinger Bands**: $124.29 - $148.04 (Width: 17.4%, %B: 0.550)
+- **RSI**: 45.2
+- **SMA20/SMA50**: $136.20 / $145.60
+- **Bollinger Bands**: $124.31 - $148.08 (Width: 17.5%, %B: 0.574)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 45 - Neutral
-- BB: $124.29 - $148.04 (Width: 17.4%)
-- %B: 0.55 - Middle range
+- BB: $124.31 - $148.08 (Width: 17.5%)
+- %B: 0.57 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Bloom Energy stock jumps on report that SpaceX plans fuel cells for Texas AI data center | Neutral | 2026-12-01 09:47 |
-| Dan Loeb Is Betting Big on SpaceX: His Stake Grew 5.4x Last Quarter to $148 Million | Neutral | 2026-12-01 09:45 |
-| Satellite Direct-to-Device (D2D) Report Forecasts Operator Wholesale Revenue Growth from $0.91 Billi | Neutral | 2026-12-01 09:43 |
-| Will Tesla Stock Hit $500 in December? Here Are the Odds. | Neutral | 2026-12-01 09:06 |
-| What is Class A common stock? SpaceX stock for kids explained | Neutral | 2026-12-01 09:00 |
+| SpaceX's AI Plans Could Be Worth Nearly 7 Times Bloom Energy's 2025 Revenue | Neutral | 2026-12-01 13:56 |
+| SpaceX Is Reportedly Turning to Bloom Energy for AI Power. This Clean Energy ETF Had Nearly 9% in th | Neutral | 2026-12-01 13:31 |
+| Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Co | Neutral | 2026-12-01 13:19 |
+| SpaceX Just Sent Bloom Energy Stock Price Soaring, but You May Not Be Too Late for Liftoff | Neutral | 2026-12-01 13:16 |
+| Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA | Neutral | 2026-12-01 13:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.35 | 86% upside to mean PT $255.19 |
+| Strong Buy | $137.97 | 85% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
