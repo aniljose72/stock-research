@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $136.30 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1851.1B
-- **P/E Ratio**: 567.92
+- **Current Price**: $137.92 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1873.1B
+- **P/E Ratio**: 574.67
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.5
-- **SMA20/SMA50**: $136.04 / $145.84
-- **Bollinger Bands**: $124.20 - $147.87 (Width: 17.4%, %B: 0.511)
+- **RSI**: 46.2
+- **SMA20/SMA50**: $136.12 / $145.87
+- **Bollinger Bands**: $124.26 - $147.98 (Width: 17.4%, %B: 0.576)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $124.20 - $147.87 (Width: 17.4%)
-- %B: 0.51 - Middle range
+- RSI 46 - Neutral
+- BB: $124.26 - $147.98 (Width: 17.4%)
+- %B: 0.58 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla-SpaceX merger: Key synergies, opportunities and risks for investors | Neutral | 2026-11-30 13:18 |
-| Anthropic stock adds $350B in 3 days and heads for a record close | Neutral | 2026-11-30 13:12 |
-| SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile | Neutral | 2026-11-30 12:48 |
-| if SpaceX and Tesla both died, this is what Elon would do. | Neutral | 2026-11-30 12:34 |
-| SpaceX Stock Is Falling and a Merger With Tesla Is on the Horizon. Is Now the Time to Buy? | Neutral | 2026-11-30 12:18 |
+| SpaceX denies Starlink Iran report, but pricing questions linger | Neutral | 2026-12-01 06:03 |
+| Why Bloom Energy Stock Jumps. SpaceX Gives the Fuel Cell Maker a Major Boost | Neutral | 2026-12-01 05:52 |
+| Elon Musk's SpaceX Gives Bloom Energy Stock Massive Boost | Neutral | 2026-12-01 05:45 |
+| Could SpaceX And Anthropic's IPOs Undermine a Pillar of The Stock Market? Investment Firm Warns Of P | Neutral | 2026-12-01 05:41 |
+| Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open  | Neutral | 2026-12-01 05:31 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $136.30 | 87% upside to mean PT $255.19 |
+| Strong Buy | $137.92 | 85% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
