@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $54.27 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $36.5B
+- **Current Price**: $56.58 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $40.42 - $151.00
-- **RSI**: 44.8
-- **SMA20/SMA50**: $54.05 / $59.85
-- **Bollinger Bands**: $41.78 - $66.31 (Width: 45.4%, %B: 0.509)
+- **RSI**: 42.8
+- **SMA20/SMA50**: $54.27 / $59.59
+- **Bollinger Bands**: $41.99 - $66.55 (Width: 45.2%, %B: 0.594)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $41.78 - $66.31 (Width: 45.4%)
-- %B: 0.51 - Middle range
+- RSI 43 - Neutral
+- BB: $41.99 - $66.55 (Width: 45.2%)
+- %B: 0.59 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| 5 Stocks That Will Go To The Moon in 2027 | Neutral | 2026-12-01 06:02 |
 | Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machi | Neutral | 2026-11-30 11:47 |
 | Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind | Neutral | 2026-11-30 11:45 |
 | Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings | Neutral | 2026-11-30 11:35 |
 | Can ASTS Cut Its Launch Reliance With the Planned Blacklift Rocket? | Neutral | 2026-11-30 11:28 |
-| Cantor Says RKLB Stock Is ‘Materially Undervalued,’ Sees This As A ‘Great Entry Point’ | Neutral | 2026-11-30 11:04 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $54.27 | 66% upside to mean PT $90.32 |
+| Strong Buy | $56.58 | 60% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
