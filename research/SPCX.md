@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $138.92 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1886.7B
-- **P/E Ratio**: 578.83
+- **Current Price**: $137.35 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1865.4B
+- **P/E Ratio**: 572.29
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 46.2
-- **SMA20/SMA50**: $136.24 / $145.62
-- **Bollinger Bands**: $124.32 - $148.17 (Width: 17.5%, %B: 0.612)
+- **RSI**: 44.7
+- **SMA20/SMA50**: $136.17 / $145.58
+- **Bollinger Bands**: $124.29 - $148.04 (Width: 17.4%, %B: 0.550)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $124.32 - $148.17 (Width: 17.5%)
-- %B: 0.61 - Middle range
+- RSI 45 - Neutral
+- BB: $124.29 - $148.04 (Width: 17.4%)
+- %B: 0.55 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Deal Could Lock In Over 80% Of Bloom Energy’s Projected Output Through 2030, Add $11 In Cumul | Neutral | 2026-12-01 07:34 |
-| Elon Musk Hails SpaceX’s Nearly 1-Gigawatt Power Boost for Colossus 2, Says Starbase Is Moving Faste | Neutral | 2026-12-01 07:00 |
-| Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028 | Neutral | 2026-12-01 07:00 |
-| A SpaceX Permit Filing Sends Bloom Energy Stock Up 18% | Neutral | 2026-12-01 06:57 |
-| Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says | Neutral | 2026-12-01 06:51 |
+| Bloom Energy stock jumps on report that SpaceX plans fuel cells for Texas AI data center | Neutral | 2026-12-01 09:47 |
+| Dan Loeb Is Betting Big on SpaceX: His Stake Grew 5.4x Last Quarter to $148 Million | Neutral | 2026-12-01 09:45 |
+| Satellite Direct-to-Device (D2D) Report Forecasts Operator Wholesale Revenue Growth from $0.91 Billi | Neutral | 2026-12-01 09:43 |
+| Will Tesla Stock Hit $500 in December? Here Are the Odds. | Neutral | 2026-12-01 09:06 |
+| What is Class A common stock? SpaceX stock for kids explained | Neutral | 2026-12-01 09:00 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $138.92 | 84% upside to mean PT $255.19 |
+| Strong Buy | $137.35 | 86% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
