@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.50 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1867.4B
-- **P/E Ratio**: 572.92
+- **Current Price**: $137.03 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1860.6B
+- **P/E Ratio**: 570.83
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.8
-- **SMA20/SMA50**: $136.17 / $145.59
-- **Bollinger Bands**: $124.30 - $148.05 (Width: 17.4%, %B: 0.556)
+- **RSI**: 47.3
+- **SMA20/SMA50**: $135.96 / $145.23
+- **Bollinger Bands**: $124.32 - $147.60 (Width: 17.1%, %B: 0.546)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $124.30 - $148.05 (Width: 17.4%)
-- %B: 0.56 - Middle range
+- RSI 47 - Neutral
+- BB: $124.32 - $147.60 (Width: 17.1%)
+- %B: 0.55 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At  | Neutral | 2026-12-02 05:52 |
-| Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock | Neutral | 2026-12-02 05:50 |
-| SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher | Neutral | 2026-12-02 05:37 |
-| Donald Trump Jr.'s 1789 Capital backed 5 of the same AI companies as Nvidia, drawing Democratic conc | Neutral | 2026-12-02 04:15 |
-| Market Chatter: Ukrainian-American Groups Urge FCC to Block SpaceX Spectrum Deal | Neutral | 2026-12-02 03:18 |
+| CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says ‘Execution Is Now Clearly In Question’: Je | Neutral | 2026-12-02 07:36 |
+| Quantum Cyber Unveils US-Manufactured GMUL 16 Drone Following Preliminary Flight Testing | Neutral | 2026-12-02 07:23 |
+| Elon Musk's ambitious Starlink expansion hits a new roadblock | Neutral | 2026-12-02 06:23 |
+| Musk Says Joining Tesla and SpaceX Is “A Good Idea”—The Hidden Clue Is What Comes First | Neutral | 2026-12-02 06:15 |
+| SpaceX Stock Falls as Ukraine Groups Challenge Musk's Starlink Deal With the FCC | Neutral | 2026-12-02 06:09 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.50 | 86% upside to mean PT $255.19 |
+| Strong Buy | $137.03 | 86% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

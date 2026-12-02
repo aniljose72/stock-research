@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $58.19 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $39.2B
+- **Current Price**: $58.15 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $41.50 - $151.00
-- **RSI**: 44.9
-- **SMA20/SMA50**: $54.35 / $59.62
-- **Bollinger Bands**: $41.99 - $66.72 (Width: 45.5%, %B: 0.655)
+- **RSI**: 40.2
+- **SMA20/SMA50**: $54.54 / $59.34
+- **Bollinger Bands**: $42.06 - $67.02 (Width: 45.8%, %B: 0.645)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $41.99 - $66.72 (Width: 45.5%)
-- %B: 0.66 - Middle range
+- RSI 40 - Neutral
+- BB: $42.06 - $67.02 (Width: 45.8%)
+- %B: 0.65 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Is Rocket Lab Stock Increasing Your Market Risk? | Neutral | 2026-12-02 07:44 |
+| Space Stocks Rebound, but Gains Stay Concentrated in Execution-Led Names | Neutral | 2026-12-02 07:37 |
 | SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher | Neutral | 2026-12-02 05:37 |
 | Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split | Neutral | 2026-12-02 05:11 |
 | Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me | Neutral | 2026-12-01 21:33 |
-| RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Agai | Neutral | 2026-12-01 19:56 |
-| What Just Happened To Rocket Lab Stock? | Neutral | 2026-12-01 13:13 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $58.19 | 55% upside to mean PT $90.32 |
+| Strong Buy | $58.15 | 55% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
