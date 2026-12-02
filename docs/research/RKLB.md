@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $58.26 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $39.2B
+- **Current Price**: $58.62 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $41.50 - $151.00
-- **RSI**: 40.3
-- **SMA20/SMA50**: $54.54 / $59.35
-- **Bollinger Bands**: $42.06 - $67.03 (Width: 45.8%, %B: 0.649)
+- **RSI**: 40.9
+- **SMA20/SMA50**: $54.56 / $59.35
+- **Bollinger Bands**: $42.05 - $67.07 (Width: 45.9%, %B: 0.662)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 40 - Neutral
-- BB: $42.06 - $67.03 (Width: 45.8%)
-- %B: 0.65 - Middle range
+- RSI 41 - Neutral
+- BB: $42.05 - $67.07 (Width: 45.9%)
+- %B: 0.66 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a ‘Forever Floor’ Out of $30? | Neutral | 2026-12-02 14:04 |
+| Down 66%, Is Rocket Lab Stock a Buy for 2027? | Neutral | 2026-12-02 14:01 |
+| If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It | Neutral | 2026-12-02 12:35 |
+| This Company’s Backlog Could Tell Investors Something Important About Its Future | Neutral | 2026-12-02 12:03 |
 | Is Rocket Lab Stock Increasing Your Market Risk? | Neutral | 2026-12-02 07:44 |
-| Space Stocks Rebound, but Gains Stay Concentrated in Execution-Led Names | Neutral | 2026-12-02 07:37 |
-| SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher | Neutral | 2026-12-02 05:37 |
-| Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split | Neutral | 2026-12-02 05:11 |
-| AST SpaceMobile Soars 25% in a Week, but Two Analysts Just Cut Their Targets to $30 | Neutral | 2026-12-02 01:01 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $58.26 | 55% upside to mean PT $90.32 |
+| Strong Buy | $58.62 | 54% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $138.67 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1883.0B
-- **P/E Ratio**: 577.71
+- **Current Price**: $139.76 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1898.1B
+- **P/E Ratio**: 582.33
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 48.9
-- **SMA20/SMA50**: $136.04 / $145.27
-- **Bollinger Bands**: $124.35 - $147.73 (Width: 17.2%, %B: 0.612)
+- **RSI**: 50.0
+- **SMA20/SMA50**: $136.10 / $145.29
+- **Bollinger Bands**: $124.34 - $147.85 (Width: 17.3%, %B: 0.656)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $124.35 - $147.73 (Width: 17.2%)
-- %B: 0.61 - Middle range
+- RSI 50 - Neutral
+- BB: $124.34 - $147.85 (Width: 17.3%)
+- %B: 0.66 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says | Neutral | 2026-12-02 09:53 |
-| Alphabet Has 95% of Its Investment Portfolio in 1 Incredible AI Stock | Neutral | 2026-12-02 09:42 |
-| Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy | Neutral | 2026-12-02 09:36 |
-| Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good? | Neutral | 2026-12-02 09:20 |
-| Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing | Neutral | 2026-12-02 09:19 |
+| AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a ‘Forever Floor’ Out of $30? | Neutral | 2026-12-02 14:04 |
+| A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way | Neutral | 2026-12-02 13:36 |
+| OpenAI's cash burn raises the stakes before its own IPO | Neutral | 2026-12-02 13:00 |
+| Anthropic Just Rallied 34% in a Week. The Bulls Say ANT Stock Will Never Touch $100 Again. Are They  | Neutral | 2026-12-02 12:53 |
+| How investors should think about niche ETFs | Neutral | 2026-12-02 12:53 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $138.67 | 84% upside to mean PT $255.19 |
+| Strong Buy | $139.76 | 83% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
