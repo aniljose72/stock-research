@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $58.30 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $58.19 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $39.2B
 - **P/E Ratio**: N/A
-- **52-Week Range**: $40.42 - $151.00
-- **RSI**: 45.0
-- **SMA20/SMA50**: $54.36 / $59.62
-- **Bollinger Bands**: $41.99 - $66.73 (Width: 45.5%, %B: 0.660)
+- **52-Week Range**: $41.50 - $151.00
+- **RSI**: 44.9
+- **SMA20/SMA50**: $54.35 / $59.62
+- **Bollinger Bands**: $41.99 - $66.72 (Width: 45.5%, %B: 0.655)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 45 - Neutral
-- BB: $41.99 - $66.73 (Width: 45.5%)
+- BB: $41.99 - $66.72 (Width: 45.5%)
 - %B: 0.66 - Middle range
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher | Neutral | 2026-12-02 05:37 |
+| Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split | Neutral | 2026-12-02 05:11 |
+| Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me | Neutral | 2026-12-01 21:33 |
+| RKLB Stock Slips Overnight: Rocket Lab CFO Files To Sell $7.6M In Shares — Traders Weigh Upside Agai | Neutral | 2026-12-01 19:56 |
 | What Just Happened To Rocket Lab Stock? | Neutral | 2026-12-01 13:13 |
-| Rocket Lab’s $3.57 Billion Opportunity Could Make 2027 a Defining Year for Investors | Neutral | 2026-12-01 10:04 |
-| What Happens To Rocket Lab Stock If Neutron Slips Again? | Neutral | 2026-12-01 07:55 |
-| 5 Stocks That Will Go To The Moon in 2027 | Neutral | 2026-12-01 06:02 |
-| Are Rocket Lab’s Neutron Deals Really Pricing Over $64 Million a Launch? Here’s the Upside Scenario | Neutral | 2026-12-01 00:53 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $58.30 | 55% upside to mean PT $90.32 |
+| Strong Buy | $58.19 | 55% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

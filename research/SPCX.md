@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.97 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1873.5B
-- **P/E Ratio**: 574.79
+- **Current Price**: $137.50 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1867.4B
+- **P/E Ratio**: 572.92
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 45.2
-- **SMA20/SMA50**: $136.20 / $145.60
-- **Bollinger Bands**: $124.31 - $148.08 (Width: 17.5%, %B: 0.574)
+- **RSI**: 44.8
+- **SMA20/SMA50**: $136.17 / $145.59
+- **Bollinger Bands**: $124.30 - $148.05 (Width: 17.4%, %B: 0.556)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 45 - Neutral
-- BB: $124.31 - $148.08 (Width: 17.5%)
-- %B: 0.57 - Middle range
+- BB: $124.30 - $148.05 (Width: 17.4%)
+- %B: 0.56 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX's AI Plans Could Be Worth Nearly 7 Times Bloom Energy's 2025 Revenue | Neutral | 2026-12-01 13:56 |
-| SpaceX Is Reportedly Turning to Bloom Energy for AI Power. This Clean Energy ETF Had Nearly 9% in th | Neutral | 2026-12-01 13:31 |
-| Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Co | Neutral | 2026-12-01 13:19 |
-| SpaceX Just Sent Bloom Energy Stock Price Soaring, but You May Not Be Too Late for Liftoff | Neutral | 2026-12-01 13:16 |
-| Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA | Neutral | 2026-12-01 13:05 |
+| Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At  | Neutral | 2026-12-02 05:52 |
+| Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock | Neutral | 2026-12-02 05:50 |
+| SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher | Neutral | 2026-12-02 05:37 |
+| Donald Trump Jr.'s 1789 Capital backed 5 of the same AI companies as Nvidia, drawing Democratic conc | Neutral | 2026-12-02 04:15 |
+| Market Chatter: Ukrainian-American Groups Urge FCC to Block SpaceX Spectrum Deal | Neutral | 2026-12-02 03:18 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.97 | 85% upside to mean PT $255.19 |
+| Strong Buy | $137.50 | 86% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $30.25 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $12.1B
+- **Current Price**: $29.55 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $11.8B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 43.8
-- **SMA20/SMA50**: $30.05 / $42.10
-- **Bollinger Bands**: $20.87 - $39.24 (Width: 61.1%, %B: 0.511)
+- **RSI**: 42.3
+- **SMA20/SMA50**: $30.02 / $42.08
+- **Bollinger Bands**: $20.83 - $39.21 (Width: 61.2%, %B: 0.475)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $20.87 - $39.24 (Width: 61.1%)
-- %B: 0.51 - Middle range
+- RSI 42 - Neutral
+- BB: $20.83 - $39.21 (Width: 61.2%)
+- %B: 0.47 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Why AST SpaceMobile Stock Just Popped | Neutral | 2026-11-30 13:01 |
-| AST SpaceMobile Gets an Upgrade With a Catch | Neutral | 2026-11-30 12:36 |
-| Barclays upgrades ViaSat, AST SpaceMobile as spectrum drives sector value | Neutral | 2026-11-30 12:21 |
-| Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind | Neutral | 2026-11-30 11:45 |
-| Can ASTS Cut Its Launch Reliance With the Planned Blacklift Rocket? | Neutral | 2026-11-30 11:28 |
+| AST SpaceMobile (ASTS) Is Featured In A 2030 Satellite D2D Growth Forecast | Neutral | 2026-12-01 20:09 |
+| Dan Loeb Is Betting Big on SpaceX: His Stake Grew 5.4x Last Quarter to $148 Million | Neutral | 2026-12-01 09:45 |
+| Satellite Direct-to-Device (D2D) Report Forecasts Operator Wholesale Revenue Growth from $0.91 Billi | Neutral | 2026-12-01 09:43 |
+| AST SpaceMobile (ASTS): A Satellite Broadband Bet That Needs Time and Money | Neutral | 2026-12-01 06:05 |
+| SpaceX Won a $4.16 Billion No-Bid Pentagon Contract. Senators Want to Block the Next One | Neutral | 2026-12-01 03:06 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $30.25 | 84% upside to mean PT $55.68 |
+| Strong Buy | $29.55 | 88% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
