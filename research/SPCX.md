@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.03 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1860.6B
-- **P/E Ratio**: 570.83
+- **Current Price**: $138.67 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1883.0B
+- **P/E Ratio**: 577.71
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 47.3
-- **SMA20/SMA50**: $135.96 / $145.23
-- **Bollinger Bands**: $124.32 - $147.60 (Width: 17.1%, %B: 0.546)
+- **RSI**: 48.9
+- **SMA20/SMA50**: $136.04 / $145.27
+- **Bollinger Bands**: $124.35 - $147.73 (Width: 17.2%, %B: 0.612)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 47 - Neutral
-- BB: $124.32 - $147.60 (Width: 17.1%)
-- %B: 0.55 - Middle range
+- RSI 49 - Neutral
+- BB: $124.35 - $147.73 (Width: 17.2%)
+- %B: 0.61 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says ‘Execution Is Now Clearly In Question’: Je | Neutral | 2026-12-02 07:36 |
-| Quantum Cyber Unveils US-Manufactured GMUL 16 Drone Following Preliminary Flight Testing | Neutral | 2026-12-02 07:23 |
-| Elon Musk's ambitious Starlink expansion hits a new roadblock | Neutral | 2026-12-02 06:23 |
-| Musk Says Joining Tesla and SpaceX Is “A Good Idea”—The Hidden Clue Is What Comes First | Neutral | 2026-12-02 06:15 |
-| SpaceX Stock Falls as Ukraine Groups Challenge Musk's Starlink Deal With the FCC | Neutral | 2026-12-02 06:09 |
+| Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says | Neutral | 2026-12-02 09:53 |
+| Alphabet Has 95% of Its Investment Portfolio in 1 Incredible AI Stock | Neutral | 2026-12-02 09:42 |
+| Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy | Neutral | 2026-12-02 09:36 |
+| Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good? | Neutral | 2026-12-02 09:20 |
+| Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing | Neutral | 2026-12-02 09:19 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.03 | 86% upside to mean PT $255.19 |
+| Strong Buy | $138.67 | 84% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
