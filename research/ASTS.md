@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $30.22 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $30.13 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $12.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 37.0
+- **RSI**: 36.7
 - **SMA20/SMA50**: $29.67 / $41.41
-- **Bollinger Bands**: $21.11 - $38.23 (Width: 57.7%, %B: 0.532)
+- **Bollinger Bands**: $21.11 - $38.22 (Width: 57.7%, %B: 0.527)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [ASTS, Finance, Analysis]
 
 ## Technical Notes
 - RSI 37 - Neutral
-- BB: $21.11 - $38.23 (Width: 57.7%)
+- BB: $21.11 - $38.22 (Width: 57.7%)
 - %B: 0.53 - Middle range
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile (ASTS) Is Featured In A 2030 Satellite D2D Growth Forecast | Neutral | 2026-12-01 20:09 |
-| Dan Loeb Is Betting Big on SpaceX: His Stake Grew 5.4x Last Quarter to $148 Million | Neutral | 2026-12-01 09:45 |
-| Satellite Direct-to-Device (D2D) Report Forecasts Operator Wholesale Revenue Growth from $0.91 Billi | Neutral | 2026-12-01 09:43 |
-| AST SpaceMobile (ASTS): A Satellite Broadband Bet That Needs Time and Money | Neutral | 2026-12-01 06:05 |
-| SpaceX Won a $4.16 Billion No-Bid Pentagon Contract. Senators Want to Block the Next One | Neutral | 2026-12-01 03:06 |
+| 3 Satellite Stocks to Watch After Nvidia’s Space AI Push | Neutral | 2026-12-02 14:12 |
+| AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a ‘Forever Floor’ Out of $30? | Neutral | 2026-12-02 14:04 |
+| If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It | Neutral | 2026-12-02 12:35 |
+| This Company’s Backlog Could Tell Investors Something Important About Its Future | Neutral | 2026-12-02 12:03 |
+| Is AST SpaceMobile Stock Riskier Than It Feels? | Neutral | 2026-12-02 08:20 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $30.22 | 84% upside to mean PT $55.68 |
+| Strong Buy | $30.13 | 85% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 

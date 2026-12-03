@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.76 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1898.1B
-- **P/E Ratio**: 582.33
+- **Current Price**: $139.87 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1899.6B
+- **P/E Ratio**: 582.79
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 50.0
+- **RSI**: 50.1
 - **SMA20/SMA50**: $136.10 / $145.29
-- **Bollinger Bands**: $124.34 - $147.85 (Width: 17.3%, %B: 0.656)
+- **Bollinger Bands**: $124.34 - $147.86 (Width: 17.3%, %B: 0.660)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 50 - Neutral
-- BB: $124.34 - $147.85 (Width: 17.3%)
+- BB: $124.34 - $147.86 (Width: 17.3%)
 - %B: 0.66 - Middle range
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a ‘Forever Floor’ Out of $30? | Neutral | 2026-12-02 14:04 |
-| A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way | Neutral | 2026-12-02 13:36 |
-| OpenAI's cash burn raises the stakes before its own IPO | Neutral | 2026-12-02 13:00 |
-| Anthropic Just Rallied 34% in a Week. The Bulls Say ANT Stock Will Never Touch $100 Again. Are They  | Neutral | 2026-12-02 12:53 |
-| How investors should think about niche ETFs | Neutral | 2026-12-02 12:53 |
+| Sam Altman’s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New  | Neutral | 2026-12-03 05:30 |
+| Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays | Neutral | 2026-12-03 05:30 |
+| SpaceX Mentions in Local Meetings Surge as Data Centers Rise | Neutral | 2026-12-03 05:28 |
+| Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger | Neutral | 2026-12-03 05:15 |
+| SpaceX Is Trading Around Its $135 IPO Price. Here’s What a $5,000 Investment Could Be Worth By 2027. | Neutral | 2026-12-03 04:50 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.76 | 83% upside to mean PT $255.19 |
+| Strong Buy | $139.87 | 82% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
