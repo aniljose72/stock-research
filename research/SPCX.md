@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $138.66 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1883.3B
-- **P/E Ratio**: 577.79
+- **Current Price**: $139.94 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1900.5B
+- **P/E Ratio**: 583.08
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 48.8
-- **SMA20/SMA50**: $136.24 / $145.10
-- **Bollinger Bands**: $124.42 - $148.06 (Width: 17.4%, %B: 0.602)
+- **RSI**: 50.0
+- **SMA20/SMA50**: $136.30 / $145.12
+- **Bollinger Bands**: $124.42 - $148.19 (Width: 17.4%, %B: 0.653)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $124.42 - $148.06 (Width: 17.4%)
-- %B: 0.60 - Middle range
+- RSI 50 - Neutral
+- BB: $124.42 - $148.19 (Width: 17.4%)
+- %B: 0.65 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Prints $4.4B in Q3 Profit While Rocket Lab Pushes Neutron to 2027—Choose Proven Scale or Chal | Neutral | 2026-12-03 09:45 |
-| Elon Musk is giving kids SpaceX shares. Here's how to get them. | Neutral | 2026-12-03 09:43 |
-| Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings | Neutral | 2026-12-03 09:36 |
-| AT&T challenges Elon Musk's ambitious $8 billion deal | Neutral | 2026-12-03 09:14 |
-| Why Is Constellation Energy (CEG) Back In Focus For AI Power Demand? | Neutral | 2026-12-03 09:09 |
+| Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback? | Neutral | 2026-12-03 13:42 |
+| Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behavin | Neutral | 2026-12-03 13:25 |
+| 1 Glaring Reason to Own SpaceX Stock in 2027 | Neutral | 2026-12-03 13:25 |
+| How Many SpaceX Shares Could Tesla Investors Get in a Merger? | Neutral | 2026-12-03 13:17 |
+| Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin | Neutral | 2026-12-03 12:54 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $138.66 | 84% upside to mean PT $255.19 |
+| Strong Buy | $139.94 | 82% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
