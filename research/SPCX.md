@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.71 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1897.4B
-- **P/E Ratio**: 582.13
+- **Current Price**: $138.66 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1883.3B
+- **P/E Ratio**: 577.79
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 49.8
-- **SMA20/SMA50**: $136.29 / $145.12
-- **Bollinger Bands**: $124.42 - $148.16 (Width: 17.4%, %B: 0.644)
+- **RSI**: 48.8
+- **SMA20/SMA50**: $136.24 / $145.10
+- **Bollinger Bands**: $124.42 - $148.06 (Width: 17.4%, %B: 0.602)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 50 - Neutral
-- BB: $124.42 - $148.16 (Width: 17.4%)
-- %B: 0.64 - Middle range
+- RSI 49 - Neutral
+- BB: $124.42 - $148.06 (Width: 17.4%)
+- %B: 0.60 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| OpenAI and Elon Musk’s SpaceX Strike a Surprise AI Coding Deal | Neutral | 2026-12-03 07:37 |
-| Parallax Space Emerges from Stealth Following Successful Launches on SpaceX Transporter-17 and Trans | Neutral | 2026-12-03 07:30 |
-| Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weig | Neutral | 2026-12-03 07:26 |
-| Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It. | Neutral | 2026-12-03 07:15 |
-| Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have. | Neutral | 2026-12-03 07:10 |
+| SpaceX Prints $4.4B in Q3 Profit While Rocket Lab Pushes Neutron to 2027—Choose Proven Scale or Chal | Neutral | 2026-12-03 09:45 |
+| Elon Musk is giving kids SpaceX shares. Here's how to get them. | Neutral | 2026-12-03 09:43 |
+| Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings | Neutral | 2026-12-03 09:36 |
+| AT&T challenges Elon Musk's ambitious $8 billion deal | Neutral | 2026-12-03 09:14 |
+| Why Is Constellation Energy (CEG) Back In Focus For AI Power Demand? | Neutral | 2026-12-03 09:09 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.71 | 83% upside to mean PT $255.19 |
+| Strong Buy | $138.66 | 84% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
