@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.87 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1899.6B
-- **P/E Ratio**: 582.79
+- **Current Price**: $139.71 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1897.4B
+- **P/E Ratio**: 582.13
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 50.1
-- **SMA20/SMA50**: $136.10 / $145.29
-- **Bollinger Bands**: $124.34 - $147.86 (Width: 17.3%, %B: 0.660)
+- **RSI**: 49.8
+- **SMA20/SMA50**: $136.29 / $145.12
+- **Bollinger Bands**: $124.42 - $148.16 (Width: 17.4%, %B: 0.644)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 50 - Neutral
-- BB: $124.34 - $147.86 (Width: 17.3%)
-- %B: 0.66 - Middle range
+- BB: $124.42 - $148.16 (Width: 17.4%)
+- %B: 0.64 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Sam Altman’s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New  | Neutral | 2026-12-03 05:30 |
-| Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays | Neutral | 2026-12-03 05:30 |
-| SpaceX Mentions in Local Meetings Surge as Data Centers Rise | Neutral | 2026-12-03 05:28 |
-| Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger | Neutral | 2026-12-03 05:15 |
-| SpaceX Is Trading Around Its $135 IPO Price. Here’s What a $5,000 Investment Could Be Worth By 2027. | Neutral | 2026-12-03 04:50 |
+| OpenAI and Elon Musk’s SpaceX Strike a Surprise AI Coding Deal | Neutral | 2026-12-03 07:37 |
+| Parallax Space Emerges from Stealth Following Successful Launches on SpaceX Transporter-17 and Trans | Neutral | 2026-12-03 07:30 |
+| Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weig | Neutral | 2026-12-03 07:26 |
+| Tesla-SpaceX Merger Odds on Kalshi Top 75%. Here's Why Investors Might Love It. | Neutral | 2026-12-03 07:15 |
+| Own a Nasdaq-100 Index Fund? Here's How Much SpaceX Stock You Already Have. | Neutral | 2026-12-03 07:10 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.87 | 82% upside to mean PT $255.19 |
+| Strong Buy | $139.71 | 83% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
