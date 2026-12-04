@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $131.11 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1780.6B
-- **P/E Ratio**: 546.29
+- **Current Price**: $131.89 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1791.2B
+- **P/E Ratio**: 549.55
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.4
-- **SMA20/SMA50**: $136.62 / $144.76
-- **Bollinger Bands**: $126.07 - $147.16 (Width: 15.4%, %B: 0.239)
+- **RSI**: 43.9
+- **SMA20/SMA50**: $136.66 / $144.78
+- **Bollinger Bands**: $126.19 - $147.12 (Width: 15.3%, %B: 0.272)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 43 - Neutral
-- BB: $126.07 - $147.16 (Width: 15.4%)
-- %B: 0.24 - Middle range
+- RSI 44 - Neutral
+- BB: $126.19 - $147.12 (Width: 15.3%)
+- %B: 0.27 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Anthropic stock to join Nasdaq-100 on Dec. 21 | Neutral | 2026-12-04 07:54 |
-| Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study | Neutral | 2026-12-04 07:39 |
-| Wall Street Analyst Says It's Time to "Own the Leader" in AI. He's Not Talking About NVIDIA, OpenAI, | Neutral | 2026-12-04 07:31 |
-| Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership? | Neutral | 2026-12-04 07:13 |
-| SpaceX Stock Is Taking a Hit From OpenAI’s Sales Slowdown | Neutral | 2026-12-04 07:08 |
+| Tesla Robotaxi Business Could Help Fund Other Growth Initiatives, Oppenheimer Says | Neutral | 2026-12-04 09:47 |
+| SpaceX Deal Is “The Only Way To Bail Out Tesla Shareholders,” Per New Constructs. Now, Tesla’s Chair | Neutral | 2026-12-04 09:37 |
+| Anthropic Gets Fast-Tracked Into The Nasdaq-100 Just Weeks After Its IPO. Elon Musk's SpaceX Got The | Neutral | 2026-12-04 09:34 |
+| AI coding startup Cognition now worth $78 billion | Neutral | 2026-12-04 09:31 |
+| Tesla’s Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas | Neutral | 2026-12-04 09:28 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $131.11 | 95% upside to mean PT $255.19 |
+| Strong Buy | $131.89 | 93% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
