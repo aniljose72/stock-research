@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.94 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1900.5B
-- **P/E Ratio**: 583.08
+- **Current Price**: $138.74 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1884.2B
+- **P/E Ratio**: 578.08
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 50.0
-- **SMA20/SMA50**: $136.30 / $145.12
-- **Bollinger Bands**: $124.42 - $148.19 (Width: 17.4%, %B: 0.653)
+- **RSI**: 48.9
+- **SMA20/SMA50**: $136.24 / $145.10
+- **Bollinger Bands**: $124.42 - $148.06 (Width: 17.4%, %B: 0.606)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 50 - Neutral
-- BB: $124.42 - $148.19 (Width: 17.4%)
-- %B: 0.65 - Middle range
+- RSI 49 - Neutral
+- BB: $124.42 - $148.06 (Width: 17.4%)
+- %B: 0.61 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback? | Neutral | 2026-12-03 13:42 |
-| Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behavin | Neutral | 2026-12-03 13:25 |
-| 1 Glaring Reason to Own SpaceX Stock in 2027 | Neutral | 2026-12-03 13:25 |
-| How Many SpaceX Shares Could Tesla Investors Get in a Merger? | Neutral | 2026-12-03 13:17 |
-| Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin | Neutral | 2026-12-03 12:54 |
+| OpenAI Reverses Its Cursor Cutoff After a New Deal With SpaceX. That’s Good News for Grok Build | Neutral | 2026-12-04 06:21 |
+| SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting | Neutral | 2026-12-04 06:12 |
+| Tesla Stocks Move Lower Before Shareholder Vote With No SpaceX Deal on Ballot | Neutral | 2026-12-04 06:10 |
+| Elon Musk addresses a growing fear among Bitcoin investors | Neutral | 2026-12-04 06:10 |
+| Bank of America weighs in on Tesla and SpaceX merger talks | Neutral | 2026-12-04 06:03 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.94 | 82% upside to mean PT $255.19 |
+| Strong Buy | $138.74 | 84% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

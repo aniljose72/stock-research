@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $30.61 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $12.3B
+- **Current Price**: $30.39 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $12.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 41.5
-- **SMA20/SMA50**: $29.42 / $40.82
-- **Bollinger Bands**: $21.31 - $37.52 (Width: 55.1%, %B: 0.573)
+- **RSI**: 40.9
+- **SMA20/SMA50**: $29.41 / $40.82
+- **Bollinger Bands**: $21.31 - $37.50 (Width: 55.1%, %B: 0.561)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 42 - Neutral
-- BB: $21.31 - $37.52 (Width: 55.1%)
-- %B: 0.57 - Middle range
+- RSI 41 - Neutral
+- BB: $21.31 - $37.50 (Width: 55.1%)
+- %B: 0.56 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| 3 Satellite Stocks to Watch After Nvidia’s Space AI Push | Neutral | 2026-12-02 14:12 |
-| AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a ‘Forever Floor’ Out of $30? | Neutral | 2026-12-02 14:04 |
-| If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It | Neutral | 2026-12-02 12:35 |
-| This Company’s Backlog Could Tell Investors Something Important About Its Future | Neutral | 2026-12-02 12:03 |
-| Is AST SpaceMobile Stock Riskier Than It Feels? | Neutral | 2026-12-02 08:20 |
+| SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leav | Neutral | 2026-12-03 23:23 |
+| Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dip | Neutral | 2026-12-03 11:54 |
+| Prime Delivery: Amazon Orders 120 More Launches From Blue Origin | Neutral | 2026-12-03 08:55 |
+| How Low Could AST SpaceMobile Stock Fall? | Neutral | 2026-12-03 05:51 |
+| Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More? | Neutral | 2026-12-03 03:50 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $30.61 | 82% upside to mean PT $55.68 |
+| Strong Buy | $30.39 | 83% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
