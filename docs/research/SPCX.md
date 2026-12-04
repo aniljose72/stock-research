@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $131.89 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1791.2B
-- **P/E Ratio**: 549.55
+- **Current Price**: $131.31 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1783.3B
+- **P/E Ratio**: 547.10
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.9
-- **SMA20/SMA50**: $136.66 / $144.78
-- **Bollinger Bands**: $126.19 - $147.12 (Width: 15.3%, %B: 0.272)
+- **RSI**: 43.5
+- **SMA20/SMA50**: $136.63 / $144.76
+- **Bollinger Bands**: $126.11 - $147.15 (Width: 15.4%, %B: 0.247)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $126.19 - $147.12 (Width: 15.3%)
-- %B: 0.27 - Middle range
+- BB: $126.11 - $147.15 (Width: 15.4%)
+- %B: 0.25 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla Robotaxi Business Could Help Fund Other Growth Initiatives, Oppenheimer Says | Neutral | 2026-12-04 09:47 |
-| SpaceX Deal Is “The Only Way To Bail Out Tesla Shareholders,” Per New Constructs. Now, Tesla’s Chair | Neutral | 2026-12-04 09:37 |
-| Anthropic Gets Fast-Tracked Into The Nasdaq-100 Just Weeks After Its IPO. Elon Musk's SpaceX Got The | Neutral | 2026-12-04 09:34 |
-| AI coding startup Cognition now worth $78 billion | Neutral | 2026-12-04 09:31 |
-| Tesla’s Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas | Neutral | 2026-12-04 09:28 |
+| Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky | Neutral | 2026-12-04 14:00 |
+| Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This | Neutral | 2026-12-04 13:35 |
+| Investing.com’s stocks of the week | Neutral | 2026-12-04 13:29 |
+| Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage? | Neutral | 2026-12-04 13:17 |
+| SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's | Neutral | 2026-12-04 13:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $131.89 | 93% upside to mean PT $255.19 |
+| Strong Buy | $131.31 | 94% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
