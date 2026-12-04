@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $138.74 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1884.2B
-- **P/E Ratio**: 578.08
+- **Current Price**: $131.11 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1780.6B
+- **P/E Ratio**: 546.29
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 48.9
-- **SMA20/SMA50**: $136.24 / $145.10
-- **Bollinger Bands**: $124.42 - $148.06 (Width: 17.4%, %B: 0.606)
+- **RSI**: 43.4
+- **SMA20/SMA50**: $136.62 / $144.76
+- **Bollinger Bands**: $126.07 - $147.16 (Width: 15.4%, %B: 0.239)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $124.42 - $148.06 (Width: 17.4%)
-- %B: 0.61 - Middle range
+- RSI 43 - Neutral
+- BB: $126.07 - $147.16 (Width: 15.4%)
+- %B: 0.24 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| OpenAI Reverses Its Cursor Cutoff After a New Deal With SpaceX. That’s Good News for Grok Build | Neutral | 2026-12-04 06:21 |
-| SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting | Neutral | 2026-12-04 06:12 |
-| Tesla Stocks Move Lower Before Shareholder Vote With No SpaceX Deal on Ballot | Neutral | 2026-12-04 06:10 |
-| Elon Musk addresses a growing fear among Bitcoin investors | Neutral | 2026-12-04 06:10 |
-| Bank of America weighs in on Tesla and SpaceX merger talks | Neutral | 2026-12-04 06:03 |
+| Anthropic stock to join Nasdaq-100 on Dec. 21 | Neutral | 2026-12-04 07:54 |
+| Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study | Neutral | 2026-12-04 07:39 |
+| Wall Street Analyst Says It's Time to "Own the Leader" in AI. He's Not Talking About NVIDIA, OpenAI, | Neutral | 2026-12-04 07:31 |
+| Is Bloom Energy (BE) A Bargain Following Its $24b SpaceX Partnership? | Neutral | 2026-12-04 07:13 |
+| SpaceX Stock Is Taking a Hit From OpenAI’s Sales Slowdown | Neutral | 2026-12-04 07:08 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $138.74 | 84% upside to mean PT $255.19 |
+| Strong Buy | $131.11 | 95% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

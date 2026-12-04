@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $30.39 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $12.2B
+- **Current Price**: $27.38 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $11.0B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 40.9
-- **SMA20/SMA50**: $29.41 / $40.82
-- **Bollinger Bands**: $21.31 - $37.50 (Width: 55.1%, %B: 0.561)
+- **RSI**: 39.0
+- **SMA20/SMA50**: $29.26 / $40.15
+- **Bollinger Bands**: $21.13 - $37.40 (Width: 55.6%, %B: 0.384)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,9 +32,9 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 41 - Neutral
-- BB: $21.31 - $37.50 (Width: 55.1%)
-- %B: 0.56 - Middle range
+- RSI 39 - Neutral
+- BB: $21.13 - $37.40 (Width: 55.6%)
+- %B: 0.38 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
@@ -42,10 +42,10 @@ tags: [ASTS, Finance, Analysis]
 | Event | Impact | Timeline |
 |-------|--------|----------|
 | SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leav | Neutral | 2026-12-03 23:23 |
+| Amazon’s 120 Blue Origin Launches Aim at SpaceX’s Profit Engine. Leo Trails Starlink 400-Plus to 11, | Neutral | 2026-12-03 22:21 |
 | Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dip | Neutral | 2026-12-03 11:54 |
 | Prime Delivery: Amazon Orders 120 More Launches From Blue Origin | Neutral | 2026-12-03 08:55 |
 | How Low Could AST SpaceMobile Stock Fall? | Neutral | 2026-12-03 05:51 |
-| Rocket Lab Just Gained 24% in a Week: Take Profits, or Buy More? | Neutral | 2026-12-03 03:50 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $30.39 | 83% upside to mean PT $55.68 |
+| Strong Buy | $27.38 | 103% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
