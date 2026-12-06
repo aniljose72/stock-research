@@ -8,60 +8,60 @@ tags: [MSFT, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $492.85 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $3660.0B
-- **P/E Ratio**: 25.72
+- **Current Price**: $450.00 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $3341.8B
+- **P/E Ratio**: 23.49
 - **52-Week Range**: $349.20 - $559.15
-- **RSI**: 32.4
-- **SMA20/SMA50**: $514.56 / $518.57
-- **Bollinger Bands**: $476.32 - $552.81 (Width: 14.9%, %B: 0.216)
+- **RSI**: 16.3
+- **SMA20/SMA50**: $500.55 / $515.95
+- **Bollinger Bands**: $452.43 - $548.66 (Width: 19.2%, %B: -0.025)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $637.36; Median PT: $631.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $636.18; Median PT: $630.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $637.36 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $636.18 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $870.00 / $440.00
 - **Ratings**: Strong Buy: 14, Buy: 41, Hold: 3, Sell: 0, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 32 - Neutral
-- BB: $476.32 - $552.81 (Width: 14.9%)
-- %B: 0.22 - Middle range
+- RSI 16 - Oversold
+- BB: $452.43 - $548.66 (Width: 19.2%)
+- %B: -0.03 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports | Neutral | 2026-11-29 07:22 |
-| Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic a | Neutral | 2026-11-29 05:05 |
-| Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth Th | Neutral | 2026-11-29 04:20 |
-| Shots Fired: Musk Calls Hyperscalers “an Arena of Slowpokes.” SpaceX’s Texas Site Went From Dirt to  | Neutral | 2026-11-29 04:05 |
-| Cyber Monday 2026: Amazon, Alphabet, Shopify, Visa Could Win From AI Shopping Shift, Says Luke Lango | Neutral | 2026-11-29 03:30 |
+| OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI St | Neutral | 2026-12-06 02:54 |
+| Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Mi | Neutral | 2026-12-05 22:23 |
+| I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind. | Neutral | 2026-12-05 21:27 |
+| Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage | Neutral | 2026-12-05 20:47 |
+| Apple, Google and Microsoft issue a rare warning on encryption | Neutral | 2026-12-05 20:03 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
+| 4 | 2026-12-01 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml) |
+| 4 | 2026-12-01 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml) |
 | PX14A6G | 2026-11-25 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000121465926014752/w1125263px14a6g.htm) |
-| 4 | 2026-11-16 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000236/xslF345X06/form4.xml) |
-| 4 | 2026-11-12 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000234/xslF345X06/form4.xml) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $492.85 | 29% upside to mean PT $637.36 |
+| Strong Buy | $450.00 | 41% upside to mean PT $636.18 |
 
-> **Consensus**: Mean PT: $637.36; Median PT: $631.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $636.18; Median PT: $630.00; Analysts leaning bullish
 
 ---
 

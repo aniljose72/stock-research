@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.13 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.8B
+- **Current Price**: $55.93 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $37.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 43.6
-- **SMA20/SMA50**: $55.45 / $58.80
-- **Bollinger Bands**: $43.47 - $67.44 (Width: 43.2%, %B: 0.528)
+- **RSI**: 43.4
+- **SMA20/SMA50**: $55.44 / $58.80
+- **Bollinger Bands**: $43.46 - $67.43 (Width: 43.2%, %B: 0.520)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $43.47 - $67.44 (Width: 43.2%)
-- %B: 0.53 - Middle range
+- RSI 43 - Neutral
+- BB: $43.46 - $67.43 (Width: 43.2%)
+- %B: 0.52 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Billionaire Paul Tudor Jones’ Firm Cut Its Microsoft Shares 93.9% and Opened New SK hynix and Iridiu | Neutral | 2026-12-04 12:37 |
-| Bernstein’s Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%, Back Below  | Neutral | 2026-12-04 12:02 |
-| Barclays’ Mathieu Robilliard Upgraded AST SpaceMobile Monday With a $30 Target. Today the Stock Is S | Neutral | 2026-12-04 10:57 |
-| Prediction: Here's Where I Think Rocket Lab Stock Will Trade When 2030 Ends | Neutral | 2026-12-04 09:43 |
-| Rocket Lab (RKLB) Stock Could Be 34% Undervalued Despite Fresh Launch Deal News | Neutral | 2026-12-04 08:18 |
+| Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It | Neutral | 2026-12-05 22:49 |
+| A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright. | Neutral | 2026-12-05 17:35 |
+| Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 20 | Neutral | 2026-12-05 15:50 |
+| 2 Space Stocks That Could Make You Richer in 2027 | Neutral | 2026-12-05 10:25 |
+| 2 Things Every Rocket Lab Investor Should Know Heading Into 2027 | Neutral | 2026-12-05 09:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.13 | 61% upside to mean PT $90.32 |
+| Strong Buy | $55.93 | 61% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

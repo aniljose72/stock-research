@@ -8,60 +8,60 @@ tags: [AAPL, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $358.54 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $5210.4B
-- **P/E Ratio**: 39.93
+- **Current Price**: $345.87 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $5026.2B
+- **P/E Ratio**: 38.52
 - **52-Week Range**: $243.42 - $360.83
-- **RSI**: 66.3
-- **SMA20/SMA50**: $349.04 / $343.27
-- **Bollinger Bands**: $335.41 - $362.66 (Width: 7.8%, %B: 0.849)
+- **RSI**: 38.0
+- **SMA20/SMA50**: $351.12 / $344.52
+- **Bollinger Bands**: $342.26 - $359.97 (Width: 5.0%, %B: 0.204)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $345.63; Median PT: $355.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $347.36; Median PT: $356.50; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $345.63 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $347.36 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $425.00 / $250.00
-- **Ratings**: Strong Buy: 6, Buy: 20, Hold: 13, Sell: 3, Strong Sell: 3
+- **Ratings**: Strong Buy: 6, Buy: 20, Hold: 12, Sell: 3, Strong Sell: 3
 
 ---
 
 ## Technical Notes
-- RSI 66 - Neutral
-- BB: $335.41 - $362.66 (Width: 7.8%)
-- %B: 0.85 - Near upper band
+- RSI 38 - Neutral
+- BB: $342.26 - $359.97 (Width: 5.0%)
+- %B: 0.20 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Nvidia's Blackwell Chips Reach China, Elon Musk On Robots and More: This Weekend in Tech | Neutral | 2026-11-29 02:15 |
-| Apple's Safe-Bet Status, Telegram's Fee Fight and More: This Week in Appleverse | Neutral | 2026-11-29 02:00 |
-| Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $ | Neutral | 2026-11-28 22:23 |
-| OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here’s What’s at  | Neutral | 2026-11-28 22:12 |
-| OpenAI Countersues Apple Over Trade Secrets, Accuses iPhone Maker Of Pressuring Suppliers To Shun It | Neutral | 2026-11-28 20:30 |
+| Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside | Neutral | 2026-12-06 07:20 |
+| Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech B | Neutral | 2026-12-06 07:19 |
+| Micron Is “Pretty Much Out of Mobile NAND,” Says CEO Sanjay Mehrotra. That’s Good News for Sandisk | Neutral | 2026-12-06 07:05 |
+| Warren Buffett once said market volatility is ‘nothing’ — how to ride the turbulence while growing y | Neutral | 2026-12-06 07:00 |
+| Apple Explores Hardware Sale Through Chatbots, AI Shopping Boom and More: This Week in Appleverse | Neutral | 2026-12-06 02:00 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
+| 4 | 2026-12-03 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/xslF345X06/form4.xml) |
+| 4 | 2026-11-30 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/xslF345X06/form4.xml) |
 | 144 | 2026-11-27 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000195004726011560/xsl144X01/primary_doc.xml) |
-| 4 | 2026-11-25 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/xslF345X06/form4.xml) |
-| 144 | 2026-11-25 | [Link](https://www.sec.gov/Archives/edgar/data/320193/000195004726011519/xsl144X01/primary_doc.xml) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Hold | $358.54 | Near fair value (PT $345.63) |
+| Hold | $345.87 | Near fair value (PT $347.36) |
 
-> **Consensus**: Mean PT: $345.63; Median PT: $355.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $347.36; Median PT: $356.50; Analysts leaning bullish
 
 ---
 

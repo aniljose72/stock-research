@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $131.31 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1783.3B
-- **P/E Ratio**: 547.10
+- **Current Price**: $132.01 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1792.8B
+- **P/E Ratio**: 550.04
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.5
-- **SMA20/SMA50**: $136.63 / $144.76
-- **Bollinger Bands**: $126.11 - $147.15 (Width: 15.4%, %B: 0.247)
+- **RSI**: 44.0
+- **SMA20/SMA50**: $136.66 / $144.78
+- **Bollinger Bands**: $126.21 - $147.11 (Width: 15.3%, %B: 0.277)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $126.11 - $147.15 (Width: 15.4%)
-- %B: 0.25 - Middle range
+- BB: $126.21 - $147.11 (Width: 15.3%)
+- %B: 0.28 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky | Neutral | 2026-12-04 14:00 |
-| Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This | Neutral | 2026-12-04 13:35 |
-| Investing.com’s stocks of the week | Neutral | 2026-12-04 13:29 |
-| Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage? | Neutral | 2026-12-04 13:17 |
-| SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's | Neutral | 2026-12-04 13:05 |
+| Billionaire Ron Baron’s Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, S | Neutral | 2026-12-06 07:48 |
+| Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen | Neutral | 2026-12-06 07:00 |
+| Iceye Bids to Buy Avio: Is This How Europe Finally Catches Up to SpaceX? | Neutral | 2026-12-06 06:27 |
+| Northrop Grumman's New Space Rocket Still Not Ready for Primetime -- So It's Asking SpaceX for Help | Neutral | 2026-12-06 05:26 |
+| With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans? | Neutral | 2026-12-06 04:25 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $131.31 | 94% upside to mean PT $255.19 |
+| Strong Buy | $132.01 | 93% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

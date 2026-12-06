@@ -8,60 +8,60 @@ tags: [NVDA, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $150.49 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $3633.9B
-- **P/E Ratio**: 16.04
+- **Current Price**: $138.81 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $3351.8B
+- **P/E Ratio**: 14.91
 - **52-Week Range**: $124.50 - $243.37
-- **RSI**: 35.8
-- **SMA20/SMA50**: $169.32 / $202.28
-- **Bollinger Bands**: $124.82 - $213.82 (Width: 52.6%, %B: 0.288)
+- **RSI**: 39.9
+- **SMA20/SMA50**: $156.86 / $194.41
+- **Bollinger Bands**: $129.32 - $184.41 (Width: 35.1%, %B: 0.172)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $242.43; Median PT: $240.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $239.11; Median PT: $235.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $242.43 (2026-11-19 15:30:21 UTC-05:00)
-- **High/Low**: $425.00 / $130.00
+- **Mean Target**: $239.11 (2026-11-19 15:30:21 UTC-05:00)
+- **High/Low**: $369.00 / $130.00
 - **Ratings**: Strong Buy: 10, Buy: 39, Hold: 12, Sell: 2, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 36 - Neutral
-- BB: $124.82 - $213.82 (Width: 52.6%)
-- %B: 0.29 - Middle range
+- RSI 40 - Neutral
+- BB: $129.32 - $184.41 (Width: 35.1%)
+- %B: 0.17 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jensen Huang Heads To Congress | Neutral | 2026-11-29 07:49 |
-| Barron’s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble | Neutral | 2026-11-29 07:47 |
-| Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia’s CUDA Edge. | Neutral | 2026-11-29 07:46 |
-| Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027) | Neutral | 2026-11-29 07:35 |
-| Disney Just Raised Its Dividend 33%. Here’s How Many Shares It Now Takes to Cover Your Disney+ Subsc | Neutral | 2026-11-29 07:28 |
+| Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight. | Neutral | 2026-12-06 07:48 |
+| Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech B | Neutral | 2026-12-06 07:19 |
+| Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season? | Neutral | 2026-12-06 07:10 |
+| Jensen Huang's Washington disaster could become Nvidia investors' nightmare | Neutral | 2026-12-06 07:00 |
+| Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks | Neutral | 2026-12-06 06:40 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
-| 4 | 2026-11-23 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml) |
-| 8-K | 2026-11-23 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) |
-| 144 | 2026-11-19 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000192109426001223/xsl144X01/primary_doc.xml) |
+| NT 10-Q | 2026-12-04 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) |
+| 4 | 2026-12-04 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml) |
+| 3 | 2026-12-02 | [Link](https://www.sec.gov/Archives/edgar/data/1045810/000119764926000015/xslF345X06/wk-form3_1796262602.xml) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $150.49 | 61% upside to mean PT $242.43 |
+| Strong Buy | $138.81 | 72% upside to mean PT $239.11 |
 
-> **Consensus**: Mean PT: $242.43; Median PT: $240.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $239.11; Median PT: $235.00; Analysts leaning bullish
 
 ---
 
