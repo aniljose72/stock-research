@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| What Makes Planet Labs (PL) a Compelling Idea for 2027? | Neutral | 2026-12-06 18:55 |
 | Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026 | Neutral | 2026-12-06 04:30 |
 | A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright. | Neutral | 2026-12-05 17:35 |
 | Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 20 | Neutral | 2026-12-05 15:50 |
 | My 5 Boldest Predictions for Space Stocks in 2027 | Neutral | 2026-12-05 06:25 |
-| AST SpaceMobile (ASTS) Rebounds On Launch Updates, Is It Still A Bargain? | Neutral | 2026-12-04 16:09 |
 
 ## Recent SEC Filings
 

@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative Pick to the Test | Neutral | 2026-12-06 09:55 |
 | Musk Calls SpaceX’s Lead in Mass to Orbit “an SI Curve.” Rocket Lab Is Chasing It | Neutral | 2026-12-05 22:49 |
 | A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright. | Neutral | 2026-12-05 17:35 |
 | Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 20 | Neutral | 2026-12-05 15:50 |
 | 2 Space Stocks That Could Make You Richer in 2027 | Neutral | 2026-12-05 10:25 |
-| 2 Things Every Rocket Lab Investor Should Know Heading Into 2027 | Neutral | 2026-12-05 09:05 |
 
 ## Recent SEC Filings
 

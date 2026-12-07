@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Billionaire Ron Baron’s Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, S | Neutral | 2026-12-06 07:48 |
-| Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen | Neutral | 2026-12-06 07:00 |
-| Iceye Bids to Buy Avio: Is This How Europe Finally Catches Up to SpaceX? | Neutral | 2026-12-06 06:27 |
-| Northrop Grumman's New Space Rocket Still Not Ready for Primetime -- So It's Asking SpaceX for Help | Neutral | 2026-12-06 05:26 |
-| With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans? | Neutral | 2026-12-06 04:25 |
+| Goldman cuts Deutsche Telekom on Starlink threat to T-Mobile cash flow | Neutral | 2026-12-07 05:38 |
+| Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028 | Neutral | 2026-12-07 05:23 |
+| Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends | Neutral | 2026-12-07 05:05 |
+| Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good  | Neutral | 2026-12-07 04:35 |
+| Here's What Tesla Shares Could Be Worth After a SpaceX Merger | Neutral | 2026-12-07 03:10 |
 
 ## Recent SEC Filings
 
