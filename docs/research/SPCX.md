@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $132.01 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1792.8B
-- **P/E Ratio**: 550.04
+- **Current Price**: $130.75 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1775.7B
+- **P/E Ratio**: 544.77
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.0
-- **SMA20/SMA50**: $136.66 / $144.78
-- **Bollinger Bands**: $126.21 - $147.11 (Width: 15.3%, %B: 0.277)
+- **RSI**: 44.4
+- **SMA20/SMA50**: $136.49 / $144.42
+- **Bollinger Bands**: $125.75 - $147.22 (Width: 15.7%, %B: 0.233)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 44 - Neutral
-- BB: $126.21 - $147.11 (Width: 15.3%)
-- %B: 0.28 - Middle range
+- BB: $125.75 - $147.22 (Width: 15.7%)
+- %B: 0.23 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Goldman cuts Deutsche Telekom on Starlink threat to T-Mobile cash flow | Neutral | 2026-12-07 05:38 |
-| Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028 | Neutral | 2026-12-07 05:23 |
-| Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends | Neutral | 2026-12-07 05:05 |
-| Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good  | Neutral | 2026-12-07 04:35 |
-| Here's What Tesla Shares Could Be Worth After a SpaceX Merger | Neutral | 2026-12-07 03:10 |
+| Potential SpaceX and Tesla Merger Is Called Off | Neutral | 2026-12-07 07:51 |
+| Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement | Neutral | 2026-12-07 07:48 |
+| SpaceX and Tesla end merger talks | Neutral | 2026-12-07 07:43 |
+| Will the S&P 500 Survive the Fed’s Next Surprise? | Neutral | 2026-12-07 07:41 |
+| Winners and losers of the failed Tesla-SpaceX merger | Neutral | 2026-12-07 07:34 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $132.01 | 93% upside to mean PT $255.19 |
+| Strong Buy | $130.75 | 95% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
