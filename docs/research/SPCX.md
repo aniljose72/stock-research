@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $130.75 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1775.7B
-- **P/E Ratio**: 544.77
+- **Current Price**: $127.72 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1734.5B
+- **P/E Ratio**: 532.15
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.4
-- **SMA20/SMA50**: $136.49 / $144.42
-- **Bollinger Bands**: $125.75 - $147.22 (Width: 15.7%, %B: 0.233)
+- **RSI**: 42.3
+- **SMA20/SMA50**: $136.34 / $144.36
+- **Bollinger Bands**: $125.20 - $147.48 (Width: 16.3%, %B: 0.113)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 44 - Neutral
-- BB: $125.75 - $147.22 (Width: 15.7%)
-- %B: 0.23 - Middle range
+- RSI 42 - Neutral
+- BB: $125.20 - $147.48 (Width: 16.3%)
+- %B: 0.11 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Potential SpaceX and Tesla Merger Is Called Off | Neutral | 2026-12-07 07:51 |
-| Tesla Shares Fall 8% as Merger Discussions With SpaceX End Without Agreement | Neutral | 2026-12-07 07:48 |
-| SpaceX and Tesla end merger talks | Neutral | 2026-12-07 07:43 |
-| Will the S&P 500 Survive the Fed’s Next Surprise? | Neutral | 2026-12-07 07:41 |
-| Winners and losers of the failed Tesla-SpaceX merger | Neutral | 2026-12-07 07:34 |
+| Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump | Neutral | 2026-12-07 09:42 |
+| Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks | Neutral | 2026-12-07 09:40 |
+| Cathie Wood Sold $3.4 Million of Tesla and Bought SpaceX Days Before the Merger Fell Apart. Here’s H | Neutral | 2026-12-07 09:40 |
+| Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack | Neutral | 2026-12-07 09:40 |
+| Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation | Neutral | 2026-12-07 09:40 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $130.75 | 95% upside to mean PT $255.19 |
+| Strong Buy | $127.72 | 100% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
