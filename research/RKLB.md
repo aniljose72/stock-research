@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $53.63 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $36.1B
+- **Current Price**: $54.32 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $36.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 45.4
-- **SMA20/SMA50**: $55.47 / $58.39
-- **Bollinger Bands**: $43.51 - $67.43 (Width: 43.1%, %B: 0.423)
+- **RSI**: 46.2
+- **SMA20/SMA50**: $55.51 / $58.40
+- **Bollinger Bands**: $43.56 - $67.45 (Width: 43.0%, %B: 0.450)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $43.51 - $67.43 (Width: 43.1%)
-- %B: 0.42 - Middle range
+- RSI 46 - Neutral
+- BB: $43.56 - $67.45 (Width: 43.0%)
+- %B: 0.45 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Elon Musk’s $3.5 Trillion SpaceX-Tesla Merger Just Fell Apart. SpaceX Investors May Have Dodged a Bu | Neutral | 2026-12-07 10:45 |
 | Why Nvidia, Amazon, and OpenAI Are Buying Blue Origin Stock | Neutral | 2026-12-07 09:07 |
 | A 65-Year-Old Who Bought 1,000 Tesla Shares at $243 Just Watched Elon Musk’s Tesla-SpaceX Merger Col | Neutral | 2026-12-07 08:12 |
 | Is Rocket Lab Stock Stronger Than It Looks? | Neutral | 2026-12-07 06:00 |
 | RKLX: Rocket Lab's 2027 Catalysts Are Coming, But Volatility Drag Comes First (Rating Downgrade) | Neutral | 2026-12-07 05:12 |
-| SpaceX Stock Drops As Tesla Merger Talks Collapse | Neutral | 2026-12-07 03:53 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $53.63 | 68% upside to mean PT $90.32 |
+| Strong Buy | $54.32 | 66% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $127.72 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1734.5B
-- **P/E Ratio**: 532.15
+- **Current Price**: $129.15 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1754.0B
+- **P/E Ratio**: 538.12
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 42.3
-- **SMA20/SMA50**: $136.34 / $144.36
-- **Bollinger Bands**: $125.20 - $147.48 (Width: 16.3%, %B: 0.113)
+- **RSI**: 43.2
+- **SMA20/SMA50**: $136.41 / $144.39
+- **Bollinger Bands**: $125.47 - $147.34 (Width: 16.0%, %B: 0.168)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 42 - Neutral
-- BB: $125.20 - $147.48 (Width: 16.3%)
-- %B: 0.11 - Near lower band
+- RSI 43 - Neutral
+- BB: $125.47 - $147.34 (Width: 16.0%)
+- %B: 0.17 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump | Neutral | 2026-12-07 09:42 |
-| Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks | Neutral | 2026-12-07 09:40 |
-| Cathie Wood Sold $3.4 Million of Tesla and Bought SpaceX Days Before the Merger Fell Apart. Here’s H | Neutral | 2026-12-07 09:40 |
-| Bloom Energy, Quanta, Vertiv: How They Fit Together In The AI Stack | Neutral | 2026-12-07 09:40 |
-| Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation | Neutral | 2026-12-07 09:40 |
+| The Next Global Fight Isn't Over Oil or Land. It's Over the Airwaves in Space, and Musk Has a Head S | Neutral | 2026-12-07 12:00 |
+| Here's what Elon Musk thinks of bitcoin's long-term future after sell-off | Neutral | 2026-12-07 11:48 |
+| Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on Space | Neutral | 2026-12-07 11:44 |
+| Update: Technology, Consumer Discretionary Push US Equity Indexes Lower in Midday Trading | Neutral | 2026-12-07 11:41 |
+| What Sent AST SpaceMobile Stock Lower? | Neutral | 2026-12-07 11:18 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $127.72 | 100% upside to mean PT $255.19 |
+| Strong Buy | $129.15 | 98% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
