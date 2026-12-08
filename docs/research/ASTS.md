@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $26.88 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $26.89 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $10.8B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
 - **RSI**: 45.8
 - **SMA20/SMA50**: $29.02 / $39.46
-- **Bollinger Bands**: $20.97 - $37.07 (Width: 55.5%, %B: 0.367)
+- **Bollinger Bands**: $20.97 - $37.07 (Width: 55.5%, %B: 0.368)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| What Makes Planet Labs (PL) a Compelling Idea for 2027? | Neutral | 2026-12-06 18:55 |
-| Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026 | Neutral | 2026-12-06 04:30 |
-| A New 2X Space ETF Just Launched With Only 3 Stocks. Here's the 1 I'd Own Outright. | Neutral | 2026-12-05 17:35 |
-| Here's What $10,000 Split Evenly Across SpaceX, Rocket Lab, and AST SpaceMobile Could Be Worth by 20 | Neutral | 2026-12-05 15:50 |
-| My 5 Boldest Predictions for Space Stocks in 2027 | Neutral | 2026-12-05 06:25 |
+| Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Ba | Neutral | 2026-12-08 05:35 |
+| Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes | Neutral | 2026-12-07 16:35 |
+| Scott Galloway Wants SpaceX Nationalized: Musk Controls “Two-Thirds of the Active Satellites” | Neutral | 2026-12-07 12:52 |
+| What Sent AST SpaceMobile Stock Lower? | Neutral | 2026-12-07 11:18 |
+| SpaceX Static-Fires Starship 43 and Readies a Super Heavy for Florida. A Second Starship Site Means  | Neutral | 2026-12-07 03:22 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $26.88 | 107% upside to mean PT $55.68 |
+| Strong Buy | $26.89 | 107% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 

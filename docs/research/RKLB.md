@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $54.32 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $36.6B
+- **Current Price**: $54.49 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $36.7B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 46.2
-- **SMA20/SMA50**: $55.51 / $58.40
-- **Bollinger Bands**: $43.56 - $67.45 (Width: 43.0%, %B: 0.450)
+- **RSI**: 46.4
+- **SMA20/SMA50**: $55.52 / $58.41
+- **Bollinger Bands**: $43.58 - $67.45 (Width: 43.0%, %B: 0.457)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 46 - Neutral
-- BB: $43.56 - $67.45 (Width: 43.0%)
-- %B: 0.45 - Middle range
+- BB: $43.58 - $67.45 (Width: 43.0%)
+- %B: 0.46 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Will Neutron Launch Delay Change Rocket Lab (RKLB) Narrative | Neutral | 2026-12-07 21:20 |
+| Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes | Neutral | 2026-12-07 16:35 |
+| Scott Galloway Wants SpaceX Nationalized: Musk Controls “Two-Thirds of the Active Satellites” | Neutral | 2026-12-07 12:52 |
+| ‘A Little Bit Late and It [Be] Reliable’: Rocket Lab’s CEO Refused to Rush Neutron, and It Just Clea | Neutral | 2026-12-07 10:53 |
 | Elon Musk’s $3.5 Trillion SpaceX-Tesla Merger Just Fell Apart. SpaceX Investors May Have Dodged a Bu | Neutral | 2026-12-07 10:45 |
-| Why Nvidia, Amazon, and OpenAI Are Buying Blue Origin Stock | Neutral | 2026-12-07 09:07 |
-| A 65-Year-Old Who Bought 1,000 Tesla Shares at $243 Just Watched Elon Musk’s Tesla-SpaceX Merger Col | Neutral | 2026-12-07 08:12 |
-| Is Rocket Lab Stock Stronger Than It Looks? | Neutral | 2026-12-07 06:00 |
-| RKLX: Rocket Lab's 2027 Catalysts Are Coming, But Volatility Drag Comes First (Rating Downgrade) | Neutral | 2026-12-07 05:12 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $54.32 | 66% upside to mean PT $90.32 |
+| Strong Buy | $54.49 | 66% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
