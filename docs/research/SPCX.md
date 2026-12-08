@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $128.20 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1741.1B
-- **P/E Ratio**: 534.17
+- **Current Price**: $131.04 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1779.7B
+- **P/E Ratio**: 546.00
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 42.6
-- **SMA20/SMA50**: $136.36 / $144.37
-- **Bollinger Bands**: $125.28 - $147.44 (Width: 16.2%, %B: 0.132)
+- **RSI**: 41.1
+- **SMA20/SMA50**: $135.81 / $144.08
+- **Bollinger Bands**: $124.83 - $146.78 (Width: 16.2%, %B: 0.283)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 43 - Neutral
-- BB: $125.28 - $147.44 (Width: 16.2%)
-- %B: 0.13 - Near lower band
+- RSI 41 - Neutral
+- BB: $124.83 - $146.78 (Width: 16.2%)
+- %B: 0.28 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead | Neutral | 2026-12-08 06:05 |
-| Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus | Neutral | 2026-12-08 05:40 |
-| Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Ba | Neutral | 2026-12-08 05:35 |
-| Tesla–SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury | Neutral | 2026-12-08 05:19 |
-| Anthropic vs. SpaceX: Which Stock Is the Better Buy? | Neutral | 2026-12-08 04:40 |
+| Update: US Equity Futures Rise Pre-Bell as AI Stocks Bounce Back | Neutral | 2026-12-08 07:50 |
+| Prediction: This Is How SpaceX Stock Will Do in 2027 | Neutral | 2026-12-08 07:24 |
+| Anthropic’s Planned Nasdaq-100, FTSE Russell Index Entries Face Delay Requests From Officials In Fiv | Neutral | 2026-12-08 07:19 |
+| US Equity Futures Rise Pre-Bell as AI Stocks Bounce Back | Neutral | 2026-12-08 07:16 |
+| Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble | Neutral | 2026-12-08 07:12 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $128.20 | 99% upside to mean PT $255.19 |
+| Strong Buy | $131.04 | 95% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 
