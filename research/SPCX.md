@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $133.41 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1811.8B
-- **P/E Ratio**: 555.88
+- **Current Price**: $135.33 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1837.9B
+- **P/E Ratio**: 563.88
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 43.4
-- **SMA20/SMA50**: $135.93 / $144.13
-- **Bollinger Bands**: $125.12 - $146.74 (Width: 15.9%, %B: 0.384)
+- **RSI**: 45.0
+- **SMA20/SMA50**: $136.02 / $144.17
+- **Bollinger Bands**: $125.27 - $146.77 (Width: 15.8%, %B: 0.468)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 43 - Neutral
-- BB: $125.12 - $146.74 (Width: 15.9%)
-- %B: 0.38 - Middle range
+- RSI 45 - Neutral
+- BB: $125.27 - $146.77 (Width: 15.8%)
+- %B: 0.47 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| What Moved Tesla Stock On Monday? | Neutral | 2026-12-08 09:48 |
-| Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock. | Neutral | 2026-12-08 09:42 |
-| AST SpaceMobile Is Down 64% in a Year: Dead Money, or Due for a Bounce? | Neutral | 2026-12-08 09:20 |
-| Cathie Wood Just Bought $8 Million of SpaceX | Neutral | 2026-12-08 09:07 |
-| Why Tesla's valuation may have been too hard to price for a SpaceX merger | Neutral | 2026-12-08 09:06 |
+| Musk Says People Don’t Understand “Just How Sentient Teslas Are Becoming.” Without SpaceX, FSD Has t | Neutral | 2026-12-08 11:55 |
+| Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation | Neutral | 2026-12-08 11:55 |
+| Nasdaq Futures Rise as AI Trade Steadies | Neutral | 2026-12-08 11:54 |
+| SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What  | Neutral | 2026-12-08 11:49 |
+| Veteran Analyst Dan Ives Drops Bold Tesla-SpaceX Merger Call After Talks Collapse | Neutral | 2026-12-08 11:38 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $133.41 | 91% upside to mean PT $255.19 |
+| Strong Buy | $135.33 | 89% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

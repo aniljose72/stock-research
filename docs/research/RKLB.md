@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $57.06 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.4B
+- **Current Price**: $56.84 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 52.5
-- **SMA20/SMA50**: $55.43 / $58.10
-- **Bollinger Bands**: $43.56 - $67.29 (Width: 42.8%, %B: 0.569)
+- **RSI**: 52.3
+- **SMA20/SMA50**: $55.41 / $58.10
+- **Bollinger Bands**: $43.56 - $67.27 (Width: 42.8%, %B: 0.560)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 52 - Neutral
-- BB: $43.56 - $67.29 (Width: 42.8%)
-- %B: 0.57 - Middle range
+- BB: $43.56 - $67.27 (Width: 42.8%)
+- %B: 0.56 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Why Fools Keep Buying "Overvalued" Rocket Lab | Neutral | 2026-12-08 12:00 |
+| Space Stocks Are on Sale: 2 Beaten-Down Names I'd Buy Before the Sector Recovers | Neutral | 2026-12-08 11:35 |
+| AST SpaceMobile Wins From Blue Origin’s $10 Billion Raise: Its BlueBirds 17 to 19 Are Booked on New  | Neutral | 2026-12-08 10:35 |
+| Buy Rocket Lab Stock Before Neutron Flies? | Neutral | 2026-12-08 09:52 |
 | Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock. | Neutral | 2026-12-08 09:42 |
-| Cathie Wood Just Bought $8 Million of SpaceX | Neutral | 2026-12-08 09:07 |
-| Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock? | Neutral | 2026-12-08 07:09 |
-| Rocket Lab Is Up 6% in a Year but 64% Off Its May High. Time to Buy Before Neutron Flies? | Neutral | 2026-12-08 04:27 |
-| 'SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel' - Bloomberg Exclusive | Neutral | 2026-12-08 03:45 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $57.06 | 58% upside to mean PT $90.32 |
+| Strong Buy | $56.84 | 59% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
