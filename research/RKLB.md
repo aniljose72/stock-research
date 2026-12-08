@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $54.59 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $36.7B
+- **Current Price**: $57.06 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 49.4
-- **SMA20/SMA50**: $55.30 / $58.05
-- **Bollinger Bands**: $43.46 - $67.14 (Width: 42.8%, %B: 0.470)
+- **RSI**: 52.5
+- **SMA20/SMA50**: $55.43 / $58.10
+- **Bollinger Bands**: $43.56 - $67.29 (Width: 42.8%, %B: 0.569)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 49 - Neutral
-- BB: $43.46 - $67.14 (Width: 42.8%)
-- %B: 0.47 - Middle range
+- RSI 52 - Neutral
+- BB: $43.56 - $67.29 (Width: 42.8%)
+- %B: 0.57 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock. | Neutral | 2026-12-08 09:42 |
+| Cathie Wood Just Bought $8 Million of SpaceX | Neutral | 2026-12-08 09:07 |
+| Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock? | Neutral | 2026-12-08 07:09 |
 | Rocket Lab Is Up 6% in a Year but 64% Off Its May High. Time to Buy Before Neutron Flies? | Neutral | 2026-12-08 04:27 |
 | 'SpaceX, Blue Origin Are Tapping Supercooled LNG for Rocket Fuel' - Bloomberg Exclusive | Neutral | 2026-12-08 03:45 |
-| Rocket Lab: The Market Hasn't Seen Anything Yet (Rating Upgrade) | Neutral | 2026-12-08 03:34 |
-| Will Neutron Launch Delay Change Rocket Lab (RKLB) Narrative | Neutral | 2026-12-07 21:20 |
-| Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes | Neutral | 2026-12-07 16:35 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $54.59 | 65% upside to mean PT $90.32 |
+| Strong Buy | $57.06 | 58% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
