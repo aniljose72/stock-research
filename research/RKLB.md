@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.84 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.3B
+- **Current Price**: $57.14 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.5B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 52.3
-- **SMA20/SMA50**: $55.41 / $58.10
-- **Bollinger Bands**: $43.56 - $67.27 (Width: 42.8%, %B: 0.560)
+- **RSI**: 52.6
+- **SMA20/SMA50**: $55.43 / $58.10
+- **Bollinger Bands**: $43.57 - $67.29 (Width: 42.8%, %B: 0.572)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 52 - Neutral
-- BB: $43.56 - $67.27 (Width: 42.8%)
-- %B: 0.56 - Middle range
+- RSI 53 - Neutral
+- BB: $43.57 - $67.29 (Width: 42.8%)
+- %B: 0.57 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Why Fools Keep Buying "Overvalued" Rocket Lab | Neutral | 2026-12-08 12:00 |
-| Space Stocks Are on Sale: 2 Beaten-Down Names I'd Buy Before the Sector Recovers | Neutral | 2026-12-08 11:35 |
-| AST SpaceMobile Wins From Blue Origin’s $10 Billion Raise: Its BlueBirds 17 to 19 Are Booked on New  | Neutral | 2026-12-08 10:35 |
-| Buy Rocket Lab Stock Before Neutron Flies? | Neutral | 2026-12-08 09:52 |
-| Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock. | Neutral | 2026-12-08 09:42 |
+| RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $3 | Neutral | 2026-12-08 21:21 |
+| NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering He | Neutral | 2026-12-08 16:16 |
+| Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX P | Neutral | 2026-12-08 14:39 |
+| Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than T | Neutral | 2026-12-08 14:20 |
+| Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. | Neutral | 2026-12-08 14:08 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.84 | 59% upside to mean PT $90.32 |
+| Strong Buy | $57.14 | 58% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

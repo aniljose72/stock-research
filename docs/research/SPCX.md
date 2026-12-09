@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $135.33 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1837.9B
-- **P/E Ratio**: 563.88
+- **Current Price**: $135.12 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1835.1B
+- **P/E Ratio**: 563.02
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 45.0
-- **SMA20/SMA50**: $136.02 / $144.17
-- **Bollinger Bands**: $125.27 - $146.77 (Width: 15.8%, %B: 0.468)
+- **RSI**: 44.9
+- **SMA20/SMA50**: $136.01 / $144.16
+- **Bollinger Bands**: $125.26 - $146.77 (Width: 15.8%, %B: 0.459)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 45 - Neutral
-- BB: $125.27 - $146.77 (Width: 15.8%)
-- %B: 0.47 - Middle range
+- BB: $125.26 - $146.77 (Width: 15.8%)
+- %B: 0.46 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Musk Says People Don’t Understand “Just How Sentient Teslas Are Becoming.” Without SpaceX, FSD Has t | Neutral | 2026-12-08 11:55 |
-| Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation | Neutral | 2026-12-08 11:55 |
-| Nasdaq Futures Rise as AI Trade Steadies | Neutral | 2026-12-08 11:54 |
-| SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What  | Neutral | 2026-12-08 11:49 |
-| Veteran Analyst Dan Ives Drops Bold Tesla-SpaceX Merger Call After Talks Collapse | Neutral | 2026-12-08 11:38 |
+| Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone? | Neutral | 2026-12-09 05:35 |
+| Pentagon to Buy $13 Billion Worth of Satellite Services -- And SpaceX Could Take 96% of It | Neutral | 2026-12-09 04:50 |
+| KKR's Wood Sees 'Deployment Problem,' Not Exit Issue | Neutral | 2026-12-09 04:44 |
+| SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile | Neutral | 2026-12-09 04:43 |
+| Stock Market Today: Wall Street Steadies Before a Make-or-Break Wednesday for the Fed and Nvidia (NV | Neutral | 2026-12-09 03:43 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $135.33 | 89% upside to mean PT $255.19 |
+| Strong Buy | $135.12 | 89% upside to mean PT $255.19 |
 
 > **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
 

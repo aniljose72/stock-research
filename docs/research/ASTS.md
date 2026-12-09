@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $27.14 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $27.18 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $10.9B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 48.8
+- **RSI**: 48.9
 - **SMA20/SMA50**: $28.53 / $38.78
-- **Bollinger Bands**: $21.36 - $35.71 (Width: 50.3%, %B: 0.403)
+- **Bollinger Bands**: $21.36 - $35.71 (Width: 50.3%, %B: 0.406)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -34,18 +34,18 @@ tags: [ASTS, Finance, Analysis]
 ## Technical Notes
 - RSI 49 - Neutral
 - BB: $21.36 - $35.71 (Width: 50.3%)
-- %B: 0.40 - Middle range
+- %B: 0.41 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Ba | Neutral | 2026-12-08 05:35 |
-| Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes | Neutral | 2026-12-07 16:35 |
-| Scott Galloway Wants SpaceX Nationalized: Musk Controls “Two-Thirds of the Active Satellites” | Neutral | 2026-12-07 12:52 |
-| What Sent AST SpaceMobile Stock Lower? | Neutral | 2026-12-07 11:18 |
-| SpaceX Static-Fires Starship 43 and Readies a Super Heavy for Florida. A Second Starship Site Means  | Neutral | 2026-12-07 03:22 |
+| SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal | Neutral | 2026-12-09 01:12 |
+| AST SpaceMobile can't get enough rockets, so it's building one | Neutral | 2026-12-08 18:37 |
+| AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-12-08 14:46 |
+| Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. | Neutral | 2026-12-08 14:08 |
+| AST SpaceMobile Makes Bold Move to Reduce SpaceX Reliance | Neutral | 2026-12-08 11:10 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $27.14 | 105% upside to mean PT $55.68 |
+| Strong Buy | $27.18 | 105% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
