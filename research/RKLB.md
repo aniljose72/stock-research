@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $57.27 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.5B
+- **Current Price**: $57.01 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 55.5
-- **SMA20/SMA50**: $55.16 / $57.86
-- **Bollinger Bands**: $43.76 - $66.56 (Width: 41.3%, %B: 0.593)
+- **RSI**: 55.2
+- **SMA20/SMA50**: $55.14 / $57.85
+- **Bollinger Bands**: $43.75 - $66.53 (Width: 41.3%, %B: 0.582)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 56 - Neutral
-- BB: $43.76 - $66.56 (Width: 41.3%)
-- %B: 0.59 - Middle range
+- RSI 55 - Neutral
+- BB: $43.75 - $66.53 (Width: 41.3%)
+- %B: 0.58 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Wo | Neutral | 2026-12-09 13:20 |
+| Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Book | Neutral | 2026-12-09 11:55 |
+| Rocket Lab, OHB Named Berenberg’s Top Space Picks For 2027 Amid Tightening Launch Capacity | Neutral | 2026-12-09 11:38 |
+| SpaceX Wins Its “36th Mission” Under the Space Force’s Lane 1 Contract. Rocket Lab Builds the Satell | Neutral | 2026-12-09 11:18 |
 | AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? | Neutral | 2026-12-09 09:48 |
-| Rocket Lab (RKLB) Wins NASA Spacecraft Contract For All Electric Photon Debut | Neutral | 2026-12-09 09:09 |
-| Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Mo | Neutral | 2026-12-09 08:06 |
-| This Company’s Backlog Could Be the Biggest Clue About Its Future | Neutral | 2026-12-09 06:17 |
-| Can NASA's GDC Contract Expand Rocket Lab's Spacecraft Business? | Neutral | 2026-12-09 05:36 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $57.27 | 58% upside to mean PT $90.32 |
+| Strong Buy | $57.01 | 58% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

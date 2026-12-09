@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $136.86 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1858.6B
-- **P/E Ratio**: 570.21
+- **Current Price**: $137.17 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1862.9B
+- **P/E Ratio**: 571.54
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.8
-- **SMA20/SMA50**: $135.70 / $143.91
-- **Bollinger Bands**: $125.46 - $145.94 (Width: 15.1%, %B: 0.557)
+- **RSI**: 45.1
+- **SMA20/SMA50**: $135.72 / $143.92
+- **Bollinger Bands**: $125.47 - $145.96 (Width: 15.1%, %B: 0.571)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 45 - Neutral
-- BB: $125.46 - $145.94 (Width: 15.1%)
-- %B: 0.56 - Middle range
+- BB: $125.47 - $145.96 (Width: 15.1%)
+- %B: 0.57 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next. | Neutral | 2026-12-09 09:51 |
-| AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? | Neutral | 2026-12-09 09:48 |
-| No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says | Neutral | 2026-12-09 09:41 |
-| SpaceX and Anthropic Both Went Public in 2026. Here's What History Says Big IPOs Do in the Year Afte | Neutral | 2026-12-09 09:31 |
-| Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner | Neutral | 2026-12-09 09:26 |
+| A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signalin | Neutral | 2026-12-09 13:52 |
+| Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First | Neutral | 2026-12-09 13:46 |
+| Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Wo | Neutral | 2026-12-09 13:20 |
+| Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal? | Neutral | 2026-12-09 13:03 |
+| SpaceX Stocks Move Lower 0.24% After BNP Paribas Starts Coverage at Underperform With $100 Target | Neutral | 2026-12-09 13:00 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $136.86 | 85% upside to mean PT $253.03 |
+| Strong Buy | $137.17 | 84% upside to mean PT $253.03 |
 
 > **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
