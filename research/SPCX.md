@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.99 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1874.1B
-- **P/E Ratio**: 574.96
+- **Current Price**: $136.86 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1858.6B
+- **P/E Ratio**: 570.21
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 45.8
-- **SMA20/SMA50**: $135.76 / $143.94
-- **Bollinger Bands**: $125.48 - $146.03 (Width: 15.1%, %B: 0.609)
+- **RSI**: 44.8
+- **SMA20/SMA50**: $135.70 / $143.91
+- **Bollinger Bands**: $125.46 - $145.94 (Width: 15.1%, %B: 0.557)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $125.48 - $146.03 (Width: 15.1%)
-- %B: 0.61 - Middle range
+- RSI 45 - Neutral
+- BB: $125.46 - $145.94 (Width: 15.1%)
+- %B: 0.56 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Is “Elon Musk Negotiating Against Himself”? Tesla and SpaceX Couldn’t Agree on a Price | Neutral | 2026-12-09 07:58 |
-| AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math | Neutral | 2026-12-09 07:45 |
-| Elon Musk's Starlink Is Already Hurting Telecom Valuations — But T-Mobile Says Customers Barely Use  | Neutral | 2026-12-09 07:18 |
-| How AI could save big law firms $150 billion every year | Neutral | 2026-12-09 07:00 |
-| BNP Paribas starts SpaceX at Underperform, sees 22% downside | Neutral | 2026-12-09 06:55 |
+| SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next. | Neutral | 2026-12-09 09:51 |
+| AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? | Neutral | 2026-12-09 09:48 |
+| No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says | Neutral | 2026-12-09 09:41 |
+| SpaceX and Anthropic Both Went Public in 2026. Here's What History Says Big IPOs Do in the Year Afte | Neutral | 2026-12-09 09:31 |
+| Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner | Neutral | 2026-12-09 09:26 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.99 | 83% upside to mean PT $253.03 |
+| Strong Buy | $136.86 | 85% upside to mean PT $253.03 |
 
 > **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
