@@ -8,44 +8,44 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $135.12 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1835.1B
-- **P/E Ratio**: 563.02
+- **Current Price**: $137.99 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1874.1B
+- **P/E Ratio**: 574.96
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 44.9
-- **SMA20/SMA50**: $136.01 / $144.16
-- **Bollinger Bands**: $125.26 - $146.77 (Width: 15.8%, %B: 0.459)
+- **RSI**: 45.8
+- **SMA20/SMA50**: $135.76 / $143.94
+- **Bollinger Bands**: $125.48 - $146.03 (Width: 15.1%, %B: 0.609)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
+- **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $255.19 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $253.03 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $800.00 / $70.00
-- **Ratings**: Strong Buy: 8, Buy: 25, Hold: 6, Sell: 2, Strong Sell: 0
+- **Ratings**: Strong Buy: 8, Buy: 25, Hold: 6, Sell: 2, Strong Sell: 1
 
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $125.26 - $146.77 (Width: 15.8%)
-- %B: 0.46 - Middle range
+- RSI 46 - Neutral
+- BB: $125.48 - $146.03 (Width: 15.1%)
+- %B: 0.61 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Two Firms Downgraded Tesla in Two Days, and BNP Paribas Exane Sees $268. Is the Selloff Overdone? | Neutral | 2026-12-09 05:35 |
-| Pentagon to Buy $13 Billion Worth of Satellite Services -- And SpaceX Could Take 96% of It | Neutral | 2026-12-09 04:50 |
-| KKR's Wood Sees 'Deployment Problem,' Not Exit Issue | Neutral | 2026-12-09 04:44 |
-| SpaceX says AT&T, Verizon and T-Mobile are 'freaked out' by Starlink Mobile | Neutral | 2026-12-09 04:43 |
-| Stock Market Today: Wall Street Steadies Before a Make-or-Break Wednesday for the Fed and Nvidia (NV | Neutral | 2026-12-09 03:43 |
+| Is “Elon Musk Negotiating Against Himself”? Tesla and SpaceX Couldn’t Agree on a Price | Neutral | 2026-12-09 07:58 |
+| AST SpaceMobile Has 13 BlueBirds in Orbit, While SpaceX’s Orbital Scale Rewrites the Math | Neutral | 2026-12-09 07:45 |
+| Elon Musk's Starlink Is Already Hurting Telecom Valuations — But T-Mobile Says Customers Barely Use  | Neutral | 2026-12-09 07:18 |
+| How AI could save big law firms $150 billion every year | Neutral | 2026-12-09 07:00 |
+| BNP Paribas starts SpaceX at Underperform, sees 22% downside | Neutral | 2026-12-09 06:55 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $135.12 | 89% upside to mean PT $255.19 |
+| Strong Buy | $137.99 | 83% upside to mean PT $253.03 |
 
-> **Consensus**: Mean PT: $255.19; Median PT: $247.50; Analysts leaning bullish
+> **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
 ---
 

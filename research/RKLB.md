@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $57.14 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.5B
+- **Current Price**: $58.17 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 52.6
-- **SMA20/SMA50**: $55.43 / $58.10
-- **Bollinger Bands**: $43.57 - $67.29 (Width: 42.8%, %B: 0.572)
+- **RSI**: 56.5
+- **SMA20/SMA50**: $55.20 / $57.87
+- **Bollinger Bands**: $43.76 - $66.64 (Width: 41.5%, %B: 0.630)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 53 - Neutral
-- BB: $43.57 - $67.29 (Width: 42.8%)
-- %B: 0.57 - Middle range
+- RSI 56 - Neutral
+- BB: $43.76 - $66.64 (Width: 41.5%)
+- %B: 0.63 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| This Company’s Backlog Could Be the Biggest Clue About Its Future | Neutral | 2026-12-09 06:17 |
+| Can NASA's GDC Contract Expand Rocket Lab's Spacecraft Business? | Neutral | 2026-12-09 05:36 |
+| Rocket Lab: My Top 2027 Idea Is A Strong Buy Beyond Neutron | Neutral | 2026-12-09 02:02 |
 | RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $3 | Neutral | 2026-12-08 21:21 |
 | NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering He | Neutral | 2026-12-08 16:16 |
-| Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX P | Neutral | 2026-12-08 14:39 |
-| Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than T | Neutral | 2026-12-08 14:20 |
-| Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. | Neutral | 2026-12-08 14:08 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $57.14 | 58% upside to mean PT $90.32 |
+| Strong Buy | $58.17 | 55% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
