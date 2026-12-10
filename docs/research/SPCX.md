@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.60 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1895.9B
-- **P/E Ratio**: 581.67
+- **Current Price**: $139.01 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1887.9B
+- **P/E Ratio**: 579.21
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 50.9
-- **SMA20/SMA50**: $135.75 / $143.71
-- **Bollinger Bands**: $125.48 - $146.01 (Width: 15.1%, %B: 0.688)
+- **RSI**: 50.5
+- **SMA20/SMA50**: $135.72 / $143.70
+- **Bollinger Bands**: $125.50 - $145.94 (Width: 15.1%, %B: 0.661)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $125.48 - $146.01 (Width: 15.1%)
-- %B: 0.69 - Middle range
+- RSI 50 - Neutral
+- BB: $125.50 - $145.94 (Width: 15.1%)
+- %B: 0.66 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| ZaiNar Raises $190 Million at $3.5 Billion Valuation to Build the Missing Infrastructure for Physica | Neutral | 2026-12-10 08:00 |
-| SpaceX Could Make This AI Stock a Huge Winner Too (Hint: It's Not Tesla) | Neutral | 2026-12-10 07:40 |
-| Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Mer | Neutral | 2026-12-10 07:00 |
-| Here Are My Top 10 Stocks for 2027 | Neutral | 2026-12-10 06:26 |
-| Elon Musk says America's debt crisis is 'already here.' The numbers are ugly. | Neutral | 2026-12-10 06:25 |
+| Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion | Neutral | 2026-12-10 09:23 |
+| Analyst: Tesla now a bet on 'humanoid robots and autonomy' | Neutral | 2026-12-10 09:21 |
+| Musk Says Digital Intelligence Will Be “Quadrillions More Than Human.” Nvidia and SpaceX Sell the Co | Neutral | 2026-12-10 09:21 |
+| Prediction: These 2 Stocks Will Be Worth More Than SpaceX by the End of 2027 | Neutral | 2026-12-10 09:20 |
+| Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom | Neutral | 2026-12-10 09:10 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.60 | 81% upside to mean PT $253.03 |
+| Strong Buy | $139.01 | 82% upside to mean PT $253.03 |
 
 > **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
