@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.01 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1887.9B
-- **P/E Ratio**: 579.21
+- **Current Price**: $138.37 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1879.2B
+- **P/E Ratio**: 576.54
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 50.5
-- **SMA20/SMA50**: $135.72 / $143.70
-- **Bollinger Bands**: $125.50 - $145.94 (Width: 15.1%, %B: 0.661)
+- **RSI**: 49.9
+- **SMA20/SMA50**: $135.69 / $143.69
+- **Bollinger Bands**: $125.50 - $145.87 (Width: 15.0%, %B: 0.632)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 50 - Neutral
-- BB: $125.50 - $145.94 (Width: 15.1%)
-- %B: 0.66 - Middle range
+- BB: $125.50 - $145.87 (Width: 15.0%)
+- %B: 0.63 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion | Neutral | 2026-12-10 09:23 |
-| Analyst: Tesla now a bet on 'humanoid robots and autonomy' | Neutral | 2026-12-10 09:21 |
-| Musk Says Digital Intelligence Will Be “Quadrillions More Than Human.” Nvidia and SpaceX Sell the Co | Neutral | 2026-12-10 09:21 |
-| Prediction: These 2 Stocks Will Be Worth More Than SpaceX by the End of 2027 | Neutral | 2026-12-10 09:20 |
-| Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom | Neutral | 2026-12-10 09:10 |
+| Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse | Neutral | 2026-12-10 13:34 |
+| Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats  | Neutral | 2026-12-10 12:50 |
+| SpaceX Arizona Facility Buildout Approval Is The ‘Largest Earnings And Valuation Driver’ For SPCX St | Neutral | 2026-12-10 12:39 |
+| Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius | Neutral | 2026-12-10 12:24 |
+| Nebius Drops 7% and Is Down 34% in a Month as Nscale’s Paused West Virginia Data Center Puts AI Clou | Neutral | 2026-12-10 12:03 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.01 | 82% upside to mean PT $253.03 |
+| Strong Buy | $138.37 | 83% upside to mean PT $253.03 |
 
 > **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
