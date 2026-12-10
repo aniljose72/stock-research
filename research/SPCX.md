@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.17 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1862.9B
-- **P/E Ratio**: 571.54
+- **Current Price**: $137.98 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1873.9B
+- **P/E Ratio**: 574.92
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 45.1
-- **SMA20/SMA50**: $135.72 / $143.92
-- **Bollinger Bands**: $125.47 - $145.96 (Width: 15.1%, %B: 0.571)
+- **RSI**: 45.8
+- **SMA20/SMA50**: $135.76 / $143.94
+- **Bollinger Bands**: $125.48 - $146.03 (Width: 15.1%, %B: 0.608)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 45 - Neutral
-- BB: $125.47 - $145.96 (Width: 15.1%)
-- %B: 0.57 - Middle range
+- RSI 46 - Neutral
+- BB: $125.48 - $146.03 (Width: 15.1%)
+- %B: 0.61 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| A 60-Year-Old Who Bought 1,000 Tesla Shares at $335 Just Watched It Fall 3% Despite Germany Signalin | Neutral | 2026-12-09 13:52 |
-| Musk’s Own SpaceX Lockup Ends “In June Next Year.” Tesla’s $2.9 Billion SpaceX Stake Gets Out First | Neutral | 2026-12-09 13:46 |
-| Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Wo | Neutral | 2026-12-09 13:20 |
-| Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal? | Neutral | 2026-12-09 13:03 |
-| SpaceX Stocks Move Lower 0.24% After BNP Paribas Starts Coverage at Underperform With $100 Target | Neutral | 2026-12-09 13:00 |
+| Good News For SpaceX Stock Investors | Neutral | 2026-12-10 05:22 |
+| The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027 | Neutral | 2026-12-10 05:20 |
+| Space Exploration Technologies Heads These 3 Top Founder Led Stocks | Neutral | 2026-12-10 05:11 |
+| SpaceX Receives County Approval for Planned $50 Billion Supercomputing Campus in Arizona | Neutral | 2026-12-10 04:54 |
+| Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027 | Neutral | 2026-12-10 04:25 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.17 | 84% upside to mean PT $253.03 |
+| Strong Buy | $137.98 | 83% upside to mean PT $253.03 |
 
 > **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 

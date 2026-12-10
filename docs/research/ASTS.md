@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $25.97 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $10.4B
+- **Current Price**: $26.92 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $10.8B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 51.3
-- **SMA20/SMA50**: $28.15 / $38.11
-- **Bollinger Bands**: $21.32 - $34.98 (Width: 48.5%, %B: 0.340)
+- **RSI**: 54.1
+- **SMA20/SMA50**: $28.20 / $38.13
+- **Bollinger Bands**: $21.42 - $34.97 (Width: 48.1%, %B: 0.406)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $21.32 - $34.98 (Width: 48.5%)
-- %B: 0.34 - Middle range
+- RSI 54 - Neutral
+- BB: $21.42 - $34.97 (Width: 48.1%)
+- %B: 0.41 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal | Neutral | 2026-12-09 01:12 |
-| AST SpaceMobile can't get enough rockets, so it's building one | Neutral | 2026-12-08 18:37 |
-| AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-12-08 14:46 |
-| Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. | Neutral | 2026-12-08 14:08 |
-| AST SpaceMobile Makes Bold Move to Reduce SpaceX Reliance | Neutral | 2026-12-08 11:10 |
+| Analysts See AST SpaceMobile Revenue Ramp As Satellite Buildout Expands | Neutral | 2026-12-09 19:55 |
+| Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Book | Neutral | 2026-12-09 11:55 |
+| Rocket Lab, OHB Named Berenberg’s Top Space Picks For 2027 Amid Tightening Launch Capacity | Neutral | 2026-12-09 11:38 |
+| AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? | Neutral | 2026-12-09 09:48 |
+| AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound? | Neutral | 2026-12-09 09:30 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $25.97 | 114% upside to mean PT $55.68 |
+| Strong Buy | $26.92 | 107% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
