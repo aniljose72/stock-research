@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $26.92 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $10.8B
+- **Current Price**: $25.85 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $10.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 54.1
-- **SMA20/SMA50**: $28.20 / $38.13
-- **Bollinger Bands**: $21.42 - $34.97 (Width: 48.1%, %B: 0.406)
+- **RSI**: 50.8
+- **SMA20/SMA50**: $27.66 / $37.47
+- **Bollinger Bands**: $22.10 - $33.22 (Width: 40.2%, %B: 0.337)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 54 - Neutral
-- BB: $21.42 - $34.97 (Width: 48.1%)
-- %B: 0.41 - Middle range
+- RSI 51 - Neutral
+- BB: $22.10 - $33.22 (Width: 40.2%)
+- %B: 0.34 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX’s CFO Says the Big Phone Carriers Are Ganging Up on Starlink Mobile | Neutral | 2026-12-10 06:18 |
 | Analysts See AST SpaceMobile Revenue Ramp As Satellite Buildout Expands | Neutral | 2026-12-09 19:55 |
 | Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Book | Neutral | 2026-12-09 11:55 |
 | Rocket Lab, OHB Named Berenberg’s Top Space Picks For 2027 Amid Tightening Launch Capacity | Neutral | 2026-12-09 11:38 |
 | AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? | Neutral | 2026-12-09 09:48 |
-| AST SpaceMobile (ASTS) Down 19.3% Since Last Earnings Report: Can It Rebound? | Neutral | 2026-12-09 09:30 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $26.92 | 107% upside to mean PT $55.68 |
+| Strong Buy | $25.85 | 115% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 

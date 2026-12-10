@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $58.06 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $39.1B
+- **Current Price**: $57.90 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.0B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 56.4
-- **SMA20/SMA50**: $55.20 / $57.87
-- **Bollinger Bands**: $43.76 - $66.63 (Width: 41.4%, %B: 0.625)
+- **RSI**: 59.4
+- **SMA20/SMA50**: $54.78 / $57.64
+- **Bollinger Bands**: $44.47 - $65.10 (Width: 37.6%, %B: 0.651)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 56 - Neutral
-- BB: $43.76 - $66.63 (Width: 41.4%)
-- %B: 0.62 - Middle range
+- RSI 59 - Neutral
+- BB: $44.47 - $65.10 (Width: 37.6%)
+- %B: 0.65 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| One Iridium Twist Could Turn Rocket Lab Into a $100 Stock in 2027 | Neutral | 2026-12-10 06:15 |
 | Rocket Lab Is Worth Buying | Neutral | 2026-12-09 15:58 |
 | Cathie Wood makes a surprising shift from Nvidia to AMD | Neutral | 2026-12-09 14:42 |
 | Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares | Neutral | 2026-12-09 14:35 |
 | Rocket Lab Is Down More Than 60% and Still Isn't Cheap. Here's the Price Where the Math Starts to Wo | Neutral | 2026-12-09 13:20 |
-| Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Book | Neutral | 2026-12-09 11:55 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $58.06 | 56% upside to mean PT $90.32 |
+| Strong Buy | $57.90 | 56% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

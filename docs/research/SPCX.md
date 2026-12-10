@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $137.98 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1873.9B
-- **P/E Ratio**: 574.92
+- **Current Price**: $139.60 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1895.9B
+- **P/E Ratio**: 581.67
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 45.8
-- **SMA20/SMA50**: $135.76 / $143.94
-- **Bollinger Bands**: $125.48 - $146.03 (Width: 15.1%, %B: 0.608)
+- **RSI**: 50.9
+- **SMA20/SMA50**: $135.75 / $143.71
+- **Bollinger Bands**: $125.48 - $146.01 (Width: 15.1%, %B: 0.688)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $125.48 - $146.03 (Width: 15.1%)
-- %B: 0.61 - Middle range
+- RSI 51 - Neutral
+- BB: $125.48 - $146.01 (Width: 15.1%)
+- %B: 0.69 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Good News For SpaceX Stock Investors | Neutral | 2026-12-10 05:22 |
-| The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027 | Neutral | 2026-12-10 05:20 |
-| Space Exploration Technologies Heads These 3 Top Founder Led Stocks | Neutral | 2026-12-10 05:11 |
-| SpaceX Receives County Approval for Planned $50 Billion Supercomputing Campus in Arizona | Neutral | 2026-12-10 04:54 |
-| Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027 | Neutral | 2026-12-10 04:25 |
+| ZaiNar Raises $190 Million at $3.5 Billion Valuation to Build the Missing Infrastructure for Physica | Neutral | 2026-12-10 08:00 |
+| SpaceX Could Make This AI Stock a Huge Winner Too (Hint: It's Not Tesla) | Neutral | 2026-12-10 07:40 |
+| Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang’s Return — Now He Sees Tesla-SpaceX Mer | Neutral | 2026-12-10 07:00 |
+| Here Are My Top 10 Stocks for 2027 | Neutral | 2026-12-10 06:26 |
+| Elon Musk says America's debt crisis is 'already here.' The numbers are ugly. | Neutral | 2026-12-10 06:25 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $137.98 | 83% upside to mean PT $253.03 |
+| Strong Buy | $139.60 | 81% upside to mean PT $253.03 |
 
 > **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
 
