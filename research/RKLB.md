@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.61 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $56.67 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $38.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 57.3
+- **RSI**: 57.4
 - **SMA20/SMA50**: $54.72 / $57.61
-- **Bollinger Bands**: $44.47 - $64.96 (Width: 37.5%, %B: 0.592)
+- **Bollinger Bands**: $44.47 - $64.97 (Width: 37.5%, %B: 0.595)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 57 - Neutral
-- BB: $44.47 - $64.96 (Width: 37.5%)
+- BB: $44.47 - $64.97 (Width: 37.5%)
 - %B: 0.59 - Middle range
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Is Big Enough for the S&P 500. Here's the 1 Rule Keeping Its Stock Out. | Neutral | 2026-12-10 13:22 |
-| 3 Stocks With Price Targets That Could Surprise Investors | Neutral | 2026-12-10 11:47 |
-| 2 Small-Cap Space Stocks That Could Be the Next Rocket Lab | Neutral | 2026-12-10 10:35 |
-| Morgan Stanley’s Adam Jonas Says SpaceX May Need a $1 Trillion Lead Over Tesla to Revive Merger Talk | Neutral | 2026-12-10 10:12 |
-| Cathie Wood Owns These 2 Space and eVTOL Stocks. Here's the One I'd Buy First. | Neutral | 2026-12-10 09:20 |
+| Karman: The Missile Defense Boom Is Just Getting Started | Neutral | 2026-12-11 01:30 |
+| Rocket Lab: Why I Believe The Biggest Upside Remains | Neutral | 2026-12-11 01:01 |
+| SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take | Neutral | 2026-12-10 22:17 |
+| RKLB Stock In Spotlight As Lockheed Books Missile Defense Test — Rocket Lab Revisits Iridium’s FCC C | Neutral | 2026-12-10 21:03 |
+| Musk: Starship Launches From Cape Canaveral “Next Month.” BNP Paribas Says Wall Street Is Too Optimi | Neutral | 2026-12-10 16:12 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.61 | 60% upside to mean PT $90.32 |
+| Strong Buy | $56.67 | 59% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

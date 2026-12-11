@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $24.77 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $9.9B
+- **Current Price**: $24.93 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $10.0B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 48.0
-- **SMA20/SMA50**: $27.60 / $37.45
-- **Bollinger Bands**: $21.95 - $33.26 (Width: 41.0%, %B: 0.250)
+- **RSI**: 48.4
+- **SMA20/SMA50**: $27.61 / $37.45
+- **Bollinger Bands**: $21.97 - $33.25 (Width: 40.9%, %B: 0.262)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [ASTS, Finance, Analysis]
 
 ## Technical Notes
 - RSI 48 - Neutral
-- BB: $21.95 - $33.26 (Width: 41.0%)
-- %B: 0.25 - Middle range
+- BB: $21.97 - $33.25 (Width: 40.9%)
+- %B: 0.26 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX’s CFO Says the Big Phone Carriers Are Ganging Up on Starlink Mobile | Neutral | 2026-12-10 06:18 |
-| Analysts See AST SpaceMobile Revenue Ramp As Satellite Buildout Expands | Neutral | 2026-12-09 19:55 |
-| Berenberg Just Named Rocket Lab ‘the Best-Placed Public Play on Launch’ as SpaceX’s Falcon 9 Is Book | Neutral | 2026-12-09 11:55 |
-| Rocket Lab, OHB Named Berenberg’s Top Space Picks For 2027 Amid Tightening Launch Capacity | Neutral | 2026-12-09 11:38 |
-| AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar? | Neutral | 2026-12-09 09:48 |
+| SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take | Neutral | 2026-12-10 22:17 |
+| AST SpaceMobile (ASTS) Stock Sees Fair Value Cut As Analysts Weigh Delays And Competition | Neutral | 2026-12-10 17:16 |
+| Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Prob | Neutral | 2026-12-10 14:10 |
+| Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, | Neutral | 2026-12-10 14:02 |
+| AST SpaceMobile vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-12-10 12:15 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $24.77 | 125% upside to mean PT $55.68 |
+| Strong Buy | $24.93 | 123% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
