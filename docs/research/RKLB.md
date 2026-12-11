@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $55.58 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.4B
+- **Current Price**: $56.05 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $37.7B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 65.1
-- **SMA20/SMA50**: $54.30 / $57.31
-- **Bollinger Bands**: $45.02 - $63.57 (Width: 34.2%, %B: 0.569)
+- **RSI**: 66.0
+- **SMA20/SMA50**: $54.32 / $57.32
+- **Bollinger Bands**: $45.03 - $63.61 (Width: 34.2%, %B: 0.593)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 65 - Neutral
-- BB: $45.02 - $63.57 (Width: 34.2%)
-- %B: 0.57 - Middle range
+- RSI 66 - Neutral
+- BB: $45.03 - $63.61 (Width: 34.2%)
+- %B: 0.59 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Planet Labs Sinks 14% Despite a €450 Million European Defense Deal as Weak Guidance Prompts Needham  | Neutral | 2026-12-11 08:57 |
+| Rocket Lab Is Down 51% in Six Months Even as It Lands a New Missile Defense Mission. What Will It Ta | Neutral | 2026-12-11 08:19 |
 | Wall Street Treats Planet Labs Like a Hardware Stock But I Buy Because The Street Misses the 98% Met | Neutral | 2026-12-11 07:45 |
-| SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal | Neutral | 2026-12-11 05:01 |
-| Jim Cramer Sees Sunshine For Nextpower, Clouds Ahead For Rocket Lab | Neutral | 2026-12-11 02:22 |
-| Karman: The Missile Defense Boom Is Just Getting Started | Neutral | 2026-12-11 01:30 |
-| Rocket Lab: Why I Believe The Biggest Upside Remains | Neutral | 2026-12-11 01:01 |
+| Brokers Suggest Investing in Rocket Lab Corporation (RKLB): Read This Before Placing a Bet | Neutral | 2026-12-11 07:30 |
+| BNP Paribas Exane Sees 28% Downside in SpaceX, and It’s Mostly About Starlink | Neutral | 2026-12-11 07:07 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $55.58 | 63% upside to mean PT $90.32 |
+| Strong Buy | $56.05 | 61% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

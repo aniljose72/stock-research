@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $140.58 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1909.2B
-- **P/E Ratio**: 585.75
+- **Current Price**: $140.47 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1907.7B
+- **P/E Ratio**: 585.29
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 62.3
+- **RSI**: 62.2
 - **SMA20/SMA50**: $135.76 / $143.55
-- **Bollinger Bands**: $125.47 - $146.06 (Width: 15.2%, %B: 0.734)
+- **Bollinger Bands**: $125.47 - $146.04 (Width: 15.2%, %B: 0.729)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 62 - Neutral
-- BB: $125.47 - $146.06 (Width: 15.2%)
+- BB: $125.47 - $146.04 (Width: 15.2%)
 - %B: 0.73 - Middle range
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best. | Neutral | 2026-12-11 07:50 |
-| Broadcom's mystery AI chip customer could be SpaceX, analysts say | Neutral | 2026-12-11 07:47 |
-| Is your child getting stocks for Christmas? See what Elon Musk has to say | Neutral | 2026-12-11 07:34 |
-| SpaceX Is Reportedly Building A Six-Story Wall Around Mississippi Power Plant To Address Mounting No | Neutral | 2026-12-11 07:27 |
-| Tesla Stock Is Having a Terrible Week But Worth Buying at This Level | Neutral | 2026-12-11 07:23 |
+| The Tesla-SpaceX Merger Is Off. Or Is It? | Neutral | 2026-12-11 10:05 |
+| 3 reasons Meta Muse is uniquely advantaged to win the AI agent race | Neutral | 2026-12-11 09:59 |
+| Anthropic co-founder gifts shares to U.S. children | Neutral | 2026-12-11 09:47 |
+| Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $20B Spending Gap | Neutral | 2026-12-11 09:45 |
+| Tesla Said Miami “Cybercab Rides Start” Dec. 10. An 18% Weekly Drop Says Investors Want More Than Cy | Neutral | 2026-12-11 09:44 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $140.58 | 80% upside to mean PT $252.42 |
+| Strong Buy | $140.47 | 80% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
