@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $140.47 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1907.7B
-- **P/E Ratio**: 585.29
+- **Current Price**: $140.19 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1903.9B
+- **P/E Ratio**: 584.12
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 62.2
-- **SMA20/SMA50**: $135.76 / $143.55
-- **Bollinger Bands**: $125.47 - $146.04 (Width: 15.2%, %B: 0.729)
+- **RSI**: 62.0
+- **SMA20/SMA50**: $135.74 / $143.55
+- **Bollinger Bands**: $125.48 - $146.00 (Width: 15.1%, %B: 0.717)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 62 - Neutral
-- BB: $125.47 - $146.04 (Width: 15.2%)
-- %B: 0.73 - Middle range
+- BB: $125.48 - $146.00 (Width: 15.1%)
+- %B: 0.72 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| The Tesla-SpaceX Merger Is Off. Or Is It? | Neutral | 2026-12-11 10:05 |
-| 3 reasons Meta Muse is uniquely advantaged to win the AI agent race | Neutral | 2026-12-11 09:59 |
-| Anthropic co-founder gifts shares to U.S. children | Neutral | 2026-12-11 09:47 |
-| Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $20B Spending Gap | Neutral | 2026-12-11 09:45 |
-| Tesla Said Miami “Cybercab Rides Start” Dec. 10. An 18% Weekly Drop Says Investors Want More Than Cy | Neutral | 2026-12-11 09:44 |
+| Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still  | Neutral | 2026-12-11 13:53 |
+| Should Verizon Communications (VZ) Investors Worry About A New Collusion Claim? | Neutral | 2026-12-11 13:17 |
+| AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take t | Neutral | 2026-12-11 13:06 |
+| SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Wou | Neutral | 2026-12-11 12:20 |
+| Elon Musk Reveals When SpaceX Shares Will Land in Trump Accounts for Kids, How to Access Them | Neutral | 2026-12-11 11:13 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $140.47 | 80% upside to mean PT $252.42 |
+| Strong Buy | $140.19 | 80% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
