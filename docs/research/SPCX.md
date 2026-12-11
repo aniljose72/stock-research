@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $139.22 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1890.8B
-- **P/E Ratio**: 580.08
+- **Current Price**: $140.58 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1909.2B
+- **P/E Ratio**: 585.75
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 50.6
-- **SMA20/SMA50**: $135.73 / $143.70
-- **Bollinger Bands**: $125.49 - $145.97 (Width: 15.1%, %B: 0.670)
+- **RSI**: 62.3
+- **SMA20/SMA50**: $135.76 / $143.55
+- **Bollinger Bands**: $125.47 - $146.06 (Width: 15.2%, %B: 0.734)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $125.49 - $145.97 (Width: 15.1%)
-- %B: 0.67 - Middle range
+- RSI 62 - Neutral
+- BB: $125.47 - $146.06 (Width: 15.2%)
+- %B: 0.73 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Why Meta will win the AI agent race | Neutral | 2026-12-11 06:00 |
-| SpaceX Stock Is a Haven In This Brutal AI Selloff | Neutral | 2026-12-11 05:07 |
-| SpaceX vs. Anthropic: Which Mega IPO Stock Is the Better Buy Right Now? | Neutral | 2026-12-11 05:04 |
-| Wall Street was shocked by the implosion of the SpaceX-Tesla merger — but securities lawyers weren’t | Neutral | 2026-12-11 05:00 |
-| Tesla Stock Is a Buy Again at This Price | Neutral | 2026-12-11 04:43 |
+| SpaceX and Tesla Didn't Merge. History Says It's Probably for the Best. | Neutral | 2026-12-11 07:50 |
+| Broadcom's mystery AI chip customer could be SpaceX, analysts say | Neutral | 2026-12-11 07:47 |
+| Is your child getting stocks for Christmas? See what Elon Musk has to say | Neutral | 2026-12-11 07:34 |
+| SpaceX Is Reportedly Building A Six-Story Wall Around Mississippi Power Plant To Address Mounting No | Neutral | 2026-12-11 07:27 |
+| Tesla Stock Is Having a Terrible Week But Worth Buying at This Level | Neutral | 2026-12-11 07:23 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $139.22 | 81% upside to mean PT $252.42 |
+| Strong Buy | $140.58 | 80% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
