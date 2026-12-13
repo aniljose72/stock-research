@@ -8,60 +8,60 @@ tags: [TSLA, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $410.65 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1623.2B
-- **P/E Ratio**: 451.26
+- **Current Price**: $349.17 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1380.2B
+- **P/E Ratio**: 387.97
 - **52-Week Range**: $297.38 - $498.83
-- **RSI**: 56.5
-- **SMA20/SMA50**: $390.34 / $382.28
-- **Bollinger Bands**: $347.85 - $432.83 (Width: 21.8%, %B: 0.739)
+- **RSI**: 51.0
+- **SMA20/SMA50**: $384.07 / $382.03
+- **Bollinger Bands**: $332.15 - $435.98 (Width: 27.0%, %B: 0.164)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $422.71; Median PT: $443.50; Analysts leaning bullish
+- **Consensus**: Mean PT: $408.23; Median PT: $435.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $422.71 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $408.23 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $600.00 / $128.11
-- **Ratings**: Strong Buy: 6, Buy: 16, Hold: 22, Sell: 1, Strong Sell: 0
+- **Ratings**: Strong Buy: 6, Buy: 15, Hold: 23, Sell: 1, Strong Sell: 2
 
 ---
 
 ## Technical Notes
-- RSI 56 - Neutral
-- BB: $347.85 - $432.83 (Width: 21.8%)
-- %B: 0.74 - Middle range
+- RSI 51 - Neutral
+- BB: $332.15 - $435.98 (Width: 27.0%)
+- %B: 0.16 - Near lower band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Billionaire Ron Baron’s Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, S | Neutral | 2026-12-06 07:48 |
-| Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen | Neutral | 2026-12-06 07:00 |
-| Business People: C.H. Robinson taps former Tesla exec to lead HR | Neutral | 2026-12-06 06:13 |
-| Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape | Neutral | 2026-12-06 05:09 |
-| SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | Neutral | 2026-12-06 03:35 |
+| Opinion: “30 Is a Fair Value” for Tesla, per George Noble. Bulls Have to Answer His Revenue Math | Neutral | 2026-12-13 06:53 |
+| The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027. | Neutral | 2026-12-13 06:34 |
+| Here's What a $12,000 Investment in Tesla Could Be Worth Now That SpaceX Is No Longer Acquiring the  | Neutral | 2026-12-13 06:08 |
+| Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots. | Neutral | 2026-12-13 06:00 |
+| 1 Million Tesla Robotaxis “by End of 2027 Is Absurd,” Says Gary Black. Regulators Are Why | Neutral | 2026-12-13 05:17 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
-| 8-K | 2026-12-04 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm) |
-| DEFA14A | 2026-12-02 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926133875/tm267596d19_defa14a.htm) |
-| DEFA14A | 2026-12-01 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm) |
+| 4 | 2026-12-08 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/xslF345X06/tm2631517-1_4seq1.xml) |
+| 144 | 2026-12-07 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000195004726011959/xsl144X01/primary_doc.xml) |
+| 8-K | 2026-12-07 | [Link](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Hold | $410.65 | Near fair value (PT $422.71) |
+| Buy | $349.17 | 17% upside to mean PT $408.23 |
 
-> **Consensus**: Mean PT: $422.71; Median PT: $443.50; Analysts leaning bullish
+> **Consensus**: Mean PT: $408.23; Median PT: $435.00; Analysts leaning bullish
 
 ---
 

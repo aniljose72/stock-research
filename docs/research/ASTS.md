@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $23.67 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $9.5B
+- **Current Price**: $23.91 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $9.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 51.1
-- **SMA20/SMA50**: $27.07 / $36.79
-- **Bollinger Bands**: $22.19 - $31.96 (Width: 36.1%, %B: 0.152)
+- **RSI**: 51.7
+- **SMA20/SMA50**: $27.08 / $36.79
+- **Bollinger Bands**: $22.23 - $31.93 (Width: 35.8%, %B: 0.173)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $22.19 - $31.96 (Width: 36.1%)
-- %B: 0.15 - Near lower band
+- RSI 52 - Neutral
+- BB: $22.23 - $31.93 (Width: 35.8%)
+- %B: 0.17 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take | Neutral | 2026-12-10 22:17 |
-| AT&T CEO Signals Openness to Elon Musk’s Starlink as SpaceX Takes Aim at Wireless Giants — Says He W | Neutral | 2026-12-10 21:47 |
-| AST SpaceMobile (ASTS) Stock Sees Fair Value Cut As Analysts Weigh Delays And Competition | Neutral | 2026-12-10 17:16 |
-| Musk: Starship’s 100 Tons Will “Cost Less Than a Rocket” Built for Half a Ton. Rocket Lab Has a Prob | Neutral | 2026-12-10 14:10 |
-| Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, | Neutral | 2026-12-10 14:02 |
+| The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST Sp | Neutral | 2026-12-13 06:43 |
+| BCE Targets $500 Million in Annual AI Campus Revenue, Lower Debt by 2027 | Neutral | 2026-12-13 06:12 |
+| AST SpaceMobile (ASTS) Completed First Seamless Satellite To Cell Handoffs On Smartphones | Neutral | 2026-12-12 17:11 |
+| AST SpaceMobile Slips 4% Despite AT&T Handoff Win, Now Down 67% in 2026 | Neutral | 2026-12-12 10:06 |
+| AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up? | Neutral | 2026-12-12 03:39 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $23.67 | 135% upside to mean PT $55.68 |
+| Strong Buy | $23.91 | 133% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 

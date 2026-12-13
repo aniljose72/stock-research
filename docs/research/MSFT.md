@@ -8,60 +8,60 @@ tags: [MSFT, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $450.00 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $3341.8B
-- **P/E Ratio**: 23.49
+- **Current Price**: $439.91 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $3266.9B
+- **P/E Ratio**: 22.96
 - **52-Week Range**: $349.20 - $559.15
-- **RSI**: 16.3
-- **SMA20/SMA50**: $500.55 / $515.95
-- **Bollinger Bands**: $452.43 - $548.66 (Width: 19.2%, %B: -0.025)
+- **RSI**: 32.8
+- **SMA20/SMA50**: $481.89 / $510.34
+- **Bollinger Bands**: $434.33 - $529.45 (Width: 19.7%, %B: 0.059)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $636.18; Median PT: $630.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $636.55; Median PT: $630.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $636.18 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $636.55 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $870.00 / $440.00
 - **Ratings**: Strong Buy: 14, Buy: 41, Hold: 3, Sell: 0, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 16 - Oversold
-- BB: $452.43 - $548.66 (Width: 19.2%)
-- %B: -0.03 - Near lower band
+- RSI 33 - Neutral
+- BB: $434.33 - $529.45 (Width: 19.7%)
+- %B: 0.06 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI St | Neutral | 2026-12-06 02:54 |
-| Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Mi | Neutral | 2026-12-05 22:23 |
-| I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind. | Neutral | 2026-12-05 21:27 |
-| Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage | Neutral | 2026-12-05 20:47 |
-| Apple, Google and Microsoft issue a rare warning on encryption | Neutral | 2026-12-05 20:03 |
+| Opinion: AI Business Will “Move to the Bigger Companies,” per Alex Kantrowitz. Amazon, Alphabet and  | Neutral | 2026-12-13 07:21 |
+| Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown | Neutral | 2026-12-13 06:30 |
+| “We Are Currently in a Bubble,” Says Former SEC Chair Gary Gensler. Microsoft’s Stock Is More at Ris | Neutral | 2026-12-13 06:27 |
+| Trump's Renewable Energy Pivot Could Be a Boon for These 3 Energy Stocks | Neutral | 2026-12-13 06:25 |
+| Open Models Are “an Endangered Species in Washington,” Says David Sacks. That’s a Problem for Nvidia | Neutral | 2026-12-13 06:18 |
 
 ## Recent SEC Filings
 
 | Form | Date | Link |
 |------|------|------|
-| 4 | 2026-12-01 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml) |
-| 4 | 2026-12-01 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml) |
-| PX14A6G | 2026-11-25 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000121465926014752/w1125263px14a6g.htm) |
+| 4 | 2026-12-11 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/xslF345X06/form4.xml) |
+| 4 | 2026-12-11 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000285/xslF345X06/form4.xml) |
+| 4 | 2026-12-11 | [Link](https://www.sec.gov/Archives/edgar/data/789019/000078901926000284/xslF345X06/form4.xml) |
 
 ## Buy/Sell Recommendations
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $450.00 | 41% upside to mean PT $636.18 |
+| Strong Buy | $439.91 | 45% upside to mean PT $636.55 |
 
-> **Consensus**: Mean PT: $636.18; Median PT: $630.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $636.55; Median PT: $630.00; Analysts leaning bullish
 
 ---
 

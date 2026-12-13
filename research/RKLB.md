@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $55.08 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.1B
+- **Current Price**: $55.84 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $37.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 64.1
-- **SMA20/SMA50**: $54.27 / $57.30
-- **Bollinger Bands**: $45.01 - $63.54 (Width: 34.1%, %B: 0.544)
+- **RSI**: 65.6
+- **SMA20/SMA50**: $54.31 / $57.32
+- **Bollinger Bands**: $45.03 - $63.60 (Width: 34.2%, %B: 0.582)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 64 - Neutral
-- BB: $45.01 - $63.54 (Width: 34.1%)
-- %B: 0.54 - Middle range
+- RSI 66 - Neutral
+- BB: $45.03 - $63.60 (Width: 34.2%)
+- %B: 0.58 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take t | Neutral | 2026-12-11 13:06 |
-| Planet Labs Stock Plunges 17% Despite Beating Estimates | Neutral | 2026-12-11 10:27 |
-| Planet Labs Sinks 14% Despite a €450 Million European Defense Deal as Weak Guidance Prompts Needham  | Neutral | 2026-12-11 08:57 |
-| Rocket Lab Is Down 51% in Six Months Even as It Lands a New Missile Defense Mission. What Will It Ta | Neutral | 2026-12-11 08:19 |
-| Wall Street Treats Planet Labs Like a Hardware Stock But I Buy Because The Street Misses the 98% Met | Neutral | 2026-12-11 07:45 |
+| The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST Sp | Neutral | 2026-12-13 06:43 |
+| Prediction: This Will Be Rocket Lab's Stock Price When Neutron Finally Launches | Neutral | 2026-12-13 05:26 |
+| Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission | Neutral | 2026-12-12 10:11 |
+| MarketBeat Week in Review - 12/7 - 12/11 | Neutral | 2026-12-12 06:00 |
+| Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Ac | Neutral | 2026-12-11 16:03 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $55.08 | 64% upside to mean PT $90.32 |
+| Strong Buy | $55.84 | 62% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $140.19 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1903.9B
-- **P/E Ratio**: 584.12
+- **Current Price**: $144.76 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1966.0B
+- **P/E Ratio**: 603.17
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 62.0
-- **SMA20/SMA50**: $135.74 / $143.55
-- **Bollinger Bands**: $125.48 - $146.00 (Width: 15.1%, %B: 0.717)
+- **RSI**: 65.1
+- **SMA20/SMA50**: $135.97 / $143.64
+- **Bollinger Bands**: $125.11 - $146.83 (Width: 16.0%, %B: 0.905)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 62 - Neutral
-- BB: $125.48 - $146.00 (Width: 15.1%)
-- %B: 0.72 - Middle range
+- RSI 65 - Neutral
+- BB: $125.11 - $146.83 (Width: 16.0%)
+- %B: 0.91 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still  | Neutral | 2026-12-11 13:53 |
-| Should Verizon Communications (VZ) Investors Worry About A New Collusion Claim? | Neutral | 2026-12-11 13:17 |
-| AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take t | Neutral | 2026-12-11 13:06 |
-| SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Wou | Neutral | 2026-12-11 12:20 |
-| Elon Musk Reveals When SpaceX Shares Will Land in Trump Accounts for Kids, How to Access Them | Neutral | 2026-12-11 11:13 |
+| As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day | Neutral | 2026-12-13 08:00 |
+| SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia | Neutral | 2026-12-13 07:54 |
+| Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning f | Neutral | 2026-12-13 07:35 |
+| “SpaceX Is Fully Financed, the Goog Is Fully Financed,” Says Chamath Palihapitiya. The Neoclouds Are | Neutral | 2026-12-13 07:07 |
+| Opinion: “30 Is a Fair Value” for Tesla, per George Noble. Bulls Have to Answer His Revenue Math | Neutral | 2026-12-13 06:53 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $140.19 | 80% upside to mean PT $252.42 |
+| Strong Buy | $144.76 | 74% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
