@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $55.55 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.4B
+- **Current Price**: $56.34 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $37.9B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 60.0
-- **SMA20/SMA50**: $54.01 / $56.95
-- **Bollinger Bands**: $45.34 - $62.68 (Width: 32.1%, %B: 0.589)
+- **RSI**: 61.3
+- **SMA20/SMA50**: $54.05 / $56.97
+- **Bollinger Bands**: $45.34 - $62.76 (Width: 32.2%, %B: 0.632)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 60 - Neutral
-- BB: $45.34 - $62.68 (Width: 32.1%)
-- %B: 0.59 - Middle range
+- RSI 61 - Neutral
+- BB: $45.34 - $62.76 (Width: 32.2%)
+- %B: 0.63 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab Secures $591M Viasat Contract To Build 160 Satellite Buses For Equatys | Neutral | 2026-12-14 09:43 |
+| SpaceX Runs a “Full-Duration Static Fire” on the Booster for Starship Flight 16. Cadence Is What the | Neutral | 2026-12-14 09:15 |
+| Cathie Wood Added to Her Rocket Lab Bet This Fall. The Stock Has Sunk 20% This Year, but Viasat Just | Neutral | 2026-12-14 08:55 |
+| Rocket Lab stock rises on $591M Viasat satellite bus contract | Neutral | 2026-12-14 08:45 |
 | MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 | Neutral | 2026-12-14 08:02 |
-| One Shift Behind Rocket Lab’s $100 Target in 2027 | Neutral | 2026-12-14 07:45 |
-| Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys’ Global Direct-to-Device and  | Neutral | 2026-12-14 07:30 |
-| Viasat Selects Rocket Lab to Provide Satellite Buses for Equatys Constellation | Neutral | 2026-12-14 07:30 |
-| How Hard Could A Sell-Off Hit Rocket Lab Stock? | Neutral | 2026-12-14 05:13 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $55.55 | 63% upside to mean PT $90.32 |
+| Strong Buy | $56.34 | 60% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

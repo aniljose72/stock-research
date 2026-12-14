@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $146.91 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1995.3B
-- **P/E Ratio**: 612.15
+- **Current Price**: $146.81 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1993.8B
+- **P/E Ratio**: 611.71
 - **52-Week Range**: $104.83 - $225.64
 - **RSI**: 62.8
-- **SMA20/SMA50**: $136.36 / $143.40
-- **Bollinger Bands**: $124.51 - $148.20 (Width: 17.4%, %B: 0.946)
+- **SMA20/SMA50**: $136.36 / $143.39
+- **Bollinger Bands**: $124.52 - $148.19 (Width: 17.4%, %B: 0.942)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 63 - Neutral
-- BB: $124.51 - $148.20 (Width: 17.4%)
-- %B: 0.95 - Near upper band
+- BB: $124.52 - $148.19 (Width: 17.4%)
+- %B: 0.94 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Just Helped a Starlink Rival Get Stronger. Is That Good for SpaceX Stock? | Neutral | 2026-12-14 07:41 |
-| Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now? | Neutral | 2026-12-14 07:20 |
-| Forget SpaceX: Bloom Energy Has More to Gain From a Senator’s “Dangerous Pollution” Attack | Neutral | 2026-12-14 06:51 |
-| Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation. | Neutral | 2026-12-14 05:20 |
-| SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside Chi | Neutral | 2026-12-14 05:05 |
+| Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Gain Jump | Neutral | 2026-12-14 10:04 |
+| ‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After  | Neutral | 2026-12-14 09:53 |
+| Bill Ackman: SpaceX Just Raised Debt at an “8.259% Interest Rate.” Musk’s Own Warning Now Hits Space | Neutral | 2026-12-14 09:48 |
+| Tesla Trades at About 200 Times Earnings and Just Lost Its Takeover Premium. Here's the Price at Whi | Neutral | 2026-12-14 09:35 |
+| A $1,000 bet on SpaceX: What it could be worth in 2030 | Neutral | 2026-12-14 09:34 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $146.91 | 72% upside to mean PT $252.42 |
+| Strong Buy | $146.81 | 72% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
