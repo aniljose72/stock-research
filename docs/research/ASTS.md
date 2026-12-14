@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Mak | Neutral | 2026-12-13 09:20 |
+| Starlink’s Net Adds Slowed to About 280,000 in November From Over 420,000. That’s a Problem for Spac | Neutral | 2026-12-13 08:36 |
 | The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST Sp | Neutral | 2026-12-13 06:43 |
 | BCE Targets $500 Million in Annual AI Campus Revenue, Lower Debt by 2027 | Neutral | 2026-12-13 06:12 |
 | AST SpaceMobile (ASTS) Completed First Seamless Satellite To Cell Handoffs On Smartphones | Neutral | 2026-12-12 17:11 |
-| AST SpaceMobile Slips 4% Despite AT&T Handoff Win, Now Down 67% in 2026 | Neutral | 2026-12-12 10:06 |
-| AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up? | Neutral | 2026-12-12 03:39 |
 
 ## Recent SEC Filings
 

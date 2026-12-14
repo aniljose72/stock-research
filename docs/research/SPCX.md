@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day | Neutral | 2026-12-13 08:00 |
-| SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia | Neutral | 2026-12-13 07:54 |
-| Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning f | Neutral | 2026-12-13 07:35 |
-| “SpaceX Is Fully Financed, the Goog Is Fully Financed,” Says Chamath Palihapitiya. The Neoclouds Are | Neutral | 2026-12-13 07:07 |
-| Opinion: “30 Is a Fair Value” for Tesla, per George Noble. Bulls Have to Answer His Revenue Math | Neutral | 2026-12-13 06:53 |
+| Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation. | Neutral | 2026-12-14 05:20 |
+| SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside Chi | Neutral | 2026-12-14 05:05 |
+| Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, | Neutral | 2026-12-14 03:50 |
+| Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable? | Neutral | 2026-12-13 23:27 |
+| Is SpaceX a Millionaire-Maker Stock? | Neutral | 2026-12-13 23:20 |
 
 ## Recent SEC Filings
 

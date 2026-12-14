@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| How Hard Could A Sell-Off Hit Rocket Lab Stock? | Neutral | 2026-12-14 05:13 |
+| Jefferies Rates SpaceX a Buy With a $210 Target. Is SpaceX’s Selloff Overdone? | Neutral | 2026-12-13 10:05 |
+| Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Mak | Neutral | 2026-12-13 09:20 |
 | The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST Sp | Neutral | 2026-12-13 06:43 |
 | Prediction: This Will Be Rocket Lab's Stock Price When Neutron Finally Launches | Neutral | 2026-12-13 05:26 |
-| Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission | Neutral | 2026-12-12 10:11 |
-| MarketBeat Week in Review - 12/7 - 12/11 | Neutral | 2026-12-12 06:00 |
-| Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Ac | Neutral | 2026-12-11 16:03 |
 
 ## Recent SEC Filings
 
