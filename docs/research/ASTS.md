@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $23.91 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $9.6B
+- **Current Price**: $23.27 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $9.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 51.7
-- **SMA20/SMA50**: $27.08 / $36.79
-- **Bollinger Bands**: $22.23 - $31.93 (Width: 35.8%, %B: 0.173)
+- **RSI**: 42.8
+- **SMA20/SMA50**: $26.62 / $36.09
+- **Bollinger Bands**: $22.23 - $31.00 (Width: 33.0%, %B: 0.119)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 52 - Neutral
-- BB: $22.23 - $31.93 (Width: 35.8%)
-- %B: 0.17 - Near lower band
+- RSI 43 - Neutral
+- BB: $22.23 - $31.00 (Width: 33.0%)
+- %B: 0.12 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones? | Neutral | 2026-12-14 04:17 |
 | Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Mak | Neutral | 2026-12-13 09:20 |
 | Starlink’s Net Adds Slowed to About 280,000 in November From Over 420,000. That’s a Problem for Spac | Neutral | 2026-12-13 08:36 |
 | The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST Sp | Neutral | 2026-12-13 06:43 |
 | BCE Targets $500 Million in Annual AI Campus Revenue, Lower Debt by 2027 | Neutral | 2026-12-13 06:12 |
-| AST SpaceMobile (ASTS) Completed First Seamless Satellite To Cell Handoffs On Smartphones | Neutral | 2026-12-12 17:11 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $23.91 | 133% upside to mean PT $55.68 |
+| Strong Buy | $23.27 | 139% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 

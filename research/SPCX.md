@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $144.76 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1966.0B
-- **P/E Ratio**: 603.17
+- **Current Price**: $146.91 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1995.3B
+- **P/E Ratio**: 612.15
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 65.1
-- **SMA20/SMA50**: $135.97 / $143.64
-- **Bollinger Bands**: $125.11 - $146.83 (Width: 16.0%, %B: 0.905)
+- **RSI**: 62.8
+- **SMA20/SMA50**: $136.36 / $143.40
+- **Bollinger Bands**: $124.51 - $148.20 (Width: 17.4%, %B: 0.946)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 65 - Neutral
-- BB: $125.11 - $146.83 (Width: 16.0%)
-- %B: 0.91 - Near upper band
+- RSI 63 - Neutral
+- BB: $124.51 - $148.20 (Width: 17.4%)
+- %B: 0.95 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX Just Helped a Starlink Rival Get Stronger. Is That Good for SpaceX Stock? | Neutral | 2026-12-14 07:41 |
+| Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now? | Neutral | 2026-12-14 07:20 |
+| Forget SpaceX: Bloom Energy Has More to Gain From a Senator’s “Dangerous Pollution” Attack | Neutral | 2026-12-14 06:51 |
 | Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation. | Neutral | 2026-12-14 05:20 |
 | SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside Chi | Neutral | 2026-12-14 05:05 |
-| Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, | Neutral | 2026-12-14 03:50 |
-| Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable? | Neutral | 2026-12-13 23:27 |
-| Is SpaceX a Millionaire-Maker Stock? | Neutral | 2026-12-13 23:20 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $144.76 | 74% upside to mean PT $252.42 |
+| Strong Buy | $146.91 | 72% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
