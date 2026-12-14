@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.34 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.9B
+- **Current Price**: $57.48 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.7B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 61.3
-- **SMA20/SMA50**: $54.05 / $56.97
-- **Bollinger Bands**: $45.34 - $62.76 (Width: 32.2%, %B: 0.632)
+- **RSI**: 62.7
+- **SMA20/SMA50**: $54.11 / $56.99
+- **Bollinger Bands**: $45.32 - $62.89 (Width: 32.5%, %B: 0.692)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 61 - Neutral
-- BB: $45.34 - $62.76 (Width: 32.2%)
-- %B: 0.63 - Middle range
+- RSI 63 - Neutral
+- BB: $45.32 - $62.89 (Width: 32.5%)
+- %B: 0.69 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Secures $591M Viasat Contract To Build 160 Satellite Buses For Equatys | Neutral | 2026-12-14 09:43 |
-| SpaceX Runs a “Full-Duration Static Fire” on the Booster for Starship Flight 16. Cadence Is What the | Neutral | 2026-12-14 09:15 |
-| Cathie Wood Added to Her Rocket Lab Bet This Fall. The Stock Has Sunk 20% This Year, but Viasat Just | Neutral | 2026-12-14 08:55 |
-| Rocket Lab stock rises on $591M Viasat satellite bus contract | Neutral | 2026-12-14 08:45 |
-| MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 | Neutral | 2026-12-14 08:02 |
+| Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? | Neutral | 2026-12-14 12:53 |
+| Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway | Neutral | 2026-12-14 12:52 |
+| Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here | Neutral | 2026-12-14 12:32 |
+| Rocket Lab Stock Climbs on $591 Million Viasat Satellite Order | Neutral | 2026-12-14 10:54 |
+| Rocket Lab Secures Deal to Supply 160 Satellite Platforms | Neutral | 2026-12-14 10:51 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.34 | 60% upside to mean PT $90.32 |
+| Strong Buy | $57.48 | 57% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

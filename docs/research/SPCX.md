@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $146.81 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1993.8B
-- **P/E Ratio**: 611.71
+- **Current Price**: $146.60 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1990.9B
+- **P/E Ratio**: 610.81
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 62.8
-- **SMA20/SMA50**: $136.36 / $143.39
-- **Bollinger Bands**: $124.52 - $148.19 (Width: 17.4%, %B: 0.942)
+- **RSI**: 62.6
+- **SMA20/SMA50**: $136.35 / $143.39
+- **Bollinger Bands**: $124.55 - $148.15 (Width: 17.3%, %B: 0.934)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 63 - Neutral
-- BB: $124.52 - $148.19 (Width: 17.4%)
-- %B: 0.94 - Near upper band
+- BB: $124.55 - $148.15 (Width: 17.3%)
+- %B: 0.93 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Gain Jump | Neutral | 2026-12-14 10:04 |
-| ‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After  | Neutral | 2026-12-14 09:53 |
-| Bill Ackman: SpaceX Just Raised Debt at an “8.259% Interest Rate.” Musk’s Own Warning Now Hits Space | Neutral | 2026-12-14 09:48 |
-| Tesla Trades at About 200 Times Earnings and Just Lost Its Takeover Premium. Here's the Price at Whi | Neutral | 2026-12-14 09:35 |
-| A $1,000 bet on SpaceX: What it could be worth in 2030 | Neutral | 2026-12-14 09:34 |
+| Shots Fired: Musk Says Starliner Is “Why SpaceX Had to Rescue the Astronauts.” Boeing’s 777X Isn’t F | Neutral | 2026-12-14 13:47 |
+| Musk: SpaceX’s Unreleased 1.7T Is “Our Best Model So Far.” Morgan Stanley Values Its AI Arm Above th | Neutral | 2026-12-14 13:35 |
+| AI chip loans hit $232 billion | Neutral | 2026-12-14 13:27 |
+| Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway | Neutral | 2026-12-14 12:52 |
+| Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices | Neutral | 2026-12-14 12:45 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $146.81 | 72% upside to mean PT $252.42 |
+| Strong Buy | $146.60 | 72% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
