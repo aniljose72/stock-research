@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.92 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.3B
+- **Current Price**: $58.39 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 62.0
-- **SMA20/SMA50**: $54.08 / $56.98
-- **Bollinger Bands**: $45.34 - $62.82 (Width: 32.3%, %B: 0.662)
+- **RSI**: 72.1
+- **SMA20/SMA50**: $54.13 / $56.69
+- **Bollinger Bands**: $45.30 - $62.97 (Width: 32.6%, %B: 0.741)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 62 - Neutral
-- BB: $45.34 - $62.82 (Width: 32.3%)
-- %B: 0.66 - Middle range
+- RSI 72 - Overbought
+- BB: $45.30 - $62.97 (Width: 32.6%)
+- %B: 0.74 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Can Planet Labs Stock Jump 50%? | Neutral | 2026-12-15 07:44 |
+| Viasat Deepens European Space Ties With New Satellite Connectivity Deal | Neutral | 2026-12-15 04:33 |
 | Rocket Lab Just Landed a $591 Million Satellite Contract From Viasat. Here's What I Think of the Sto | Neutral | 2026-12-15 02:34 |
 | SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal | Neutral | 2026-12-14 22:30 |
 | Rocket Lab: Valuation Is Still Not Cheap | Neutral | 2026-12-14 21:40 |
-| AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 15:05 |
-| Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? | Neutral | 2026-12-14 12:53 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.92 | 59% upside to mean PT $90.32 |
+| Strong Buy | $58.39 | 55% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

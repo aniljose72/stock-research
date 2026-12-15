@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $146.95 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1995.7B
-- **P/E Ratio**: 612.29
+- **Current Price**: $148.44 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2016.0B
+- **P/E Ratio**: 618.50
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 62.9
-- **SMA20/SMA50**: $136.36 / $143.40
-- **Bollinger Bands**: $124.50 - $148.22 (Width: 17.4%, %B: 0.946)
+- **RSI**: 74.2
+- **SMA20/SMA50**: $136.92 / $142.94
+- **Bollinger Bands**: $123.88 - $149.96 (Width: 19.1%, %B: 0.942)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 63 - Neutral
-- BB: $124.50 - $148.22 (Width: 17.4%)
-- %B: 0.95 - Near upper band
+- RSI 74 - Overbought
+- BB: $123.88 - $149.96 (Width: 19.1%)
+- %B: 0.94 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Targets Dec. 20 Starship Launch in Reusability Push | Neutral | 2026-12-15 05:39 |
-| Prediction: SpaceX Stock Will Be Worth This Much by the End of 2027 | Neutral | 2026-12-15 05:35 |
-| Robinhood CEO Vlad Tenev Gives Away $69 Million in HOOD Stock | Neutral | 2026-12-15 04:53 |
-| SpaceX Just Borrowed $32 Billion, and It's Not for Rockets | Neutral | 2026-12-15 01:50 |
-| Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside | Neutral | 2026-12-15 00:00 |
+| Update: Market Chatter: SpaceX Granted Permission to Operate Starlink in Syria | Neutral | 2026-12-15 08:09 |
+| Buy SpaceX (SPCX) Now Or Wait For The Sales? | Neutral | 2026-12-15 07:23 |
+| ‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk agrees. Pr | Neutral | 2026-12-15 06:45 |
+| The Stock Market Passed the Oracle Test. Anthropic Is Next. | Neutral | 2026-12-15 06:37 |
+| Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet | Neutral | 2026-12-15 06:15 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $146.95 | 72% upside to mean PT $252.42 |
+| Strong Buy | $148.44 | 70% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 

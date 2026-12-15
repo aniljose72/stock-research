@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $23.43 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $9.4B
+- **Current Price**: $22.90 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $9.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 43.2
-- **SMA20/SMA50**: $26.62 / $36.09
-- **Bollinger Bands**: $22.26 - $30.99 (Width: 32.8%, %B: 0.134)
+- **RSI**: 47.6
+- **SMA20/SMA50**: $26.34 / $35.38
+- **Bollinger Bands**: $21.78 - $30.90 (Width: 34.6%, %B: 0.123)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 43 - Neutral
-- BB: $22.26 - $30.99 (Width: 32.8%)
-- %B: 0.13 - Near lower band
+- RSI 48 - Neutral
+- BB: $21.78 - $30.90 (Width: 34.6%)
+- %B: 0.12 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| ASTS Nears 52-Week Low Despite BlueBird 19 Shipment — This Fund Sees Manufacturing Delays Ending, Up | Neutral | 2026-12-14 21:56 |
 | SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside | Neutral | 2026-12-14 18:06 |
 | Firefly Aerospace vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 16:54 |
 | AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 15:05 |
 | Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? | Neutral | 2026-12-14 12:53 |
-| Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway | Neutral | 2026-12-14 12:52 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $23.43 | 138% upside to mean PT $55.68 |
+| Strong Buy | $22.90 | 143% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
