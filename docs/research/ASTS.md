@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $23.40 (2026-11-19 15:30:21 UTC-05:00)
+- **Current Price**: $23.43 (2026-11-19 15:30:21 UTC-05:00)
 - **Market Cap**: $9.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 43.1
+- **RSI**: 43.2
 - **SMA20/SMA50**: $26.62 / $36.09
-- **Bollinger Bands**: $22.25 - $30.99 (Width: 32.8%, %B: 0.131)
+- **Bollinger Bands**: $22.26 - $30.99 (Width: 32.8%, %B: 0.134)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [ASTS, Finance, Analysis]
 
 ## Technical Notes
 - RSI 43 - Neutral
-- BB: $22.25 - $30.99 (Width: 32.8%)
+- BB: $22.26 - $30.99 (Width: 32.8%)
 - %B: 0.13 - Near lower band
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones? | Neutral | 2026-12-14 04:17 |
-| Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Mak | Neutral | 2026-12-13 09:20 |
-| Starlink’s Net Adds Slowed to About 280,000 in November From Over 420,000. That’s a Problem for Spac | Neutral | 2026-12-13 08:36 |
-| The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST Sp | Neutral | 2026-12-13 06:43 |
-| BCE Targets $500 Million in Annual AI Campus Revenue, Lower Debt by 2027 | Neutral | 2026-12-13 06:12 |
+| SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside | Neutral | 2026-12-14 18:06 |
+| Firefly Aerospace vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 16:54 |
+| AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 15:05 |
+| Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? | Neutral | 2026-12-14 12:53 |
+| Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway | Neutral | 2026-12-14 12:52 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $23.40 | 138% upside to mean PT $55.68 |
+| Strong Buy | $23.43 | 138% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 
