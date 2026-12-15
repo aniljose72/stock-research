@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $58.39 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $39.3B
+- **Current Price**: $59.24 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.9B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 72.1
-- **SMA20/SMA50**: $54.13 / $56.69
-- **Bollinger Bands**: $45.30 - $62.97 (Width: 32.6%, %B: 0.741)
+- **RSI**: 72.9
+- **SMA20/SMA50**: $54.17 / $56.70
+- **Bollinger Bands**: $45.24 - $63.10 (Width: 33.0%, %B: 0.784)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 72 - Overbought
-- BB: $45.30 - $62.97 (Width: 32.6%)
-- %B: 0.74 - Middle range
+- RSI 73 - Overbought
+- BB: $45.24 - $63.10 (Width: 33.0%)
+- %B: 0.78 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027 | Neutral | 2026-12-15 09:45 |
+| Rocket Lab (RKLB) Moderated in Q3 with Space Ecosystem Despite Record Backlog | Neutral | 2026-12-15 09:38 |
 | Can Planet Labs Stock Jump 50%? | Neutral | 2026-12-15 07:44 |
+| Planet Labs Is Down 40% in 2026. Oppenheimer Sees 121% Upside From Here | Neutral | 2026-12-15 07:08 |
 | Viasat Deepens European Space Ties With New Satellite Connectivity Deal | Neutral | 2026-12-15 04:33 |
-| Rocket Lab Just Landed a $591 Million Satellite Contract From Viasat. Here's What I Think of the Sto | Neutral | 2026-12-15 02:34 |
-| SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal | Neutral | 2026-12-14 22:30 |
-| Rocket Lab: Valuation Is Still Not Cheap | Neutral | 2026-12-14 21:40 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $58.39 | 55% upside to mean PT $90.32 |
+| Strong Buy | $59.24 | 52% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
