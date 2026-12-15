@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $147.86 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2007.8B
-- **P/E Ratio**: 616.00
+- **Current Price**: $148.83 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2021.3B
+- **P/E Ratio**: 620.12
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 73.8
-- **SMA20/SMA50**: $136.89 / $142.93
-- **Bollinger Bands**: $123.96 - $149.81 (Width: 18.9%, %B: 0.924)
+- **RSI**: 74.4
+- **SMA20/SMA50**: $136.94 / $142.95
+- **Bollinger Bands**: $123.83 - $150.04 (Width: 19.1%, %B: 0.954)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 74 - Overbought
-- BB: $123.96 - $149.81 (Width: 18.9%)
-- %B: 0.92 - Near upper band
+- BB: $123.83 - $150.04 (Width: 19.1%)
+- %B: 0.95 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027 | Neutral | 2026-12-15 09:45 |
-| Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees “A Notable but Temporary Overhang | Neutral | 2026-12-15 09:25 |
-| SpaceX, Musk Plan Double-Tower Catch For Starship Flight 16 Mission This Weekend | Neutral | 2026-12-15 09:02 |
-| Jim Cramer Says He’d ‘Much Rather Own SpaceX’ Than Tesla. Today Tesla Is Rising 4% After EU States V | Neutral | 2026-12-15 08:55 |
-| 2 Million Kids Just Got SpaceX Stock in Their Trump Accounts | Neutral | 2026-12-15 08:33 |
+| SpaceX Secures Starlink Operating License in Syria | Neutral | 2026-12-15 13:55 |
+| Wells Fargo sends clear message to SpaceX stock investors | Neutral | 2026-12-15 13:00 |
+| SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027. | Neutral | 2026-12-15 12:35 |
+| What Could Texas Lawmakers Taking Away Tesla (TSLA) Tax Breaks Mean? | Neutral | 2026-12-15 12:08 |
+| Zacks Investment Ideas feature highlights: SpaceX, Nvidia, Anthropic, Nebius and CoreWeave | Neutral | 2026-12-15 11:40 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $147.86 | 71% upside to mean PT $252.42 |
+| Strong Buy | $148.83 | 70% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
