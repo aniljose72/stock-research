@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $149.25 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2027.0B
-- **P/E Ratio**: 621.88
+- **Current Price**: $149.16 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2025.7B
+- **P/E Ratio**: 621.48
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 73.3
-- **SMA20/SMA50**: $nan / $nan
-- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
+- **RSI**: 73.6
+- **SMA20/SMA50**: $137.33 / $142.50
+- **Bollinger Bands**: $123.19 - $151.47 (Width: 20.6%, %B: 0.918)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 73 - Overbought
-- BB: $nan - $nan (Width: nan%)
-- %B: nan - Middle range
+- RSI 74 - Overbought
+- BB: $123.19 - $151.47 (Width: 20.6%)
+- %B: 0.92 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Two Big Dates Could Move SpaceX Stock and Anthropic Stock | Neutral | 2026-12-16 05:11 |
-| If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027 | Neutral | 2026-12-16 04:39 |
-| Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows | Neutral | 2026-12-15 22:09 |
-| Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lea | Neutral | 2026-12-15 21:58 |
-| Anthropic Called Self-Improving AI One of Its “Most Significant Structural Advantages,” Says David S | Neutral | 2026-12-15 21:41 |
+| Dow erases 2026 gains: Can a Santa Claus rally save the year? | Neutral | 2026-12-16 07:59 |
+| Is Verizon Stock Riskier Than It Looks? | Neutral | 2026-12-16 07:30 |
+| Anthropic stock climbs 4% even as states sue to halt advanced AI development | Neutral | 2026-12-16 07:06 |
+| Elon Musk says debt crisis is 'already here' for companies building AI. Nvidia flagged the same issu | Neutral | 2026-12-16 06:45 |
+| What Waits for Tesla CEO Elon Musk on Jan. 3 | Neutral | 2026-12-16 06:29 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $149.25 | 69% upside to mean PT $252.42 |
+| Strong Buy | $149.16 | 69% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
