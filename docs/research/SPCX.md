@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $148.83 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2021.3B
-- **P/E Ratio**: 620.12
+- **Current Price**: $149.25 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2027.0B
+- **P/E Ratio**: 621.88
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 74.4
-- **SMA20/SMA50**: $136.94 / $142.95
-- **Bollinger Bands**: $123.83 - $150.04 (Width: 19.1%, %B: 0.954)
+- **RSI**: 73.3
+- **SMA20/SMA50**: $nan / $nan
+- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 74 - Overbought
-- BB: $123.83 - $150.04 (Width: 19.1%)
-- %B: 0.95 - Near upper band
+- RSI 73 - Overbought
+- BB: $nan - $nan (Width: nan%)
+- %B: nan - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Secures Starlink Operating License in Syria | Neutral | 2026-12-15 13:55 |
-| Wells Fargo sends clear message to SpaceX stock investors | Neutral | 2026-12-15 13:00 |
-| SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027. | Neutral | 2026-12-15 12:35 |
-| What Could Texas Lawmakers Taking Away Tesla (TSLA) Tax Breaks Mean? | Neutral | 2026-12-15 12:08 |
-| Zacks Investment Ideas feature highlights: SpaceX, Nvidia, Anthropic, Nebius and CoreWeave | Neutral | 2026-12-15 11:40 |
+| Two Big Dates Could Move SpaceX Stock and Anthropic Stock | Neutral | 2026-12-16 05:11 |
+| If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027 | Neutral | 2026-12-16 04:39 |
+| Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows | Neutral | 2026-12-15 22:09 |
+| Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lea | Neutral | 2026-12-15 21:58 |
+| Anthropic Called Self-Improving AI One of Its “Most Significant Structural Advantages,” Says David S | Neutral | 2026-12-15 21:41 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $148.83 | 70% upside to mean PT $252.42 |
+| Strong Buy | $149.25 | 69% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 

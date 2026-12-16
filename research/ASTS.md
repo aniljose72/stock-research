@@ -12,9 +12,9 @@ tags: [ASTS, Finance, Analysis]
 - **Market Cap**: $9.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $22.50 - $133.86
-- **RSI**: 47.9
-- **SMA20/SMA50**: $26.34 / $35.38
-- **Bollinger Bands**: $21.79 - $30.89 (Width: 34.5%, %B: 0.130)
+- **RSI**: 49.4
+- **SMA20/SMA50**: $nan / $nan
+- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 48 - Neutral
-- BB: $21.79 - $30.89 (Width: 34.5%)
-- %B: 0.13 - Near lower band
+- RSI 49 - Neutral
+- BB: $nan - $nan (Width: nan%)
+- %B: nan - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| AST SpaceMobile: Why I Remain Bullish Despite The Crash | Neutral | 2026-12-16 01:35 |
+| SpaceX Has More Satellites. Can AST SpaceMobile Still Win the Race to Connect Smartphones? | Neutral | 2026-12-15 17:00 |
+| AST SpaceMobile (ASTS) Is Asking Investors to Take an Irrational Risk | Neutral | 2026-12-15 15:16 |
+| Planet Labs Is Down 40% in 2026. Oppenheimer Sees 121% Upside From Here | Neutral | 2026-12-15 07:08 |
 | ASTS Nears 52-Week Low Despite BlueBird 19 Shipment — This Fund Sees Manufacturing Delays Ending, Up | Neutral | 2026-12-14 21:56 |
-| SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside | Neutral | 2026-12-14 18:06 |
-| Firefly Aerospace vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 16:54 |
-| AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027? | Neutral | 2026-12-14 15:05 |
-| Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? | Neutral | 2026-12-14 12:53 |
 
 ## Recent SEC Filings
 
