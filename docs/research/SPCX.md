@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $149.16 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2025.7B
-- **P/E Ratio**: 621.48
+- **Current Price**: $146.86 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1994.8B
+- **P/E Ratio**: 612.00
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 73.6
-- **SMA20/SMA50**: $137.33 / $142.50
-- **Bollinger Bands**: $123.19 - $151.47 (Width: 20.6%, %B: 0.918)
+- **RSI**: 70.1
+- **SMA20/SMA50**: $137.21 / $142.46
+- **Bollinger Bands**: $123.45 - $150.98 (Width: 20.1%, %B: 0.850)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 74 - Overbought
-- BB: $123.19 - $151.47 (Width: 20.6%)
-- %B: 0.92 - Near upper band
+- RSI 70 - Overbought
+- BB: $123.45 - $150.98 (Width: 20.1%)
+- %B: 0.85 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Dow erases 2026 gains: Can a Santa Claus rally save the year? | Neutral | 2026-12-16 07:59 |
-| Is Verizon Stock Riskier Than It Looks? | Neutral | 2026-12-16 07:30 |
-| Anthropic stock climbs 4% even as states sue to halt advanced AI development | Neutral | 2026-12-16 07:06 |
-| Elon Musk says debt crisis is 'already here' for companies building AI. Nvidia flagged the same issu | Neutral | 2026-12-16 06:45 |
-| What Waits for Tesla CEO Elon Musk on Jan. 3 | Neutral | 2026-12-16 06:29 |
+| Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble | Neutral | 2026-12-16 09:13 |
+| SpaceX Says the Starbase Fire Was “Unrelated to the Starship Vehicle.” Sunday’s Double-Catch Attempt | Neutral | 2026-12-16 08:57 |
+| Dem Lawmakers Want to Freeze Govt. Funding For SpaceX to Conduct a Ukraine Starlink Probe. Its Stock | Neutral | 2026-12-16 08:27 |
+| ‘The Market Is Often Wrong,’ Says Elon Musk About Memory Makers’ Valuations. Micron Just Rose 7% Ahe | Neutral | 2026-12-16 08:17 |
+| Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns | Neutral | 2026-12-16 08:09 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $149.16 | 69% upside to mean PT $252.42 |
+| Strong Buy | $146.86 | 72% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $51.76 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $34.8B
+- **Current Price**: $50.64 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $34.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 57.6
-- **SMA20/SMA50**: $53.90 / $56.19
-- **Bollinger Bands**: $45.14 - $62.66 (Width: 32.5%, %B: 0.378)
+- **RSI**: 55.7
+- **SMA20/SMA50**: $53.84 / $56.17
+- **Bollinger Bands**: $45.01 - $62.68 (Width: 32.8%, %B: 0.319)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 58 - Neutral
-- BB: $45.14 - $62.66 (Width: 32.5%)
-- %B: 0.38 - Middle range
+- RSI 56 - Neutral
+- BB: $45.01 - $62.68 (Width: 32.8%)
+- %B: 0.32 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Is Iridium Communications (IRDM) Still Cheap With 2027 Cash Questions? | Neutral | 2026-12-16 09:10 |
+| Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle | Neutral | 2026-12-16 08:37 |
 | Intuitive Machines Cratered by 67% Over 6 Months: This Respected Sell-Side Firm Predicts It Will Qua | Neutral | 2026-12-16 07:45 |
 | Amazon Books 28 Firm Launches on Relativity’s Rocket. Rocket Lab’s Neutron Has 16 in All | Neutral | 2026-12-16 07:34 |
 | Own Rocket Lab Stock? Should You Be Worried? | Neutral | 2026-12-16 06:37 |
-| A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech | Neutral | 2026-12-15 19:11 |
-| 3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next | Neutral | 2026-12-15 15:52 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $51.76 | 74% upside to mean PT $90.32 |
+| Strong Buy | $50.64 | 78% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
