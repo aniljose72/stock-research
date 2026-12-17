@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $147.21 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1999.3B
-- **P/E Ratio**: 613.38
+- **Current Price**: $149.79 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2034.3B
+- **P/E Ratio**: 624.12
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 70.6
-- **SMA20/SMA50**: $137.23 / $142.47
-- **Bollinger Bands**: $123.41 - $151.05 (Width: 20.1%, %B: 0.861)
+- **RSI**: 68.2
+- **SMA20/SMA50**: $137.55 / $142.11
+- **Bollinger Bands**: $122.87 - $152.23 (Width: 21.4%, %B: 0.917)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 71 - Overbought
-- BB: $123.41 - $151.05 (Width: 20.1%)
-- %B: 0.86 - Near upper band
+- RSI 68 - Neutral
+- BB: $122.87 - $152.23 (Width: 21.4%)
+- %B: 0.92 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | Neutral | 2026-12-17 06:00 |
-| Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway | Neutral | 2026-12-17 05:48 |
-| What Is The Biggest Threat To ASTS Stock? | Neutral | 2026-12-17 05:25 |
-| Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027? | Neutral | 2026-12-17 05:20 |
-| SpaceX Announces Waiver of Musk’s Share Lock-Up Condition for Trump Account Stock Distribution | Neutral | 2026-12-17 05:19 |
+| Elon Musk's SpaceX faces a $400 billion debt mountain as AI spending goes wild | Neutral | 2026-12-17 08:00 |
+| Here's the Biggest Supply Shortage SpaceX Needs to Worry About in 2027 (Hint: It's Not Chips or Powe | Neutral | 2026-12-17 07:21 |
+| Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales | Neutral | 2026-12-17 07:12 |
+| Space Stocks’ Mega-Cap Mirage: SpaceX Gains Mask a Broad Pullback as Iridium and Rocket Lab Diverge | Neutral | 2026-12-17 07:06 |
+| AI's biggest bottleneck may be a $1.8 trillion financing gap | Neutral | 2026-12-17 06:58 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $147.21 | 71% upside to mean PT $252.42 |
+| Strong Buy | $149.79 | 69% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
