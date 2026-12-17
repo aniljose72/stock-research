@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $54.86 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $36.9B
+- **Current Price**: $53.79 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $36.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 64.1
-- **SMA20/SMA50**: $54.05 / $56.26
-- **Bollinger Bands**: $45.34 - $62.77 (Width: 32.2%, %B: 0.546)
+- **RSI**: 61.7
+- **SMA20/SMA50**: $54.00 / $56.23
+- **Bollinger Bands**: $45.30 - $62.70 (Width: 32.2%, %B: 0.488)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 64 - Neutral
-- BB: $45.34 - $62.77 (Width: 32.2%)
-- %B: 0.55 - Middle range
+- RSI 62 - Neutral
+- BB: $45.30 - $62.70 (Width: 32.2%)
+- %B: 0.49 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Sinks 6% as FCC Clears $8 Billion Iridium Deal: Beck Says It’s “All-Systems-Go” | Neutral | 2026-12-16 13:35 |
-| Why RocketLab Stock Is Down Today | Neutral | 2026-12-16 13:25 |
-| Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Appr | Neutral | 2026-12-16 13:25 |
-| Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today’s Mar | Neutral | 2026-12-16 11:52 |
-| Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6% | Neutral | 2026-12-16 11:38 |
+| Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Foc | Neutral | 2026-12-17 04:41 |
+| Should You Buy Rocket Lab Stock Now That Its Iridium Deal Has Cleared Its Last Regulatory Hurdle? | Neutral | 2026-12-17 00:28 |
+| ‘All Good’: Retail Investors Shrug Off RKLB Drop, See Recurring Revenue Upside As Rocket Lab-Iridium | Neutral | 2026-12-16 18:26 |
+| SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join  | Neutral | 2026-12-16 17:30 |
+| Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Qu | Neutral | 2026-12-16 16:52 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $54.86 | 65% upside to mean PT $90.32 |
+| Strong Buy | $53.79 | 68% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $148.47 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2016.4B
-- **P/E Ratio**: 618.65
+- **Current Price**: $147.21 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $1999.3B
+- **P/E Ratio**: 613.38
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 72.5
-- **SMA20/SMA50**: $137.30 / $142.49
-- **Bollinger Bands**: $123.27 - $151.32 (Width: 20.4%, %B: 0.898)
+- **RSI**: 70.6
+- **SMA20/SMA50**: $137.23 / $142.47
+- **Bollinger Bands**: $123.41 - $151.05 (Width: 20.1%, %B: 0.861)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 72 - Overbought
-- BB: $123.27 - $151.32 (Width: 20.4%)
-- %B: 0.90 - Near upper band
+- RSI 71 - Overbought
+- BB: $123.41 - $151.05 (Width: 20.1%)
+- %B: 0.86 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Musk: AI Builders With No Investment-Grade Rating or Other Income Have “Little Hope.” Alphabet’s Cas | Neutral | 2026-12-16 13:40 |
-| Rocket Lab Sinks 6% as FCC Clears $8 Billion Iridium Deal: Beck Says It’s “All-Systems-Go” | Neutral | 2026-12-16 13:35 |
-| Musk: If SpaceX “Only Achieved 80% Growth, That Would Be a Disappointment.” Here’s What That Takes | Neutral | 2026-12-16 13:31 |
-| Jensen Huang has lost over $100 billion in 2 months. See where he now ranks among the richest Americ | Neutral | 2026-12-16 13:29 |
-| Musk: Agents Will Use “1000X More Tokens Than Humans” Within 2 to 3 Years. That’s Great News for Nvi | Neutral | 2026-12-16 13:18 |
+| Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | Neutral | 2026-12-17 06:00 |
+| Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway | Neutral | 2026-12-17 05:48 |
+| What Is The Biggest Threat To ASTS Stock? | Neutral | 2026-12-17 05:25 |
+| Bill Gates vs. Elon Musk: Is Microsoft or Tesla the Better Stock to Own in 2027? | Neutral | 2026-12-17 05:20 |
+| SpaceX Announces Waiver of Musk’s Share Lock-Up Condition for Trump Account Stock Distribution | Neutral | 2026-12-17 05:19 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $148.47 | 70% upside to mean PT $252.42 |
+| Strong Buy | $147.21 | 71% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
