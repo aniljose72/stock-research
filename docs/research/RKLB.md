@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $55.93 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.6B
+- **Current Price**: $55.48 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $37.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 59.3
-- **SMA20/SMA50**: $54.14 / $55.91
-- **Bollinger Bands**: $45.41 - $62.88 (Width: 32.3%, %B: 0.602)
+- **RSI**: 58.6
+- **SMA20/SMA50**: $54.12 / $55.90
+- **Bollinger Bands**: $45.40 - $62.84 (Width: 32.2%, %B: 0.578)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 59 - Neutral
-- BB: $45.41 - $62.88 (Width: 32.3%)
-- %B: 0.60 - Middle range
+- BB: $45.40 - $62.84 (Width: 32.2%)
+- %B: 0.58 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Google Quietly Owns 8.7% of This Beaten-Down Space Stock—Why I Can’t Stop Buying Planet Labs | Neutral | 2026-12-17 09:37 |
+| Rocket Lab Rises 4% on Completed $8 Billion Iridium Deal: “A Transformative Moment” | Neutral | 2026-12-17 09:25 |
 | Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches | Neutral | 2026-12-17 08:01 |
 | ASTS Stock Has Fallen. The Bigger Story May Be Just Beginning | Neutral | 2026-12-17 07:47 |
 | Space Stocks’ Mega-Cap Mirage: SpaceX Gains Mask a Broad Pullback as Iridium and Rocket Lab Diverge | Neutral | 2026-12-17 07:06 |
-| Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market | Neutral | 2026-12-17 06:46 |
-| Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Foc | Neutral | 2026-12-17 04:41 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $55.93 | 61% upside to mean PT $90.32 |
+| Strong Buy | $55.48 | 63% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

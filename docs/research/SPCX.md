@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $149.79 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2034.3B
-- **P/E Ratio**: 624.12
+- **Current Price**: $150.62 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2045.6B
+- **P/E Ratio**: 627.58
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 68.2
-- **SMA20/SMA50**: $137.55 / $142.11
-- **Bollinger Bands**: $122.87 - $152.23 (Width: 21.4%, %B: 0.917)
+- **RSI**: 68.8
+- **SMA20/SMA50**: $137.59 / $142.13
+- **Bollinger Bands**: $122.76 - $152.42 (Width: 21.6%, %B: 0.939)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 68 - Neutral
-- BB: $122.87 - $152.23 (Width: 21.4%)
-- %B: 0.92 - Near upper band
+- RSI 69 - Neutral
+- BB: $122.76 - $152.42 (Width: 21.6%)
+- %B: 0.94 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Elon Musk's SpaceX faces a $400 billion debt mountain as AI spending goes wild | Neutral | 2026-12-17 08:00 |
-| Here's the Biggest Supply Shortage SpaceX Needs to Worry About in 2027 (Hint: It's Not Chips or Powe | Neutral | 2026-12-17 07:21 |
-| Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales | Neutral | 2026-12-17 07:12 |
-| Space Stocks’ Mega-Cap Mirage: SpaceX Gains Mask a Broad Pullback as Iridium and Rocket Lab Diverge | Neutral | 2026-12-17 07:06 |
-| AI's biggest bottleneck may be a $1.8 trillion financing gap | Neutral | 2026-12-17 06:58 |
+| Musk: Agent Traffic “Bodes Well for Starlink.” With Subscriber Growth Slowing, SpaceX Needs It To | Neutral | 2026-12-17 09:40 |
+| SpaceX Wants Starlink to Become a “Major Mobile Provider.” Verizon and AT&T Have the Most to Lose | Neutral | 2026-12-17 09:36 |
+| Which AI Stock Has the Most Upside in 2027: Anthropic vs. SpaceX | Neutral | 2026-12-17 09:35 |
+| Musk Denies SpaceX, Broadcom Chip Report; Pledges Shares To Trump Accounts | Neutral | 2026-12-17 09:30 |
+| Success For These Space Stocks May Depend On SpaceX, Analyst Says | Neutral | 2026-12-17 09:27 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $149.79 | 69% upside to mean PT $252.42 |
+| Strong Buy | $150.62 | 68% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
