@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $55.48 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $37.3B
+- **Current Price**: $56.47 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.0B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 58.6
-- **SMA20/SMA50**: $54.12 / $55.90
-- **Bollinger Bands**: $45.40 - $62.84 (Width: 32.2%, %B: 0.578)
+- **RSI**: 60.1
+- **SMA20/SMA50**: $54.17 / $55.93
+- **Bollinger Bands**: $45.41 - $62.93 (Width: 32.4%, %B: 0.631)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 59 - Neutral
-- BB: $45.40 - $62.84 (Width: 32.2%)
-- %B: 0.58 - Middle range
+- RSI 60 - Neutral
+- BB: $45.41 - $62.93 (Width: 32.4%)
+- %B: 0.63 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Google Quietly Owns 8.7% of This Beaten-Down Space Stock—Why I Can’t Stop Buying Planet Labs | Neutral | 2026-12-17 09:37 |
-| Rocket Lab Rises 4% on Completed $8 Billion Iridium Deal: “A Transformative Moment” | Neutral | 2026-12-17 09:25 |
-| Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches | Neutral | 2026-12-17 08:01 |
-| ASTS Stock Has Fallen. The Bigger Story May Be Just Beginning | Neutral | 2026-12-17 07:47 |
-| Space Stocks’ Mega-Cap Mirage: SpaceX Gains Mask a Broad Pullback as Iridium and Rocket Lab Diverge | Neutral | 2026-12-17 07:06 |
+| Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Compan | Neutral | 2026-12-17 11:17 |
+| Planet Labs Just Won a New U.S. Navy Contract but Is Down 40% This Year. Can PL Stock Hit $15 by the | Neutral | 2026-12-17 10:55 |
+| Rocket Lab Has a $3.6 Billion Backlog. Neutron Could Make Its Growth Story Even Bigger | Neutral | 2026-12-17 10:47 |
+| SpaceX Flew Three National Security Missions in Six Days From One California Base. No One Else Is Ev | Neutral | 2026-12-17 10:30 |
+| BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Revenue Winner? | Neutral | 2026-12-17 10:08 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $55.48 | 63% upside to mean PT $90.32 |
+| Strong Buy | $56.47 | 60% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
