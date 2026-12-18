@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $150.59 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2045.2B
-- **P/E Ratio**: 627.46
+- **Current Price**: $152.15 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2066.4B
+- **P/E Ratio**: 633.96
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 64.2
-- **SMA20/SMA50**: $138.29 / $141.96
-- **Bollinger Bands**: $122.04 - $154.53 (Width: 23.5%, %B: 0.879)
+- **RSI**: 66.5
+- **SMA20/SMA50**: $138.36 / $141.99
+- **Bollinger Bands**: $121.86 - $154.87 (Width: 23.9%, %B: 0.918)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 64 - Neutral
-- BB: $122.04 - $154.53 (Width: 23.5%)
-- %B: 0.88 - Near upper band
+- RSI 66 - Neutral
+- BB: $121.86 - $154.87 (Width: 23.9%)
+- %B: 0.92 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Prediction: 2 AI Stocks That Will Be Worth More Than SpaceX by the End of 2027 | Neutral | 2026-12-18 09:35 |
-| Is the stock market rally a trap for investors? Is the Nike turnaround an illusion? | Neutral | 2026-12-18 09:08 |
-| How to Get Free SpaceX Stock for Christmas | Neutral | 2026-12-18 09:05 |
-| Jim Cramer: “Bull Markets Die From Too Much Supply.” Anthropic and SpaceX Are Among the Biggest Supp | Neutral | 2026-12-18 08:57 |
-| A Congressman Who Oversees the Military Dumped All His SpaceX Stock | Neutral | 2026-12-18 08:52 |
+| SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by | Neutral | 2026-12-18 12:21 |
+| Musk Says Grok 4.8 Is “Not Yet a Leading Model.” SpaceX’s AI Story Now Rides on Grok 3.6T | Neutral | 2026-12-18 11:54 |
+| Musk: “SpaceX and I Will Donate Incremental Shares Every Month.” SpaceX Holders Now Face an Open-End | Neutral | 2026-12-18 11:36 |
+| Why Call Centers Are the New AI Trade | Neutral | 2026-12-18 11:27 |
+| SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog S | Neutral | 2026-12-18 11:26 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $150.59 | 68% upside to mean PT $252.42 |
+| Strong Buy | $152.15 | 66% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
