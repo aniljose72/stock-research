@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.75 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.2B
+- **Current Price**: $57.38 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 60.5
-- **SMA20/SMA50**: $54.18 / $55.93
-- **Bollinger Bands**: $45.41 - $62.96 (Width: 32.4%, %B: 0.646)
+- **RSI**: 56.1
+- **SMA20/SMA50**: $54.50 / $55.71
+- **Bollinger Bands**: $45.75 - $63.26 (Width: 32.1%, %B: 0.664)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,19 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 60 - Neutral
-- BB: $45.41 - $62.96 (Width: 32.4%)
-- %B: 0.65 - Middle range
+- RSI 56 - Neutral
+- BB: $45.75 - $63.26 (Width: 32.1%)
+- %B: 0.66 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-|  | Neutral | Recent |
-| SEC Filing: 40-APP/A | Neutral | 2019-09-10 |
-| SEC Filing: 40-APP/A | Neutral | 2019-06-03 |
-| SEC Filing: 40-APP | Neutral | 2018-10-24 |
+| 3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside | Neutral | 2026-12-18 06:48 |
+| Rocket Lab's Iridium Takeover Could Nearly Double Revenue — And Its Stock Price, Analyst Says | Neutral | 2026-12-18 04:24 |
+| Jim Cramer: This Health Care Stock Is ‘Very Speculative’, Prefers Monster Beverage Over Celsius | Neutral | 2026-12-18 02:41 |
+| SPCX Outruns PL And RKLB But Can’t Catch ASTS In This Week’s Space Race — YSS Trails By A Mile | Neutral | 2026-12-18 00:10 |
+| Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report | Neutral | 2026-12-17 16:30 |
 
 ## Recent SEC Filings
 
@@ -58,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.75 | 59% upside to mean PT $90.32 |
+| Strong Buy | $57.38 | 57% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
