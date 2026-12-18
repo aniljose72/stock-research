@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.47 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.0B
+- **Current Price**: $56.75 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 60.1
-- **SMA20/SMA50**: $54.17 / $55.93
-- **Bollinger Bands**: $45.41 - $62.93 (Width: 32.4%, %B: 0.631)
+- **RSI**: 60.5
+- **SMA20/SMA50**: $54.18 / $55.93
+- **Bollinger Bands**: $45.41 - $62.96 (Width: 32.4%, %B: 0.646)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,18 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 60 - Neutral
-- BB: $45.41 - $62.93 (Width: 32.4%)
-- %B: 0.63 - Middle range
+- BB: $45.41 - $62.96 (Width: 32.4%)
+- %B: 0.65 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Iridium Communications (IRDM) Completes Acquisition That Creates A Fully Integrated Satellite Compan | Neutral | 2026-12-17 11:17 |
-| Planet Labs Just Won a New U.S. Navy Contract but Is Down 40% This Year. Can PL Stock Hit $15 by the | Neutral | 2026-12-17 10:55 |
-| Rocket Lab Has a $3.6 Billion Backlog. Neutron Could Make Its Growth Story Even Bigger | Neutral | 2026-12-17 10:47 |
-| SpaceX Flew Three National Security Missions in Six Days From One California Base. No One Else Is Ev | Neutral | 2026-12-17 10:30 |
-| BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Revenue Winner? | Neutral | 2026-12-17 10:08 |
+|  | Neutral | Recent |
+| SEC Filing: 40-APP/A | Neutral | 2019-09-10 |
+| SEC Filing: 40-APP/A | Neutral | 2019-06-03 |
+| SEC Filing: 40-APP | Neutral | 2018-10-24 |
 
 ## Recent SEC Filings
 
@@ -59,7 +58,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.47 | 60% upside to mean PT $90.32 |
+| Strong Buy | $56.75 | 59% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 

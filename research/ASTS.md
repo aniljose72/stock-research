@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $25.62 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $10.3B
+- **Current Price**: $25.96 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $10.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 45.7
-- **SMA20/SMA50**: $26.12 / $33.88
-- **Bollinger Bands**: $21.38 - $30.86 (Width: 36.3%, %B: 0.447)
+- **RSI**: 46.9
+- **SMA20/SMA50**: $26.14 / $33.89
+- **Bollinger Bands**: $21.41 - $30.87 (Width: 36.2%, %B: 0.481)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $21.38 - $30.86 (Width: 36.3%)
-- %B: 0.45 - Middle range
+- RSI 47 - Neutral
+- BB: $21.41 - $30.87 (Width: 36.2%)
+- %B: 0.48 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX “Can’t Compete Without a Terrestrial Network,” Says Verizon’s CEO. That’s Still Good News for | Neutral | 2026-12-16 15:10 |
-| A 65-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Just Watched It Fall 4% a Day After FCC Appr | Neutral | 2026-12-16 14:34 |
-| AST SpaceMobile and FirstNet®, Built with AT&T Advance Public Safety Service Readiness with Seamless | Neutral | 2026-12-16 14:00 |
-| Musk: Starlink “Was Built to Fund” Mars. With Net Adds Slowing, SpaceX Holders Should Watch Where th | Neutral | 2026-12-16 11:36 |
-| AST SpaceMobile, FirstNet Built With AT&T Advance Public Safety Service Readiness With Seamless Voic | Neutral | 2026-12-16 10:02 |
+| Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report | Neutral | 2026-12-17 16:30 |
+| AST SpaceMobile Surges 11% After a Public-Safety Satellite Call Milestone on FirstNet. The Stock Is  | Neutral | 2026-12-17 13:54 |
+| AST SpaceMobile (ASTS) Achieves FirstNet Satellite To Terrestrial Handoffs | Neutral | 2026-12-17 12:07 |
+| Planet Labs Just Won a New U.S. Navy Contract but Is Down 40% This Year. Can PL Stock Hit $15 by the | Neutral | 2026-12-17 10:55 |
+| Why AST SpaceMobile Stock Just Popped | Neutral | 2026-12-17 10:32 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $25.62 | 117% upside to mean PT $55.68 |
+| Strong Buy | $25.96 | 114% upside to mean PT $55.68 |
 
 > **Consensus**: Mean PT: $55.68; Median PT: $44.50; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $151.44 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2056.7B
-- **P/E Ratio**: 631.00
+- **Current Price**: $152.41 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2069.9B
+- **P/E Ratio**: 635.04
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 69.4
-- **SMA20/SMA50**: $137.63 / $142.14
-- **Bollinger Bands**: $122.64 - $152.61 (Width: 21.8%, %B: 0.961)
+- **RSI**: 70.0
+- **SMA20/SMA50**: $137.68 / $142.16
+- **Bollinger Bands**: $122.50 - $152.86 (Width: 22.1%, %B: 0.985)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 69 - Neutral
-- BB: $122.64 - $152.61 (Width: 21.8%)
-- %B: 0.96 - Near upper band
+- RSI 70 - Neutral
+- BB: $122.50 - $152.86 (Width: 22.1%)
+- %B: 0.98 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Elon Musk Cleared to Gift $10.3 Billion in SpaceX Stock | Neutral | 2026-12-17 11:36 |
-| Four states sue Anthropic, and they don't even want its money | Neutral | 2026-12-17 11:34 |
-| SpaceX Waives Musk’s Lockup So He Can Give Kids Shares Now. Should Holders Worry About the Precedent | Neutral | 2026-12-17 11:32 |
-| Starlink Says Mini 2 “Preorders Are Now Shipping,” but Only With Residential Max. Can It Revive Slow | Neutral | 2026-12-17 11:20 |
-| Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders | Neutral | 2026-12-17 11:17 |
+| Goldman Sachs Clears Elon Musk to Give Away SpaceX Shares to Millions of Children | Neutral | 2026-12-18 06:02 |
+| States Sue To Stop AI Training. Nvidia Could Pay | Neutral | 2026-12-18 05:56 |
+| A Revived Relativity Space Could Make Rocket Lab Irrelevant | Neutral | 2026-12-18 05:26 |
+| Reddit and 5 More Tax-Loss Selling Victims to Buy Now | Neutral | 2026-12-18 04:00 |
+| Tesla and SpaceX Aren't Merging. What Does That Mean for Investors? | Neutral | 2026-12-18 02:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $151.44 | 67% upside to mean PT $252.42 |
+| Strong Buy | $152.41 | 66% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
