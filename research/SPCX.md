@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $149.87 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2035.4B
-- **P/E Ratio**: 624.46
+- **Current Price**: $150.59 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2045.2B
+- **P/E Ratio**: 627.46
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 63.2
-- **SMA20/SMA50**: $138.25 / $141.95
-- **Bollinger Bands**: $122.12 - $154.38 (Width: 23.3%, %B: 0.860)
+- **RSI**: 64.2
+- **SMA20/SMA50**: $138.29 / $141.96
+- **Bollinger Bands**: $122.04 - $154.53 (Width: 23.5%, %B: 0.879)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 63 - Neutral
-- BB: $122.12 - $154.38 (Width: 23.3%)
-- %B: 0.86 - Near upper band
+- RSI 64 - Neutral
+- BB: $122.04 - $154.53 (Width: 23.5%)
+- %B: 0.88 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Goldman Sachs Clears Major Elon Musk SpaceX Stock Move | Neutral | 2026-12-18 07:49 |
-| Why FuelCell Energy Is Struggling to Keep Pace With Bloom Energy's AI Boom | Neutral | 2026-12-18 07:45 |
-| Sidus Space's LizzieSat-4 Completes Testing, Joins LizzieSat-5 Awaiting Launch on SpaceX Bandwagon-6 | Neutral | 2026-12-18 07:31 |
-| SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock. | Neutral | 2026-12-18 06:53 |
-| 3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside | Neutral | 2026-12-18 06:48 |
+| Prediction: 2 AI Stocks That Will Be Worth More Than SpaceX by the End of 2027 | Neutral | 2026-12-18 09:35 |
+| Is the stock market rally a trap for investors? Is the Nike turnaround an illusion? | Neutral | 2026-12-18 09:08 |
+| How to Get Free SpaceX Stock for Christmas | Neutral | 2026-12-18 09:05 |
+| Jim Cramer: “Bull Markets Die From Too Much Supply.” Anthropic and SpaceX Are Among the Biggest Supp | Neutral | 2026-12-18 08:57 |
+| A Congressman Who Oversees the Military Dumped All His SpaceX Stock | Neutral | 2026-12-18 08:52 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $149.87 | 68% upside to mean PT $252.42 |
+| Strong Buy | $150.59 | 68% upside to mean PT $252.42 |
 
 > **Consensus**: Mean PT: $252.42; Median PT: $245.00; Analysts leaning bullish
 
