@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $59.63 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $40.1B
+- **Current Price**: $59.93 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $40.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 59.7
-- **SMA20/SMA50**: $54.62 / $55.76
-- **Bollinger Bands**: $45.65 - $63.58 (Width: 32.8%, %B: 0.780)
+- **RSI**: 60.2
+- **SMA20/SMA50**: $54.63 / $55.76
+- **Bollinger Bands**: $45.63 - $63.63 (Width: 33.0%, %B: 0.794)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 60 - Neutral
-- BB: $45.65 - $63.58 (Width: 32.8%)
-- %B: 0.78 - Middle range
+- BB: $45.63 - $63.63 (Width: 33.0%)
+- %B: 0.79 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog S | Neutral | 2026-12-18 11:26 |
-| Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force | Neutral | 2026-12-18 11:15 |
-| SpaceX goes for first-ever Starship double rocket catch this weekend | Neutral | 2026-12-18 11:05 |
-| Can Rocket Lab (RKLB) Justify Its Price On Future Cash Flow? | Neutral | 2026-12-18 10:11 |
-| Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week  | Neutral | 2026-12-18 08:47 |
+| Rocket Lab Has Fallen 14% in 2026. What Will It Take to Get Back to $65? | Neutral | 2026-12-19 22:16 |
+| SpaceX is rewriting the rules of the space industry. Which stocks could benefit? | Neutral | 2026-12-19 21:44 |
+| Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility | Neutral | 2026-12-19 16:09 |
+| Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One St | Neutral | 2026-12-19 15:03 |
+| Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? | Neutral | 2026-12-19 13:07 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $59.63 | 51% upside to mean PT $90.32 |
+| Strong Buy | $59.93 | 51% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
