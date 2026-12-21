@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $60.78 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $40.9B
+- **Current Price**: $61.49 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $41.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 55.2
-- **SMA20/SMA50**: $55.40 / $55.61
-- **Bollinger Bands**: $47.12 - $63.68 (Width: 29.9%, %B: 0.825)
+- **RSI**: 56.5
+- **SMA20/SMA50**: $55.43 / $55.63
+- **Bollinger Bands**: $47.05 - $63.82 (Width: 30.3%, %B: 0.861)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 55 - Neutral
-- BB: $47.12 - $63.68 (Width: 29.9%)
-- %B: 0.82 - Near upper band
+- RSI 56 - Neutral
+- BB: $47.05 - $63.82 (Width: 30.3%)
+- %B: 0.86 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| AST SpaceMobile Stock Jumps 26% After AT&T, Verizon and T-Mobile Pick It as Their Satellite Partner | Neutral | 2026-12-21 11:31 |
+| What Could Rocket Lab (RKLB) LOXSAT Mission Mean For Its Space Infrastructure Role? | Neutral | 2026-12-21 11:10 |
 | Jim Cramer Called This $26 AST SpaceMobile “Very Hard to Own”—Then It Dropped a FirstNet Breakthroug | Neutral | 2026-12-21 09:55 |
 | Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can’t Stop Buying at $57 | Neutral | 2026-12-21 09:35 |
 | AST SpaceMobile Soars 25% as AT&T, T-Mobile, Verizon Venture Picks It for Satellites: “A New Era” | Neutral | 2026-12-21 09:19 |
-| AST SpaceMobile Soars 21% as the Big Three Wireless Carriers’ Joint Venture Picks It as Its First Sa | Neutral | 2026-12-21 08:55 |
-| Viasat's $2.6 Billion Satellite Deal Could Reshape Its Financial Future | Neutral | 2026-12-21 08:55 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $60.78 | 49% upside to mean PT $90.32 |
+| Strong Buy | $61.49 | 47% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
