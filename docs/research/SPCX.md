@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $152.12 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2066.0B
-- **P/E Ratio**: 633.83
+- **Current Price**: $150.98 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2050.5B
+- **P/E Ratio**: 629.08
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 66.0
-- **SMA20/SMA50**: $139.67 / $141.82
-- **Bollinger Bands**: $122.56 - $156.79 (Width: 24.5%, %B: 0.864)
+- **RSI**: 64.4
+- **SMA20/SMA50**: $139.62 / $141.80
+- **Bollinger Bands**: $122.67 - $156.56 (Width: 24.3%, %B: 0.835)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 66 - Neutral
-- BB: $122.56 - $156.79 (Width: 24.5%)
-- %B: 0.86 - Near upper band
+- RSI 64 - Neutral
+- BB: $122.67 - $156.56 (Width: 24.3%)
+- %B: 0.83 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Chamath Palihapitiya Places 7-Figure Order With Elon Musk’s SpaceXAI: ‘I See This Bill Going Up’ | Neutral | 2026-12-21 07:40 |
-| Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Char | Neutral | 2026-12-21 07:30 |
-| Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will B | Neutral | 2026-12-21 07:01 |
-| Elon Musk's SpaceX Stock Hits Snag in Historic Starship Test | Neutral | 2026-12-21 06:12 |
-| Great Businesses Don’t “Stop at a Trillion,” per Todd Combs. At a $2 Trillion Market Cap, Anthropic  | Neutral | 2026-12-21 06:06 |
+| Musk: SpaceX “Can’t Both Lose Money and Get Zero Training Data” on Grok Bot. So When Does It Pay? | Neutral | 2026-12-21 09:18 |
+| Morgan Stanley sends a strong signal to SpaceX investors | Neutral | 2026-12-21 09:07 |
+| AST SpaceMobile Soars 21% as the Big Three Wireless Carriers’ Joint Venture Picks It as Its First Sa | Neutral | 2026-12-21 08:55 |
+| Viasat's $2.6 Billion Satellite Deal Could Reshape Its Financial Future | Neutral | 2026-12-21 08:55 |
+| Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX  | Neutral | 2026-12-21 08:51 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $152.12 | 66% upside to mean PT $252.16 |
+| Strong Buy | $150.98 | 67% upside to mean PT $252.16 |
 
 > **Consensus**: Mean PT: $252.16; Median PT: $240.00; Analysts leaning bullish
 
