@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $59.93 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $40.3B
+- **Current Price**: $61.43 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $41.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 60.2
-- **SMA20/SMA50**: $54.63 / $55.76
-- **Bollinger Bands**: $45.63 - $63.63 (Width: 33.0%, %B: 0.794)
+- **RSI**: 56.4
+- **SMA20/SMA50**: $55.43 / $55.63
+- **Bollinger Bands**: $47.05 - $63.81 (Width: 30.2%, %B: 0.858)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 60 - Neutral
-- BB: $45.63 - $63.63 (Width: 33.0%)
-- %B: 0.79 - Middle range
+- RSI 56 - Neutral
+- BB: $47.05 - $63.81 (Width: 30.2%)
+- %B: 0.86 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab Shed More Than 45% of Its Value Over 6 Months: Here’s Why One Respected Wall Street Pro P | Neutral | 2026-12-21 06:25 |
+| Can RKLB's $591M Contract Expand Its Satellite Manufacturing Business? | Neutral | 2026-12-21 06:06 |
 | Jefferies sees growing opportunities in defense space as Europe advances satellite | Neutral | 2026-12-21 05:47 |
-| Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy? | Neutral | 2026-12-20 14:36 |
-| 2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Th | Neutral | 2026-12-20 13:43 |
-| Rocket Lab Reached 100 Launches Just Before Jim Cramer Reconsidered the Stock | Neutral | 2026-12-20 10:45 |
-| Rocket Lab Has Fallen 14% in 2026. What Will It Take to Get Back to $65? | Neutral | 2026-12-19 22:16 |
+| Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy? | Neutral | 2026-12-21 05:07 |
+| Rocket Lab Executes First Mission Under Its Largest Launch Contract Ever | Neutral | 2026-12-21 01:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $59.93 | 51% upside to mean PT $90.32 |
+| Strong Buy | $61.43 | 47% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
