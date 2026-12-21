@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| 2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Th | Neutral | 2026-12-20 13:43 |
+| How to Play AST SpaceMobile Stock on a Key Step for Its Public Safety Readiness Program | Neutral | 2026-12-20 09:43 |
+| Prediction: This Will Be the Best-Performing Space Stock of 2027 | Neutral | 2026-12-20 07:49 |
 | Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? | Neutral | 2026-12-19 13:07 |
 | Should Data Breach Settlement Require Action From AT&T (T) Investors? | Neutral | 2026-12-19 04:08 |
-| AST SpaceMobile: Launch Ambitions Supported By Sovereign Connectivity Strategy | Neutral | 2026-12-19 03:00 |
-| Gogo (GOGO) Stock Gets Fair Value Trim As Analysts Weigh SpaceX Competition | Neutral | 2026-12-18 19:12 |
-| SpaceX Plans Ten Starship Launch Pads in Louisiana, Says SpaceX’s President. Ten Pads Could Unclog S | Neutral | 2026-12-18 11:26 |
 
 ## Recent SEC Filings
 

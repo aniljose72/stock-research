@@ -20,12 +20,12 @@ tags: [SPCX, Finance, Analysis]
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $252.16; Median PT: $240.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $253.03 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $252.16 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $800.00 / $70.00
 - **Ratings**: Strong Buy: 8, Buy: 25, Hold: 6, Sell: 2, Strong Sell: 1
 
@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Prediction: This Will Be the Best-Performing Space Stock of 2027 | Neutral | 2026-12-20 07:49 |
-| Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among  | Neutral | 2026-12-20 06:47 |
-| Prediction: This Will Be the First Stock to Reach a $4 Trillion Valuation in 2027 | Neutral | 2026-12-20 05:20 |
-| Anthropic’s AI Will Do a Month’s Work in “Under Four Minutes,” per Chamath Palihapitiya. Its $2 Tril | Neutral | 2026-12-20 04:56 |
-| SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders W | Neutral | 2026-12-20 04:50 |
+| 2026 Was Supposed to Be the Year of the Space Stock. Here's What Went Wrong -- and the 1 Name I'd St | Neutral | 2026-12-21 05:49 |
+| Anthropic shares slip after joining the Nasdaq-100 index | Neutral | 2026-12-21 05:26 |
+| ‘Bull Markets Die From Too Much Supply,’ Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today Wit | Neutral | 2026-12-21 04:43 |
+| SpaceX fuel leak halts launch for world’s biggest and most powerful rocket | Neutral | 2026-12-21 01:15 |
+| What Does SpaceX (SPCX) Risk With $44 Billion In AI Chip Debt? | Neutral | 2026-12-21 01:07 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $154.00 | 64% upside to mean PT $253.03 |
+| Strong Buy | $154.00 | 64% upside to mean PT $252.16 |
 
-> **Consensus**: Mean PT: $253.03; Median PT: $245.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $252.16; Median PT: $240.00; Analysts leaning bullish
 
 ---
 

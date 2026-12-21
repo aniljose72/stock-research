@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Jefferies sees growing opportunities in defense space as Europe advances satellite | Neutral | 2026-12-21 05:47 |
+| Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy? | Neutral | 2026-12-20 14:36 |
+| 2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Th | Neutral | 2026-12-20 13:43 |
+| Rocket Lab Reached 100 Launches Just Before Jim Cramer Reconsidered the Stock | Neutral | 2026-12-20 10:45 |
 | Rocket Lab Has Fallen 14% in 2026. What Will It Take to Get Back to $65? | Neutral | 2026-12-19 22:16 |
-| SpaceX is rewriting the rules of the space industry. Which stocks could benefit? | Neutral | 2026-12-19 21:44 |
-| Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility | Neutral | 2026-12-19 16:09 |
-| Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One St | Neutral | 2026-12-19 15:03 |
-| Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? | Neutral | 2026-12-19 13:07 |
 
 ## Recent SEC Filings
 
