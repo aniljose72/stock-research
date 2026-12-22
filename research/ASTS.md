@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| 2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Th | Neutral | 2026-12-20 13:43 |
-| How to Play AST SpaceMobile Stock on a Key Step for Its Public Safety Readiness Program | Neutral | 2026-12-20 09:43 |
-| Prediction: This Will Be the Best-Performing Space Stock of 2027 | Neutral | 2026-12-20 07:49 |
-| Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? | Neutral | 2026-12-19 13:07 |
-| Should Data Breach Settlement Require Action From AT&T (T) Investors? | Neutral | 2026-12-19 04:08 |
+| Stock Market Today: Congress Clears the AI Chip Export Bill 331-0, and Wall Street Rallies for a Fou | Neutral | 2026-12-22 02:26 |
+| ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellit | Neutral | 2026-12-22 01:25 |
+| AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal | Neutral | 2026-12-21 22:11 |
+| ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon  | Neutral | 2026-12-21 20:54 |
+| Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Devi | Neutral | 2026-12-21 16:05 |
 
 ## Recent SEC Filings
 

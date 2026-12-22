@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $61.49 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $41.4B
+- **Current Price**: $61.12 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $41.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 56.5
-- **SMA20/SMA50**: $55.43 / $55.63
-- **Bollinger Bands**: $47.05 - $63.82 (Width: 30.3%, %B: 0.861)
+- **RSI**: 55.8
+- **SMA20/SMA50**: $55.42 / $55.62
+- **Bollinger Bands**: $47.08 - $63.75 (Width: 30.1%, %B: 0.842)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 56 - Neutral
-- BB: $47.05 - $63.82 (Width: 30.3%)
-- %B: 0.86 - Near upper band
+- BB: $47.08 - $63.75 (Width: 30.1%)
+- %B: 0.84 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Stock Jumps 26% After AT&T, Verizon and T-Mobile Pick It as Their Satellite Partner | Neutral | 2026-12-21 11:31 |
-| What Could Rocket Lab (RKLB) LOXSAT Mission Mean For Its Space Infrastructure Role? | Neutral | 2026-12-21 11:10 |
-| Jim Cramer Called This $26 AST SpaceMobile “Very Hard to Own”—Then It Dropped a FirstNet Breakthroug | Neutral | 2026-12-21 09:55 |
-| Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can’t Stop Buying at $57 | Neutral | 2026-12-21 09:35 |
-| AST SpaceMobile Soars 25% as AT&T, T-Mobile, Verizon Venture Picks It for Satellites: “A New Era” | Neutral | 2026-12-21 09:19 |
+| Jim Cramer Calls SpaceX “a Much Better Company Than Rocket Lab.” Rocket Lab’s Iridium Deal Has to Pr | Neutral | 2026-12-22 00:28 |
+| SpaceX Just Flew 24 Amazon Leo Satellites on a 30th-Flight Booster. Amazon’s Starlink Rival Still Ca | Neutral | 2026-12-22 00:21 |
+| Rocket Lab Just Delivered on Its Biggest Launch Contract Ever. Neutron Isn't Even Flying Yet. | Neutral | 2026-12-21 14:44 |
+| As Its Iridium Deal Closes, Here’s How You Should Play Rocket Lab Stock Now | Neutral | 2026-12-21 14:10 |
+| Musk Moved Starship to “Tomorrow.” SpaceX Then Disclosed a “Significant Leak.” Today’s Double Catch  | Neutral | 2026-12-21 14:01 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $61.49 | 47% upside to mean PT $90.32 |
+| Strong Buy | $61.12 | 48% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
