@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $151.77 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2061.2B
-- **P/E Ratio**: 659.87
+- **Current Price**: $149.71 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2033.2B
+- **P/E Ratio**: 650.89
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 65.5
-- **SMA20/SMA50**: $139.66 / $141.81
-- **Bollinger Bands**: $122.59 - $156.72 (Width: 24.4%, %B: 0.855)
+- **RSI**: 60.7
+- **SMA20/SMA50**: $140.47 / $141.54
+- **Bollinger Bands**: $123.12 - $157.83 (Width: 24.7%, %B: 0.766)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 66 - Neutral
-- BB: $122.59 - $156.72 (Width: 24.4%)
-- %B: 0.85 - Near upper band
+- RSI 61 - Neutral
+- BB: $123.12 - $157.83 (Width: 24.7%)
+- %B: 0.77 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Elon Musk and SpaceX Donate Billions in Stock to Trump Accounts for 9.2 Million Children | Neutral | 2026-12-22 06:00 |
-| Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 7. | Neutral | 2026-12-22 05:53 |
-| Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22% | Neutral | 2026-12-22 05:10 |
-| We need to think about an economy without car-making | Neutral | 2026-12-22 05:00 |
-| Tesla: 3 wild events that defined an eventful 2026 | Neutral | 2026-12-22 05:00 |
+| Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements | Neutral | 2026-12-22 08:00 |
+| The 3 events that shaped Tesla in 2026 | Neutral | 2026-12-22 07:59 |
+| Anthropic stock slides further after joining the Nasdaq 100 | Neutral | 2026-12-22 07:46 |
+| Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day | Neutral | 2026-12-22 07:41 |
+| A Congressman’s Family Bought Anthropic Stock at the IPO. Shares Are Up About 79% Since | Neutral | 2026-12-22 07:37 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $151.77 | 66% upside to mean PT $251.36 |
+| Strong Buy | $149.71 | 68% upside to mean PT $251.36 |
 
 > **Consensus**: Mean PT: $251.36; Median PT: $235.00; Analysts leaning bullish
 

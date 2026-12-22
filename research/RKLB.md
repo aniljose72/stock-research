@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $61.12 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $41.1B
+- **Current Price**: $58.35 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $39.3B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 55.8
-- **SMA20/SMA50**: $55.42 / $55.62
-- **Bollinger Bands**: $47.08 - $63.75 (Width: 30.1%, %B: 0.842)
+- **RSI**: 49.6
+- **SMA20/SMA50**: $55.85 / $55.47
+- **Bollinger Bands**: $47.89 - $63.81 (Width: 28.5%, %B: 0.657)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 56 - Neutral
-- BB: $47.08 - $63.75 (Width: 30.1%)
-- %B: 0.84 - Near upper band
-- SMA20 < SMA50 (Bearish)
+- RSI 50 - Neutral
+- BB: $47.89 - $63.81 (Width: 28.5%)
+- %B: 0.66 - Middle range
+- SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| SpaceX Just Gained 19% in a Month: Take Profits, or Buy More? | Neutral | 2026-12-22 07:20 |
+| A Guide to Space ETF Investment | Neutral | 2026-12-22 06:43 |
 | Jim Cramer Calls SpaceX “a Much Better Company Than Rocket Lab.” Rocket Lab’s Iridium Deal Has to Pr | Neutral | 2026-12-22 00:28 |
 | SpaceX Just Flew 24 Amazon Leo Satellites on a 30th-Flight Booster. Amazon’s Starlink Rival Still Ca | Neutral | 2026-12-22 00:21 |
 | Rocket Lab Just Delivered on Its Biggest Launch Contract Ever. Neutron Isn't Even Flying Yet. | Neutral | 2026-12-21 14:44 |
-| As Its Iridium Deal Closes, Here’s How You Should Play Rocket Lab Stock Now | Neutral | 2026-12-21 14:10 |
-| Musk Moved Starship to “Tomorrow.” SpaceX Then Disclosed a “Significant Leak.” Today’s Double Catch  | Neutral | 2026-12-21 14:01 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $61.12 | 48% upside to mean PT $90.32 |
+| Strong Buy | $58.35 | 55% upside to mean PT $90.32 |
 
 > **Consensus**: Mean PT: $90.32; Median PT: $95.00; Analysts leaning bullish
 
