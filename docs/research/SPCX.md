@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $150.35 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2041.9B
-- **P/E Ratio**: 653.70
+- **Current Price**: $157.91 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2144.6B
+- **P/E Ratio**: 686.57
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 63.6
-- **SMA20/SMA50**: $nan / $nan
-- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
+- **RSI**: 68.1
+- **SMA20/SMA50**: $140.88 / $141.70
+- **Bollinger Bands**: $122.27 - $159.50 (Width: 26.4%, %B: 0.957)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 64 - Neutral
-- BB: $nan - $nan (Width: nan%)
-- %B: nan - Middle range
+- RSI 68 - Neutral
+- BB: $122.27 - $159.50 (Width: 26.4%)
+- %B: 0.96 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting | Neutral | 2026-12-23 06:05 |
-| Wall Street banks' bumper year is ending on a sober note | Neutral | 2026-12-23 06:00 |
-| Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Xerox, SpaceX to Open Higher | Neutral | 2026-12-23 05:35 |
-| Elon Musk sends strong signal to SpaceX stock investors | Neutral | 2026-12-23 05:20 |
-| Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. | Neutral | 2026-12-23 03:50 |
+| Dan Ives raises SpaceX price target to $250 after Starship breakthrough | Neutral | 2026-12-23 07:58 |
+| Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027 | Neutral | 2026-12-23 07:52 |
+| History Says the Biggest IPOs Struggle in Year 1. SpaceX Is Back Near Its $135 IPO Price -- Here's W | Neutral | 2026-12-23 07:50 |
+| Musk: SpaceX Will “Soon Exceed 2M Phased Array Starlink Terminals per Month.” Can Starlink Sign Up B | Neutral | 2026-12-23 07:48 |
+| Analyst sees SpaceX, Anthropic benefiting from AI compute boom | Neutral | 2026-12-23 07:48 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $150.35 | 68% upside to mean PT $252.23 |
+| Strong Buy | $157.91 | 60% upside to mean PT $252.23 |
 
 > **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 
