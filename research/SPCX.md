@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $157.91 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2144.6B
-- **P/E Ratio**: 686.57
+- **Current Price**: $157.28 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2136.1B
+- **P/E Ratio**: 683.85
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 68.1
-- **SMA20/SMA50**: $140.88 / $141.70
-- **Bollinger Bands**: $122.27 - $159.50 (Width: 26.4%, %B: 0.957)
+- **RSI**: 67.7
+- **SMA20/SMA50**: $140.85 / $141.69
+- **Bollinger Bands**: $122.36 - $159.35 (Width: 26.3%, %B: 0.944)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 68 - Neutral
-- BB: $122.27 - $159.50 (Width: 26.4%)
-- %B: 0.96 - Near upper band
+- BB: $122.36 - $159.35 (Width: 26.3%)
+- %B: 0.94 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Dan Ives raises SpaceX price target to $250 after Starship breakthrough | Neutral | 2026-12-23 07:58 |
-| Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027 | Neutral | 2026-12-23 07:52 |
-| History Says the Biggest IPOs Struggle in Year 1. SpaceX Is Back Near Its $135 IPO Price -- Here's W | Neutral | 2026-12-23 07:50 |
-| Musk: SpaceX Will “Soon Exceed 2M Phased Array Starlink Terminals per Month.” Can Starlink Sign Up B | Neutral | 2026-12-23 07:48 |
-| Analyst sees SpaceX, Anthropic benefiting from AI compute boom | Neutral | 2026-12-23 07:48 |
+| Musk: Both Starship Stages Are “in Good Shape and Will Be Reflown.” Now the Clock Starts on SpaceX’s | Neutral | 2026-12-23 09:44 |
+| SpaceX IPO (SPCX) Equity Research: $2 Trillion Valuation, Starlink, Starship, and xAI | Satellite Br | Neutral | 2026-12-23 09:41 |
+| SPCX: The $2 Trillion Question - 2026 SpaceX IPO Equity Research and Valuation Report | Starlink Gro | Neutral | 2026-12-23 09:40 |
+| Anthropic Soars 9% on Dan Ives’ $200 Bull Case as It Ships Models “Without Cutting Price” | Neutral | 2026-12-23 09:39 |
+| 1 Million Trump Accounts Claimed in 1 Day as SpaceX Shares Were Deposited, Program Architect Says | Neutral | 2026-12-23 09:38 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $157.91 | 60% upside to mean PT $252.23 |
+| Strong Buy | $157.28 | 60% upside to mean PT $252.23 |
 
 > **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 
