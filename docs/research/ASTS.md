@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $30.06 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $12.0B
+- **Current Price**: $30.12 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $12.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 49.8
-- **SMA20/SMA50**: $26.97 / $32.52
-- **Bollinger Bands**: $21.38 - $32.55 (Width: 41.4%, %B: 0.777)
+- **RSI**: 57.5
+- **SMA20/SMA50**: $nan / $nan
+- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 50 - Neutral
-- BB: $21.38 - $32.55 (Width: 41.4%)
-- %B: 0.78 - Middle range
+- RSI 58 - Neutral
+- BB: $nan - $nan (Width: nan%)
+- %B: nan - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Stock Market Today: Congress Clears the AI Chip Export Bill 331-0, and Wall Street Rallies for a Fou | Neutral | 2026-12-22 02:26 |
-| ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellit | Neutral | 2026-12-22 01:25 |
-| AST SpaceMobile (ASTS) Skyrockets After Landing This Massive New Deal | Neutral | 2026-12-21 22:11 |
-| ASTS Stock Faces Worst Year Ever Despite A Big Three Telecom Win — Analyst Sees Shot At Wooing Elon  | Neutral | 2026-12-21 20:54 |
-| Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Devi | Neutral | 2026-12-21 16:05 |
+| Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return | Neutral | 2026-12-22 17:17 |
+| Is AST SpaceMobile Stock A Buy At $33? | Neutral | 2026-12-22 14:30 |
+| Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB S | Neutral | 2026-12-22 12:56 |
+| AST SpaceMobile Is Down 7% Today and 58% This Year Despite a Big Three Wireless Carrier Win. Can AST | Neutral | 2026-12-22 11:57 |
+| Can ASTS' New Satellite Deal With Major U.S. Carriers Drive Growth? | Neutral | 2026-12-22 09:38 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $30.06 | 77% upside to mean PT $53.32 |
+| Strong Buy | $30.12 | 77% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 

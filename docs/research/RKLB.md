@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.50 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.0B
+- **Current Price**: $56.24 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $37.8B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 46.5
-- **SMA20/SMA50**: $55.76 / $55.44
-- **Bollinger Bands**: $47.88 - $63.64 (Width: 28.3%, %B: 0.547)
+- **RSI**: 55.2
+- **SMA20/SMA50**: $nan / $nan
+- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $47.88 - $63.64 (Width: 28.3%)
-- %B: 0.55 - Middle range
-- SMA20 > SMA50 (Bullish)
+- RSI 55 - Neutral
+- BB: $nan - $nan (Width: nan%)
+- %B: nan - Middle range
+- SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Has SpaceX's Listing Hurt Rocket Lab Stock? | Neutral | 2026-12-22 11:50 |
-| Rocket Lab Stock Gets $591 Million Satellite Bus Deal From Viasat | Neutral | 2026-12-22 11:08 |
-| SpaceX Moves Super Heavy “to the Pad” for Flight 16’s Double Catch. Goldman’s AI Case Rides on Stars | Neutral | 2026-12-22 11:06 |
-| Elon Musk Is One Rocket Catch Away From Making Spaceflight History. Today Could Be the Day. | Neutral | 2026-12-22 09:56 |
-| Rocket Lab Stock: The Company Or Its Industry? | Neutral | 2026-12-22 09:25 |
+| Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. | Neutral | 2026-12-23 03:50 |
+| RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks — Rocket Lab Takes Step Towar | Neutral | 2026-12-23 01:20 |
+| MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA | Neutral | 2026-12-23 00:35 |
+| Rocket Lab Can Now Take On Starlink, Here's How I'm Playing It | Neutral | 2026-12-22 19:20 |
+| Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return | Neutral | 2026-12-22 17:17 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.50 | 59% upside to mean PT $89.77 |
+| Strong Buy | $56.24 | 60% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 

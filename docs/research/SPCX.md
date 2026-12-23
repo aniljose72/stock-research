@@ -8,44 +8,44 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $150.00 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2037.1B
-- **P/E Ratio**: 652.16
+- **Current Price**: $150.35 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2041.9B
+- **P/E Ratio**: 653.70
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 61.1
-- **SMA20/SMA50**: $140.49 / $141.55
-- **Bollinger Bands**: $123.10 - $157.88 (Width: 24.8%, %B: 0.773)
+- **RSI**: 63.6
+- **SMA20/SMA50**: $nan / $nan
+- **Bollinger Bands**: $nan - $nan (Width: nan%, %B: nan)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $251.36; Median PT: $235.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $251.36 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $252.23 (2026-11-19 15:30:21 UTC-05:00)
 - **High/Low**: $800.00 / $70.00
 - **Ratings**: Strong Buy: 8, Buy: 26, Hold: 6, Sell: 2, Strong Sell: 1
 
 ---
 
 ## Technical Notes
-- RSI 61 - Neutral
-- BB: $123.10 - $157.88 (Width: 24.8%)
-- %B: 0.77 - Middle range
+- RSI 64 - Neutral
+- BB: $nan - $nan (Width: nan%)
+- %B: nan - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Has SpaceX's Listing Hurt Rocket Lab Stock? | Neutral | 2026-12-22 11:50 |
-| Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks | Neutral | 2026-12-22 11:10 |
-| SpaceX Moves Super Heavy “to the Pad” for Flight 16’s Double Catch. Goldman’s AI Case Rides on Stars | Neutral | 2026-12-22 11:06 |
-| Majority of investors see an AI capex cliff by 2028, Barclays survey shows | Neutral | 2026-12-22 10:48 |
-| Elon Musk Is Giving Away SpaceX Stock. Would I Actually Buy It With My Own Money in 2027? | Neutral | 2026-12-22 10:47 |
+| Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting | Neutral | 2026-12-23 06:05 |
+| Wall Street banks' bumper year is ending on a sober note | Neutral | 2026-12-23 06:00 |
+| Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Xerox, SpaceX to Open Higher | Neutral | 2026-12-23 05:35 |
+| Elon Musk sends strong signal to SpaceX stock investors | Neutral | 2026-12-23 05:20 |
+| Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. | Neutral | 2026-12-23 03:50 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $150.00 | 68% upside to mean PT $251.36 |
+| Strong Buy | $150.35 | 68% upside to mean PT $252.23 |
 
-> **Consensus**: Mean PT: $251.36; Median PT: $235.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 
 ---
 
