@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $157.28 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2136.1B
-- **P/E Ratio**: 683.85
+- **Current Price**: $155.32 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2109.1B
+- **P/E Ratio**: 675.22
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 67.7
-- **SMA20/SMA50**: $140.85 / $141.69
-- **Bollinger Bands**: $122.36 - $159.35 (Width: 26.3%, %B: 0.944)
+- **RSI**: 66.3
+- **SMA20/SMA50**: $140.75 / $141.65
+- **Bollinger Bands**: $122.61 - $158.90 (Width: 25.8%, %B: 0.901)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 68 - Neutral
-- BB: $122.36 - $159.35 (Width: 26.3%)
-- %B: 0.94 - Near upper band
+- RSI 66 - Neutral
+- BB: $122.61 - $158.90 (Width: 25.8%)
+- %B: 0.90 - Near upper band
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Musk: Both Starship Stages Are “in Good Shape and Will Be Reflown.” Now the Clock Starts on SpaceX’s | Neutral | 2026-12-23 09:44 |
-| SpaceX IPO (SPCX) Equity Research: $2 Trillion Valuation, Starlink, Starship, and xAI | Satellite Br | Neutral | 2026-12-23 09:41 |
-| SPCX: The $2 Trillion Question - 2026 SpaceX IPO Equity Research and Valuation Report | Starlink Gro | Neutral | 2026-12-23 09:40 |
-| Anthropic Soars 9% on Dan Ives’ $200 Bull Case as It Ships Models “Without Cutting Price” | Neutral | 2026-12-23 09:39 |
-| 1 Million Trump Accounts Claimed in 1 Day as SpaceX Shares Were Deposited, Program Architect Says | Neutral | 2026-12-23 09:38 |
+| Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One. | Neutral | 2026-12-23 11:49 |
+| Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High | Neutral | 2026-12-23 11:47 |
+| Why SpaceX Shares Popped Higher Today | Neutral | 2026-12-23 11:36 |
+| Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the  | Neutral | 2026-12-23 11:30 |
+| Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds | Neutral | 2026-12-23 11:15 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $157.28 | 60% upside to mean PT $252.23 |
+| Strong Buy | $155.32 | 62% upside to mean PT $252.23 |
 
 > **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 

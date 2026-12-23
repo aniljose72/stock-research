@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.87 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.3B
+- **Current Price**: $57.13 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 47.1
-- **SMA20/SMA50**: $55.78 / $55.44
-- **Bollinger Bands**: $47.89 - $63.67 (Width: 28.3%, %B: 0.569)
+- **RSI**: 47.5
+- **SMA20/SMA50**: $55.79 / $55.45
+- **Bollinger Bands**: $47.89 - $63.69 (Width: 28.3%, %B: 0.585)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 47 - Neutral
-- BB: $47.89 - $63.67 (Width: 28.3%)
-- %B: 0.57 - Middle range
+- RSI 48 - Neutral
+- BB: $47.89 - $63.69 (Width: 28.3%)
+- %B: 0.58 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027? | Neutral | 2026-12-23 11:49 |
+| Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One. | Neutral | 2026-12-23 11:49 |
+| Starship Could Fly “More Than 40” Times in 2027, per Sequoia’s Shaun Maguire. That Would Supercharge | Neutral | 2026-12-23 10:36 |
 | Sell Rocket Lab For Taxes Or Wait For January? | Neutral | 2026-12-23 09:10 |
 | ‘The Landlord of the AI Buildout,’ Says Dan Ives of SpaceX. SPCX Has Surged 20% in a Month, and Star | Neutral | 2026-12-23 08:53 |
-| Musk Says SpaceX Launches About 90% of “Total Earth Payload to Orbit.” Rocket Lab Is Fighting for th | Neutral | 2026-12-23 08:21 |
-| What Next For Rocket Lab Stock After The Drop? | Neutral | 2026-12-23 07:40 |
-| Intel’s 58% Slide vs. Rocket Lab’s $3.57B Backlog: Here’s Which Turnaround Breaks First in 2027 | Neutral | 2026-12-23 07:23 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.87 | 58% upside to mean PT $89.77 |
+| Strong Buy | $57.13 | 57% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 
