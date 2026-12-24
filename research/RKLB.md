@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Own Rocket Lab? It Doesn't Trade Like Lockheed | Neutral | 2026-12-24 11:05 |
 | What Would A Short Seller Say About Rocket Lab? | Neutral | 2026-12-24 09:25 |
+| 3 Space Stocks With More Than 50% Upside Heading Into 2027 | Neutral | 2026-12-24 07:05 |
 | Rocket Lab: Bail Out Before Impact | Neutral | 2026-12-24 06:36 |
 | Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75? | Neutral | 2026-12-24 06:17 |
-| Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to  | Neutral | 2026-12-24 05:42 |
-| SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG | Neutral | 2026-12-23 20:56 |
 
 ## Recent SEC Filings
 

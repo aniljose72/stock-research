@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla’s first Cybercab private owner takes a ‘thrilling’ inaugural drive | Neutral | 2026-12-24 10:01 |
-| SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So. | Neutral | 2026-12-24 09:24 |
-| Magnificent 7 stocks need this to go right in 2027 to get their magic back | Neutral | 2026-12-24 08:57 |
-| ‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in | Neutral | 2026-12-24 08:53 |
-| Jim Cramer Called Anthropic ‘One of the Top Stocks You Consider for Your Kids.’ Today It’s Climbing  | Neutral | 2026-12-24 08:52 |
+| William Blair Backs SpaceX Stock After First Full Starship Recovery | Neutral | 2026-12-24 13:17 |
+| Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So  | Neutral | 2026-12-24 12:50 |
+| Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan | Neutral | 2026-12-24 12:06 |
+| SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst | Neutral | 2026-12-24 11:57 |
+| Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part | Neutral | 2026-12-24 11:56 |
 
 ## Recent SEC Filings
 
