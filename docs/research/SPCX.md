@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $154.91 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2103.8B
-- **P/E Ratio**: 673.52
+- **Current Price**: $155.92 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2117.6B
+- **P/E Ratio**: 677.91
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 66.6
-- **SMA20/SMA50**: $141.96 / $141.52
-- **Bollinger Bands**: $124.84 - $159.08 (Width: 24.1%, %B: 0.878)
+- **RSI**: 77.9
+- **SMA20/SMA50**: $143.38 / $141.60
+- **Bollinger Bands**: $126.62 - $160.15 (Width: 23.4%, %B: 0.874)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 67 - Neutral
-- BB: $124.84 - $159.08 (Width: 24.1%)
-- %B: 0.88 - Near upper band
+- RSI 78 - Overbought
+- BB: $126.62 - $160.15 (Width: 23.4%)
+- %B: 0.87 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| SpaceX finally gives investors what they were waiting for | Neutral | 2026-12-24 06:03 |
-| The 10 biggest AI moments of 2026, ranked | Neutral | 2026-12-24 06:00 |
-| Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to  | Neutral | 2026-12-24 05:42 |
-| Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents | Neutral | 2026-12-24 04:43 |
-| Wall Street Wrap – Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence | Neutral | 2026-12-24 04:25 |
+| Nvidia's biggest fans keep buying the dip as the pros turn to Micron | Neutral | 2026-12-24 08:10 |
+| How Starship is rapidly becoming SpaceX's 'secret weapon' | Neutral | 2026-12-24 08:01 |
+| SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidi | Neutral | 2026-12-24 07:57 |
+| Will The Santa Claus Rally Save 2027? | Neutral | 2026-12-24 07:36 |
+| The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits | Neutral | 2026-12-24 07:14 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $154.91 | 63% upside to mean PT $252.23 |
+| Strong Buy | $155.92 | 62% upside to mean PT $252.23 |
 
 > **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 
