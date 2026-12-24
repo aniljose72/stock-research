@@ -1,20 +1,20 @@
 ---
 title: "SPCX (SpaceX) Analysis"
-date: 2026-11-19 15:30:21 UTC-05:00
+date: 2026-12-24 09:30:22 UTC-06:00
 categories: [Research]
 tags: [SPCX, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
+> **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $155.92 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2117.6B
-- **P/E Ratio**: 677.91
+- **Current Price**: $155.15 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2107.1B
+- **P/E Ratio**: 674.57
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 77.9
-- **SMA20/SMA50**: $143.38 / $141.60
-- **Bollinger Bands**: $126.62 - $160.15 (Width: 23.4%, %B: 0.874)
+- **RSI**: 77.5
+- **SMA20/SMA50**: $143.35 / $141.58
+- **Bollinger Bands**: $126.70 - $160.00 (Width: 23.2%, %B: 0.854)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -25,7 +25,7 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Analyst Targets
-- **Mean Target**: $252.23 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $252.23 (2026-12-24 09:30:22 UTC-06:00)
 - **High/Low**: $800.00 / $70.00
 - **Ratings**: Strong Buy: 8, Buy: 26, Hold: 6, Sell: 2, Strong Sell: 1
 
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 78 - Overbought
-- BB: $126.62 - $160.15 (Width: 23.4%)
-- %B: 0.87 - Near upper band
+- BB: $126.70 - $160.00 (Width: 23.2%)
+- %B: 0.85 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Nvidia's biggest fans keep buying the dip as the pros turn to Micron | Neutral | 2026-12-24 08:10 |
-| How Starship is rapidly becoming SpaceX's 'secret weapon' | Neutral | 2026-12-24 08:01 |
-| SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidi | Neutral | 2026-12-24 07:57 |
-| Will The Santa Claus Rally Save 2027? | Neutral | 2026-12-24 07:36 |
-| The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits | Neutral | 2026-12-24 07:14 |
+| Tesla’s first Cybercab private owner takes a ‘thrilling’ inaugural drive | Neutral | 2026-12-24 10:01 |
+| SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So. | Neutral | 2026-12-24 09:24 |
+| Magnificent 7 stocks need this to go right in 2027 to get their magic back | Neutral | 2026-12-24 08:57 |
+| ‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in | Neutral | 2026-12-24 08:53 |
+| Jim Cramer Called Anthropic ‘One of the Top Stocks You Consider for Your Kids.’ Today It’s Climbing  | Neutral | 2026-12-24 08:52 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $155.92 | 62% upside to mean PT $252.23 |
+| Strong Buy | $155.15 | 63% upside to mean PT $252.23 |
 
 > **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 

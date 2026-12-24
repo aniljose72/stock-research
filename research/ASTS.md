@@ -1,20 +1,20 @@
 ---
 title: "ASTS (AST SpaceMobile) Analysis"
-date: 2026-11-19 15:30:21 UTC-05:00
+date: 2026-12-24 09:30:22 UTC-06:00
 categories: [Research]
 tags: [ASTS, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
+> **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $28.27 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $11.3B
+- **Current Price**: $27.83 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $11.2B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 50.8
-- **SMA20/SMA50**: $27.33 / $31.87
-- **Bollinger Bands**: $21.94 - $32.71 (Width: 39.4%, %B: 0.587)
+- **RSI**: 49.7
+- **SMA20/SMA50**: $27.31 / $31.86
+- **Bollinger Bands**: $21.93 - $32.68 (Width: 39.4%, %B: 0.549)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -25,27 +25,27 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Analyst Targets
-- **Mean Target**: $53.32 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $53.32 (2026-12-24 09:30:22 UTC-06:00)
 - **High/Low**: $108.00 / $25.00
 - **Ratings**: Strong Buy: 1, Buy: 4, Hold: 8, Sell: 1, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $21.94 - $32.71 (Width: 39.4%)
-- %B: 0.59 - Middle range
+- RSI 50 - Neutral
+- BB: $21.93 - $32.68 (Width: 39.4%)
+- %B: 0.55 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| AST SpaceMobile: The Deal I Was Waiting For | Neutral | 2026-12-24 04:48 |
 | Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue? | Neutral | 2026-12-23 14:15 |
 | AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers | Neutral | 2026-12-23 13:35 |
 | Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s W | Neutral | 2026-12-23 12:53 |
 | Starship Could Fly “More Than 40” Times in 2027, per Sequoia’s Shaun Maguire. That Would Supercharge | Neutral | 2026-12-23 10:36 |
-| Sell Rocket Lab For Taxes Or Wait For January? | Neutral | 2026-12-23 09:10 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $28.27 | 89% upside to mean PT $53.32 |
+| Strong Buy | $27.83 | 92% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 
