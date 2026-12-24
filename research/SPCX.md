@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $155.32 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $2109.1B
-- **P/E Ratio**: 675.22
+- **Current Price**: $154.91 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $2103.8B
+- **P/E Ratio**: 673.52
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 66.3
-- **SMA20/SMA50**: $140.75 / $141.65
-- **Bollinger Bands**: $122.61 - $158.90 (Width: 25.8%, %B: 0.901)
+- **RSI**: 66.6
+- **SMA20/SMA50**: $141.96 / $141.52
+- **Bollinger Bands**: $124.84 - $159.08 (Width: 24.1%, %B: 0.878)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 66 - Neutral
-- BB: $122.61 - $158.90 (Width: 25.8%)
-- %B: 0.90 - Near upper band
-- SMA20 < SMA50 (Bearish)
+- RSI 67 - Neutral
+- BB: $124.84 - $159.08 (Width: 24.1%)
+- %B: 0.88 - Near upper band
+- SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One. | Neutral | 2026-12-23 11:49 |
-| Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High | Neutral | 2026-12-23 11:47 |
-| Why SpaceX Shares Popped Higher Today | Neutral | 2026-12-23 11:36 |
-| Anthropic was 2026's biggest market mover — and it didn't have a ticker for 10 months: Chart of the  | Neutral | 2026-12-23 11:30 |
-| Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds | Neutral | 2026-12-23 11:15 |
+| SpaceX finally gives investors what they were waiting for | Neutral | 2026-12-24 06:03 |
+| The 10 biggest AI moments of 2026, ranked | Neutral | 2026-12-24 06:00 |
+| Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to  | Neutral | 2026-12-24 05:42 |
+| Elon Musk Just Said ‘Doesn’t Sound Like the Humans Are Fully in Control’ About Anthropic’s AI Agents | Neutral | 2026-12-24 04:43 |
+| Wall Street Wrap – Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence | Neutral | 2026-12-24 04:25 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $155.32 | 62% upside to mean PT $252.23 |
+| Strong Buy | $154.91 | 63% upside to mean PT $252.23 |
 
 > **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
 

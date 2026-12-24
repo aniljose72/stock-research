@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $28.72 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $11.5B
+- **Current Price**: $28.56 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $11.4B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 46.8
-- **SMA20/SMA50**: $26.90 / $32.49
-- **Bollinger Bands**: $21.44 - $32.36 (Width: 40.6%, %B: 0.667)
+- **RSI**: 45.9
+- **SMA20/SMA50**: $27.22 / $32.15
+- **Bollinger Bands**: $21.82 - $32.61 (Width: 39.7%, %B: 0.625)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 47 - Neutral
-- BB: $21.44 - $32.36 (Width: 40.6%)
-- %B: 0.67 - Middle range
+- RSI 46 - Neutral
+- BB: $21.82 - $32.61 (Width: 39.7%)
+- %B: 0.62 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| The Space Economy Is Expanding. This Small Company Could Have a Big Opportunity | Neutral | 2026-12-23 06:47 |
-| Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. | Neutral | 2026-12-23 03:50 |
-| RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks — Rocket Lab Takes Step Towar | Neutral | 2026-12-23 01:20 |
-| Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return | Neutral | 2026-12-22 17:17 |
-| Is AST SpaceMobile Stock A Buy At $33? | Neutral | 2026-12-22 14:30 |
+| Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue? | Neutral | 2026-12-23 14:15 |
+| AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers | Neutral | 2026-12-23 13:35 |
+| Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s W | Neutral | 2026-12-23 12:53 |
+| Starship Could Fly “More Than 40” Times in 2027, per Sequoia’s Shaun Maguire. That Would Supercharge | Neutral | 2026-12-23 10:36 |
+| Sell Rocket Lab For Taxes Or Wait For January? | Neutral | 2026-12-23 09:10 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $28.72 | 86% upside to mean PT $53.32 |
+| Strong Buy | $28.56 | 87% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 

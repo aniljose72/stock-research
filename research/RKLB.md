@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $57.13 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $38.4B
+- **Current Price**: $57.40 (2026-11-19 15:30:21 UTC-05:00)
+- **Market Cap**: $38.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 47.5
-- **SMA20/SMA50**: $55.79 / $55.45
-- **Bollinger Bands**: $47.89 - $63.69 (Width: 28.3%, %B: 0.585)
+- **RSI**: 45.3
+- **SMA20/SMA50**: $56.32 / $55.29
+- **Bollinger Bands**: $49.90 - $62.73 (Width: 22.8%, %B: 0.584)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,8 +32,8 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 48 - Neutral
-- BB: $47.89 - $63.69 (Width: 28.3%)
+- RSI 45 - Neutral
+- BB: $49.90 - $62.73 (Width: 22.8%)
 - %B: 0.58 - Middle range
 - SMA20 > SMA50 (Bullish)
 
@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027? | Neutral | 2026-12-23 11:49 |
-| Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One. | Neutral | 2026-12-23 11:49 |
-| Starship Could Fly “More Than 40” Times in 2027, per Sequoia’s Shaun Maguire. That Would Supercharge | Neutral | 2026-12-23 10:36 |
-| Sell Rocket Lab For Taxes Or Wait For January? | Neutral | 2026-12-23 09:10 |
-| ‘The Landlord of the AI Buildout,’ Says Dan Ives of SpaceX. SPCX Has Surged 20% in a Month, and Star | Neutral | 2026-12-23 08:53 |
+| Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to  | Neutral | 2026-12-24 05:42 |
+| SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG | Neutral | 2026-12-23 20:56 |
+| Could SpaceX Actually Climb 94%? Or Is Morgan Stanley Totally Wrong? | Neutral | 2026-12-23 19:55 |
+| Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks | Neutral | 2026-12-23 16:29 |
+| Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case | Neutral | 2026-12-23 15:12 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $57.13 | 57% upside to mean PT $89.77 |
+| Strong Buy | $57.40 | 56% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 
