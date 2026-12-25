@@ -20,12 +20,12 @@ tags: [SPCX, Finance, Analysis]
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $252.23 (2026-12-24 09:30:22 UTC-06:00)
+- **Mean Target**: $254.10 (2026-12-24 09:30:22 UTC-06:00)
 - **High/Low**: $800.00 / $70.00
 - **Ratings**: Strong Buy: 8, Buy: 26, Hold: 6, Sell: 2, Strong Sell: 1
 
@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| William Blair Backs SpaceX Stock After First Full Starship Recovery | Neutral | 2026-12-24 13:17 |
-| Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So  | Neutral | 2026-12-24 12:50 |
-| Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan | Neutral | 2026-12-24 12:06 |
-| SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst | Neutral | 2026-12-24 11:57 |
-| Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part | Neutral | 2026-12-24 11:56 |
+| Anthropic vs. SpaceX: Which Stock Is the Better Buy? | Neutral | 2026-12-25 05:03 |
+| Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per Davi | Neutral | 2026-12-25 03:50 |
+| ‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink L | Neutral | 2026-12-25 02:37 |
+| S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE,  | Neutral | 2026-12-24 17:48 |
+| Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spe | Neutral | 2026-12-24 16:24 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $155.15 | 63% upside to mean PT $252.23 |
+| Strong Buy | $155.15 | 64% upside to mean PT $254.10 |
 
-> **Consensus**: Mean PT: $252.23; Median PT: $235.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 
 ---
 

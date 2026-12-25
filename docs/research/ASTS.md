@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST S | Neutral | 2026-12-24 14:36 |
+| Starlink Mobile V2 Promises SoftBank Users “Native Calls, High-Speed Apps, Streaming.” Will Verizon  | Neutral | 2026-12-24 10:51 |
+| Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75? | Neutral | 2026-12-24 06:17 |
+| What Is Going On With AST SpaceMobile Stock Now? | Neutral | 2026-12-24 05:00 |
 | AST SpaceMobile: The Deal I Was Waiting For | Neutral | 2026-12-24 04:48 |
-| Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue? | Neutral | 2026-12-23 14:15 |
-| AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers | Neutral | 2026-12-23 13:35 |
-| Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s W | Neutral | 2026-12-23 12:53 |
-| Starship Could Fly “More Than 40” Times in 2027, per Sequoia’s Shaun Maguire. That Would Supercharge | Neutral | 2026-12-23 10:36 |
 
 ## Recent SEC Filings
 
