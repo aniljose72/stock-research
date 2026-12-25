@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money? | Neutral | 2026-12-25 07:38 |
-| SpaceX’s GPU “Payback Period Is So Short” Its Chips Pay for Themselves in a Year, per Travis Kalanic | Neutral | 2026-12-25 07:37 |
-| Anthropic vs. SpaceX: Which Stock Is the Better Buy? | Neutral | 2026-12-25 05:03 |
-| EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition C | Neutral | 2026-12-25 05:00 |
-| Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per Davi | Neutral | 2026-12-25 03:50 |
+| AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Goo | Neutral | 2026-12-25 09:36 |
+| Morgan Stanley drops strong verdict on SpaceX stock after milestone | Neutral | 2026-12-25 09:07 |
+| Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others. | Neutral | 2026-12-25 08:34 |
+| SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Co | Neutral | 2026-12-25 08:26 |
+| Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In | Neutral | 2026-12-25 08:22 |
 
 ## Recent SEC Filings
 
