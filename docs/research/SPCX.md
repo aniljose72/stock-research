@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Goo | Neutral | 2026-12-25 09:36 |
-| Morgan Stanley drops strong verdict on SpaceX stock after milestone | Neutral | 2026-12-25 09:07 |
-| Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others. | Neutral | 2026-12-25 08:34 |
-| SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Co | Neutral | 2026-12-25 08:26 |
-| Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In | Neutral | 2026-12-25 08:22 |
+| Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order | Neutral | 2026-12-25 12:20 |
+| The Best 4 Stocks to Own for 2027 That Aren't Nvidia | Neutral | 2026-12-25 12:03 |
+| SpaceX's $74 Billion AI Bet Is Only Phase One. Musk's Next Phase Is Even Bigger. | Neutral | 2026-12-25 12:00 |
+| Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices | Neutral | 2026-12-25 11:17 |
+| Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $ | Neutral | 2026-12-25 11:05 |
 
 ## Recent SEC Filings
 

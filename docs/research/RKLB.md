@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices | Neutral | 2026-12-25 11:17 |
+| Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here’s What It Means for a 65-Year-Old Wi | Neutral | 2026-12-25 10:07 |
 | Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money? | Neutral | 2026-12-25 07:38 |
 | Own Rocket Lab? It Doesn't Trade Like Lockheed | Neutral | 2026-12-24 11:05 |
 | What Would A Short Seller Say About Rocket Lab? | Neutral | 2026-12-24 09:25 |
-| 3 Space Stocks With More Than 50% Upside Heading Into 2027 | Neutral | 2026-12-24 07:05 |
-| Rocket Lab: Bail Out Before Impact | Neutral | 2026-12-24 06:36 |
 
 ## Recent SEC Filings
 
