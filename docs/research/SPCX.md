@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money? | Neutral | 2026-12-25 07:38 |
+| SpaceX’s GPU “Payback Period Is So Short” Its Chips Pay for Themselves in a Year, per Travis Kalanic | Neutral | 2026-12-25 07:37 |
 | Anthropic vs. SpaceX: Which Stock Is the Better Buy? | Neutral | 2026-12-25 05:03 |
+| EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition C | Neutral | 2026-12-25 05:00 |
 | Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per Davi | Neutral | 2026-12-25 03:50 |
-| ‘Fair and Non-Discriminatory’: India Defends Satellite Rules as Elon Musk’s SpaceX Awaits Starlink L | Neutral | 2026-12-25 02:37 |
-| S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE,  | Neutral | 2026-12-24 17:48 |
-| Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spe | Neutral | 2026-12-24 16:24 |
 
 ## Recent SEC Filings
 

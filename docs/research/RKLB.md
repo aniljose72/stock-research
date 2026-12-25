@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money? | Neutral | 2026-12-25 07:38 |
 | Own Rocket Lab? It Doesn't Trade Like Lockheed | Neutral | 2026-12-24 11:05 |
 | What Would A Short Seller Say About Rocket Lab? | Neutral | 2026-12-24 09:25 |
 | 3 Space Stocks With More Than 50% Upside Heading Into 2027 | Neutral | 2026-12-24 07:05 |
 | Rocket Lab: Bail Out Before Impact | Neutral | 2026-12-24 06:36 |
-| Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75? | Neutral | 2026-12-24 06:17 |
 
 ## Recent SEC Filings
 
