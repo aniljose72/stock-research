@@ -1,31 +1,31 @@
 ---
 title: "TSLA (Tesla) Analysis"
-date: 2026-11-19 15:30:21 UTC-05:00
+date: 2026-12-24 09:30:22 UTC-06:00
 categories: [Research]
 tags: [TSLA, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
+> **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $393.33 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $1554.7B
-- **P/E Ratio**: 414.03
-- **52-Week Range**: $297.38 - $498.83
-- **RSI**: 42.6
-- **SMA20/SMA50**: $381.74 / $381.61
-- **Bollinger Bands**: $327.68 - $435.80 (Width: 28.3%, %B: 0.607)
+- **Current Price**: $393.52 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $1555.5B
+- **P/E Ratio**: 432.44
+- **52-Week Range**: $297.38 - $469.40
+- **RSI**: 42.8
+- **SMA20/SMA50**: $385.50 / $382.97
+- **Bollinger Bands**: $333.63 - $437.36 (Width: 26.9%, %B: 0.577)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $406.91; Median PT: $430.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $407.37; Median PT: $430.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $406.91 (2026-11-19 15:30:21 UTC-05:00)
+- **Mean Target**: $407.37 (2026-12-24 09:30:22 UTC-06:00)
 - **High/Low**: $600.00 / $128.11
 - **Ratings**: Strong Buy: 6, Buy: 15, Hold: 23, Sell: 1, Strong Sell: 2
 
@@ -33,19 +33,19 @@ tags: [TSLA, Finance, Analysis]
 
 ## Technical Notes
 - RSI 43 - Neutral
-- BB: $327.68 - $435.80 (Width: 28.3%)
-- %B: 0.61 - Middle range
+- BB: $333.63 - $437.36 (Width: 26.9%)
+- %B: 0.58 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among  | Neutral | 2026-12-20 06:47 |
-| SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders W | Neutral | 2026-12-20 04:50 |
-| SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin. | Neutral | 2026-12-20 04:25 |
-| I Don't Trust This Tesla Rally (Technical Analysis) | Neutral | 2026-12-20 03:05 |
-| Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the | Neutral | 2026-12-20 02:01 |
+| Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesl | Neutral | 2026-12-27 06:45 |
+| Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Mu | Neutral | 2026-12-27 03:17 |
+| Uber: How It Can Still Win In A Robotaxis World (Rating Upgrade) | Neutral | 2026-12-27 01:23 |
+| Wall Street Week Ahead | Neutral | 2026-12-26 23:53 |
+| Tesla Stock And 2 China Exposed Shares Worth A Closer Look | Neutral | 2026-12-26 23:09 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [TSLA, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Hold | $393.33 | Near fair value (PT $406.91) |
+| Hold | $393.52 | Near fair value (PT $407.37) |
 
-> **Consensus**: Mean PT: $406.91; Median PT: $430.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $407.37; Median PT: $430.00; Analysts leaning bullish
 
 ---
 

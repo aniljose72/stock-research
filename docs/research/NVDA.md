@@ -1,51 +1,51 @@
 ---
 title: "NVDA (NVIDIA) Analysis"
-date: 2026-11-19 15:30:21 UTC-05:00
+date: 2026-12-24 09:30:22 UTC-06:00
 categories: [Research]
 tags: [NVDA, Finance, Analysis]
 ---
 
-> **Created at**: 2026-11-19 15:30:21 UTC-05:00 (US Central Time)
+> **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $141.22 (2026-11-19 15:30:21 UTC-05:00)
-- **Market Cap**: $3389.3B
-- **P/E Ratio**: 14.80
+- **Current Price**: $141.83 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $3403.9B
+- **P/E Ratio**: 15.23
 - **52-Week Range**: $118.25 - $243.37
-- **RSI**: 42.4
-- **SMA20/SMA50**: $139.31 / $173.92
-- **Bollinger Bands**: $112.18 - $166.43 (Width: 39.0%, %B: 0.535)
+- **RSI**: 52.3
+- **SMA20/SMA50**: $137.54 / $167.02
+- **Bollinger Bands**: $115.66 - $159.43 (Width: 31.8%, %B: 0.598)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
 - **Bull Case**: Monitor news flow
 - **Bear Case**: Monitor risk factors
-- **Consensus**: Mean PT: $231.21; Median PT: $230.00; Analysts leaning bullish
+- **Consensus**: Mean PT: $233.39; Median PT: $230.00; Analysts leaning bullish
 
 ---
 
 ## Analyst Targets
-- **Mean Target**: $231.21 (2026-11-19 15:30:21 UTC-05:00)
-- **High/Low**: $350.00 / $135.00
+- **Mean Target**: $233.39 (2026-12-24 09:30:22 UTC-06:00)
+- **High/Low**: $360.00 / $135.00
 - **Ratings**: Strong Buy: 11, Buy: 40, Hold: 12, Sell: 2, Strong Sell: 0
 
 ---
 
 ## Technical Notes
-- RSI 42 - Neutral
-- BB: $112.18 - $166.43 (Width: 39.0%)
-- %B: 0.54 - Middle range
+- RSI 52 - Neutral
+- BB: $115.66 - $159.43 (Width: 31.8%)
+- %B: 0.60 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win | Neutral | 2026-12-20 07:50 |
-| Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It. | Neutral | 2026-12-20 07:35 |
-| Should China Chip Sales Optimism Require Action From Ultra Clean Holdings Stock Investors? | Neutral | 2026-12-20 07:07 |
-| Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among  | Neutral | 2026-12-20 06:47 |
-| Should You Invest $1,000 in BWX Technologies Right Now? | Neutral | 2026-12-20 06:07 |
+| 1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now | Neutral | 2026-12-27 07:22 |
+| Prediction: This Overlooked Growth Stock Will Double by the End of 2027 | Neutral | 2026-12-27 06:55 |
+| 3 Top Stocks to Buy in 2027 and Hold for Decades | Neutral | 2026-12-27 06:41 |
+| Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 | Neutral | 2026-12-27 06:41 |
+| SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund | Neutral | 2026-12-27 06:07 |
 
 ## Recent SEC Filings
 
@@ -59,9 +59,9 @@ tags: [NVDA, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $141.22 | 64% upside to mean PT $231.21 |
+| Strong Buy | $141.83 | 65% upside to mean PT $233.39 |
 
-> **Consensus**: Mean PT: $231.21; Median PT: $230.00; Analysts leaning bullish
+> **Consensus**: Mean PT: $233.39; Median PT: $230.00; Analysts leaning bullish
 
 ---
 
