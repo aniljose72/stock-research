@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $153.54 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2085.2B
-- **P/E Ratio**: 667.57
+- **Current Price**: $154.47 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2097.9B
+- **P/E Ratio**: 671.61
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 81.7
-- **SMA20/SMA50**: $144.34 / $141.68
-- **Bollinger Bands**: $127.76 - $160.92 (Width: 23.0%, %B: 0.777)
+- **RSI**: 83.6
+- **SMA20/SMA50**: $144.39 / $141.70
+- **Bollinger Bands**: $127.70 - $161.08 (Width: 23.1%, %B: 0.802)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 82 - Overbought
-- BB: $127.76 - $160.92 (Width: 23.0%)
-- %B: 0.78 - Middle range
+- RSI 84 - Overbought
+- BB: $127.70 - $161.08 (Width: 23.1%)
+- %B: 0.80 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Closes 2026 at “100% Mission Success” With a Record 26 Electron Launches. Now Neutron Has | Neutral | 2026-12-28 07:20 |
-| Elon Musk Expands SpaceX's $2.8 Billion Stock Giveaway to Millions More American Children | Neutral | 2026-12-28 07:15 |
-| Jefferies says this company will be the backbone of the 2027 AI ecosystem | Neutral | 2026-12-28 06:49 |
-| Ericsson CEO Reportedly Calls For Telecom Consolidation In Europe To Take On SpaceX’s Starlink – ‘Eu | Neutral | 2026-12-28 06:45 |
-| Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute | Neutral | 2026-12-28 06:43 |
+| Rocket Lab Enters 2027 With a Big Advantage | Neutral | 2026-12-28 09:53 |
+| SpaceX vs. Rocket Lab: Which Space Stock to Buy for 2027? | Neutral | 2026-12-28 09:43 |
+| Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to | Neutral | 2026-12-28 09:38 |
+| Musk Says the Rest of Telecom Will Lag SpaceX’s Growth. Even Ericsson’s CEO Seems to Agree | Neutral | 2026-12-28 09:28 |
+| Musk: Grok 1.8T Is “Meeting or Exceeding” Every Public AI Model at Chip Design. That’s a Threat to A | Neutral | 2026-12-28 09:27 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $153.54 | 65% upside to mean PT $254.10 |
+| Strong Buy | $154.47 | 65% upside to mean PT $254.10 |
 
 > **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 
