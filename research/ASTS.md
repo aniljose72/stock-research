@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You' | Neutral | 2026-12-27 15:05 |
+| AST SpaceMobile: This Is Not A Golden Buying Opportunity | Neutral | 2026-12-27 05:30 |
 | Benzinga Bulls and Bears: Anthropic, Intel, KB Home | Neutral | 2026-12-26 03:00 |
 | Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices | Neutral | 2026-12-25 11:17 |
 | AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Goo | Neutral | 2026-12-25 09:36 |
-| AT&T (T) Stock Looks Like A Bargain On Earnings | Neutral | 2026-12-25 09:08 |
-| Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST S | Neutral | 2026-12-24 14:36 |
 
 ## Recent SEC Filings
 

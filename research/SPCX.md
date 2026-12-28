@@ -41,11 +41,11 @@ tags: [SPCX, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| 1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now | Neutral | 2026-12-27 07:22 |
-| SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Stree | Neutral | 2026-12-27 04:13 |
-| SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy | Neutral | 2026-12-27 03:30 |
-| SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out | Neutral | 2026-12-27 01:17 |
-| The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year | Neutral | 2026-12-27 00:40 |
+| Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts | Neutral | 2026-12-28 05:53 |
+| Anterix Grows Its Spectrum Deal Pipeline to 16 | Neutral | 2026-12-28 05:41 |
+| Elon Musk, Jensen Huang, Hollywood and big pharma — these were 2026’s surprise winners and losers in | Neutral | 2026-12-28 05:00 |
+| Elon Musk Says 2 SpaceX Shares Are Coming ‘As Soon as Possible’ to Every Child Who Missed the First  | Neutral | 2026-12-28 04:43 |
+| Market Chatter: Ericsson's Narvinger Sees Need for Telecom Consolidation Amid Starlink Threat | Neutral | 2026-12-28 03:08 |
 
 ## Recent SEC Filings
 

@@ -41,11 +41,11 @@ tags: [RKLB, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| The 4 Best Stocks to Buy for 2027 With $200 in Holiday Cash | Neutral | 2026-12-26 18:28 |
-| MarketBeat Week in Review - 12/21 - 12/25 | Neutral | 2026-12-26 06:00 |
-| Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices | Neutral | 2026-12-25 11:17 |
-| Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here’s What It Means for a 65-Year-Old Wi | Neutral | 2026-12-25 10:07 |
-| Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money? | Neutral | 2026-12-25 07:38 |
+| Rocket Lab Eyes Bigger 2027 After Record Electron Year | Neutral | 2026-12-28 06:08 |
+| Rocket Lab Enters 2027 With Over 100 Launches in Backlog | Neutral | 2026-12-28 05:11 |
+| Prediction: These 4 Growth Stocks Will Double or More Between 2027 and 2030 | Neutral | 2026-12-28 04:12 |
+| RKLB Stock Heads For December Win — Rocket Lab Seals 2026 With Record 26 Electron Launches, Retail S | Neutral | 2026-12-28 00:38 |
+| Rocket Lab Just Closed Its $8 Billion Iridium Deal. Here's What the Combined Company Earns -- and Wh | Neutral | 2026-12-27 17:20 |
 
 ## Recent SEC Filings
 
