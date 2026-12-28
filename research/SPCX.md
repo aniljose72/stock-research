@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $155.15 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2107.1B
-- **P/E Ratio**: 674.57
+- **Current Price**: $153.54 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2085.2B
+- **P/E Ratio**: 667.57
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 77.5
-- **SMA20/SMA50**: $143.35 / $141.58
-- **Bollinger Bands**: $126.70 - $160.00 (Width: 23.2%, %B: 0.854)
+- **RSI**: 81.7
+- **SMA20/SMA50**: $144.34 / $141.68
+- **Bollinger Bands**: $127.76 - $160.92 (Width: 23.0%, %B: 0.777)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 78 - Overbought
-- BB: $126.70 - $160.00 (Width: 23.2%)
-- %B: 0.85 - Near upper band
+- RSI 82 - Overbought
+- BB: $127.76 - $160.92 (Width: 23.0%)
+- %B: 0.78 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts | Neutral | 2026-12-28 05:53 |
-| Anterix Grows Its Spectrum Deal Pipeline to 16 | Neutral | 2026-12-28 05:41 |
-| Elon Musk, Jensen Huang, Hollywood and big pharma — these were 2026’s surprise winners and losers in | Neutral | 2026-12-28 05:00 |
-| Elon Musk Says 2 SpaceX Shares Are Coming ‘As Soon as Possible’ to Every Child Who Missed the First  | Neutral | 2026-12-28 04:43 |
-| Market Chatter: Ericsson's Narvinger Sees Need for Telecom Consolidation Amid Starlink Threat | Neutral | 2026-12-28 03:08 |
+| Rocket Lab Closes 2026 at “100% Mission Success” With a Record 26 Electron Launches. Now Neutron Has | Neutral | 2026-12-28 07:20 |
+| Elon Musk Expands SpaceX's $2.8 Billion Stock Giveaway to Millions More American Children | Neutral | 2026-12-28 07:15 |
+| Jefferies says this company will be the backbone of the 2027 AI ecosystem | Neutral | 2026-12-28 06:49 |
+| Ericsson CEO Reportedly Calls For Telecom Consolidation In Europe To Take On SpaceX’s Starlink – ‘Eu | Neutral | 2026-12-28 06:45 |
+| Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute | Neutral | 2026-12-28 06:43 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $155.15 | 64% upside to mean PT $254.10 |
+| Strong Buy | $153.54 | 65% upside to mean PT $254.10 |
 
 > **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 

@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.44 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $38.0B
+- **Current Price**: $54.43 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $36.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 51.0
-- **SMA20/SMA50**: $56.79 / $55.24
-- **Bollinger Bands**: $52.09 - $61.48 (Width: 16.5%, %B: 0.463)
+- **RSI**: 49.9
+- **SMA20/SMA50**: $56.97 / $55.22
+- **Bollinger Bands**: $53.00 - $60.93 (Width: 13.9%, %B: 0.180)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 51 - Neutral
-- BB: $52.09 - $61.48 (Width: 16.5%)
-- %B: 0.46 - Middle range
+- RSI 50 - Neutral
+- BB: $53.00 - $60.93 (Width: 13.9%)
+- %B: 0.18 - Near lower band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Eyes Bigger 2027 After Record Electron Year | Neutral | 2026-12-28 06:08 |
-| Rocket Lab Enters 2027 With Over 100 Launches in Backlog | Neutral | 2026-12-28 05:11 |
-| Prediction: These 4 Growth Stocks Will Double or More Between 2027 and 2030 | Neutral | 2026-12-28 04:12 |
-| RKLB Stock Heads For December Win — Rocket Lab Seals 2026 With Record 26 Electron Launches, Retail S | Neutral | 2026-12-28 00:38 |
-| Rocket Lab Just Closed Its $8 Billion Iridium Deal. Here's What the Combined Company Earns -- and Wh | Neutral | 2026-12-27 17:20 |
+| Here's the Rocket Lab Stock Price I'd Expect in Late 2029 If Neutron Flies Regularly, and If It Does | Neutral | 2026-12-28 07:44 |
+| Buy Rocket Lab Near $56: Peter Beck’s Launch Cadence Makes a Patient 2-Year Hold Easier to Defend | Neutral | 2026-12-28 07:31 |
+| Rocket Lab Closes 2026 at “100% Mission Success” With a Record 26 Electron Launches. Now Neutron Has | Neutral | 2026-12-28 07:20 |
+| Which Rocket Lab ETF Best Fits Its Record Launch Year? | Neutral | 2026-12-28 07:07 |
+| Rocket Lab Stock Is 62% Off Its High With $3.6 Billion of Backlog. Time to Buy? | Neutral | 2026-12-28 06:32 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.44 | 59% upside to mean PT $89.77 |
+| Strong Buy | $54.43 | 65% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 
