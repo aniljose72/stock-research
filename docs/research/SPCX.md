@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $154.47 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2097.9B
-- **P/E Ratio**: 671.61
+- **Current Price**: $154.57 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2099.5B
+- **P/E Ratio**: 672.13
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 83.6
-- **SMA20/SMA50**: $144.39 / $141.70
-- **Bollinger Bands**: $127.70 - $161.08 (Width: 23.1%, %B: 0.802)
+- **RSI**: 83.9
+- **SMA20/SMA50**: $144.40 / $141.70
+- **Bollinger Bands**: $127.69 - $161.10 (Width: 23.1%, %B: 0.805)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 84 - Overbought
-- BB: $127.70 - $161.08 (Width: 23.1%)
-- %B: 0.80 - Near upper band
+- BB: $127.69 - $161.10 (Width: 23.1%)
+- %B: 0.81 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Enters 2027 With a Big Advantage | Neutral | 2026-12-28 09:53 |
-| SpaceX vs. Rocket Lab: Which Space Stock to Buy for 2027? | Neutral | 2026-12-28 09:43 |
-| Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to | Neutral | 2026-12-28 09:38 |
-| Musk Says the Rest of Telecom Will Lag SpaceX’s Growth. Even Ericsson’s CEO Seems to Agree | Neutral | 2026-12-28 09:28 |
-| Musk: Grok 1.8T Is “Meeting or Exceeding” Every Public AI Model at Chip Design. That’s a Threat to A | Neutral | 2026-12-28 09:27 |
+| Amazon Has 285 Ways to Get to Orbit | Neutral | 2026-12-28 13:05 |
+| Elon Musk Says Starlink Capturing 51% of Global Internet Is ‘Quite Likely,’ Sees Rest of Industry Gr | Neutral | 2026-12-28 13:00 |
+| Odds of Elon Musk Launching Grok 4.8 Tuesday Surge From 5% to 81% After ‘Leak’ on X | Neutral | 2026-12-28 12:57 |
+| Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Ca | Neutral | 2026-12-28 12:53 |
+| Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Bil | Neutral | 2026-12-28 12:50 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $154.47 | 65% upside to mean PT $254.10 |
+| Strong Buy | $154.57 | 64% upside to mean PT $254.10 |
 
 > **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 
