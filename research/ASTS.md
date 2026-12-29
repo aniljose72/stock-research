@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $26.57 (2026-12-24 09:30:22 UTC-06:00)
+- **Current Price**: $26.50 (2026-12-24 09:30:22 UTC-06:00)
 - **Market Cap**: $10.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 49.2
-- **SMA20/SMA50**: $27.29 / $31.51
-- **Bollinger Bands**: $21.91 - $32.67 (Width: 39.4%, %B: 0.433)
+- **RSI**: 49.1
+- **SMA20/SMA50**: $27.29 / $31.50
+- **Bollinger Bands**: $21.91 - $32.67 (Width: 39.5%, %B: 0.427)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,7 +33,7 @@ tags: [ASTS, Finance, Analysis]
 
 ## Technical Notes
 - RSI 49 - Neutral
-- BB: $21.91 - $32.67 (Width: 39.4%)
+- BB: $21.91 - $32.67 (Width: 39.5%)
 - %B: 0.43 - Middle range
 - SMA20 < SMA50 (Bearish)
 
@@ -41,11 +41,11 @@ tags: [ASTS, Finance, Analysis]
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You' | Neutral | 2026-12-27 15:05 |
-| AST SpaceMobile: This Is Not A Golden Buying Opportunity | Neutral | 2026-12-27 05:30 |
-| Benzinga Bulls and Bears: Anthropic, Intel, KB Home | Neutral | 2026-12-26 03:00 |
-| Rocket Lab Closed Early and Still Bleeds—Why I Can’t Stop Buying a SpaceX Rival at Fire-Sale Prices | Neutral | 2026-12-25 11:17 |
-| AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Goo | Neutral | 2026-12-25 09:36 |
+| 6 Space Stocks, Ranked From Best to Worst for 2027 | Neutral | 2026-12-28 20:20 |
+| Hennessy Sees AST SpaceMobile’s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Ti | Neutral | 2026-12-28 14:14 |
+| Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Ca | Neutral | 2026-12-28 12:53 |
+| AST SpaceMobile Has The Carriers, Not Yet The Satellites | Neutral | 2026-12-28 10:35 |
+| Musk: “Starship Will Be Absurdly Off-Scale” in Tonnage to Orbit. So Where Does That Leave Rocket Lab | Neutral | 2026-12-28 10:06 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $26.57 | 101% upside to mean PT $53.32 |
+| Strong Buy | $26.50 | 101% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 

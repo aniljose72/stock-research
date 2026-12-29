@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $54.31 (2026-12-24 09:30:22 UTC-06:00)
+- **Current Price**: $54.20 (2026-12-24 09:30:22 UTC-06:00)
 - **Market Cap**: $36.5B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 49.7
-- **SMA20/SMA50**: $56.96 / $55.22
-- **Bollinger Bands**: $52.98 - $60.94 (Width: 14.0%, %B: 0.167)
+- **RSI**: 49.5
+- **SMA20/SMA50**: $56.95 / $55.22
+- **Bollinger Bands**: $52.96 - $60.95 (Width: 14.0%, %B: 0.156)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,18 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 50 - Neutral
-- BB: $52.98 - $60.94 (Width: 14.0%)
-- %B: 0.17 - Near lower band
+- BB: $52.96 - $60.95 (Width: 14.0%)
+- %B: 0.16 - Near lower band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Ca | Neutral | 2026-12-28 12:53 |
-| Rocket Lab Is No Longer Just a Rocket Company. This Is How Much of Its Revenue Now Comes From Iridiu | Neutral | 2026-12-28 12:20 |
-| ‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX S | Neutral | 2026-12-28 11:51 |
-| Musk: “Starship Will Be Absurdly Off-Scale” in Tonnage to Orbit. So Where Does That Leave Rocket Lab | Neutral | 2026-12-28 10:06 |
-| Rocket Lab Enters 2027 With a Big Advantage | Neutral | 2026-12-28 09:53 |
+|  | Neutral | Recent |
+| SEC Filing: 40-APP/A | Neutral | 2019-09-10 |
+| SEC Filing: 40-APP/A | Neutral | 2019-06-03 |
+| SEC Filing: 40-APP | Neutral | 2018-10-24 |
 
 ## Recent SEC Filings
 
@@ -59,7 +58,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $54.31 | 65% upside to mean PT $89.77 |
+| Strong Buy | $54.20 | 66% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 
