@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $56.27 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $37.9B
+- **Current Price**: $54.29 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $36.5B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 48.3
-- **SMA20/SMA50**: $57.05 / $55.33
-- **Bollinger Bands**: $53.24 - $60.86 (Width: 13.4%, %B: 0.397)
+- **RSI**: 44.1
+- **SMA20/SMA50**: $56.96 / $55.29
+- **Bollinger Bands**: $52.96 - $60.95 (Width: 14.0%, %B: 0.166)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 48 - Neutral
-- BB: $53.24 - $60.86 (Width: 13.4%)
-- %B: 0.40 - Middle range
+- RSI 44 - Neutral
+- BB: $52.96 - $60.95 (Width: 14.0%)
+- %B: 0.17 - Near lower band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Rocket Lab's Real Risk Is The Price You Pay | Neutral | 2026-12-29 09:20 |
+| Jim Cramer’s Trust Bought SpaceX This Week, Calling It ‘Small but to Build.’ The Stock Has Gained 15 | Neutral | 2026-12-29 08:51 |
 | US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws | Neutral | 2026-12-29 07:07 |
 | If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027 | Neutral | 2026-12-29 06:31 |
 | Can RKLB's Iridium Acquisition Transform Its Satellite Services? | Neutral | 2026-12-29 05:55 |
-| What Is Going on With Rocket Lab Stock on Tuesday? | Neutral | 2026-12-29 04:40 |
-| 6 Space Stocks, Ranked From Best to Worst for 2027 | Neutral | 2026-12-28 20:20 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $56.27 | 60% upside to mean PT $89.77 |
+| Strong Buy | $54.29 | 65% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 

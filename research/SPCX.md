@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $157.34 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2136.2B
-- **P/E Ratio**: 683.87
+- **Current Price**: $157.95 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2145.1B
+- **P/E Ratio**: 686.74
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 81.8
-- **SMA20/SMA50**: $145.36 / $141.92
-- **Bollinger Bands**: $128.01 - $162.71 (Width: 23.9%, %B: 0.845)
+- **RSI**: 82.1
+- **SMA20/SMA50**: $145.39 / $141.94
+- **Bollinger Bands**: $127.95 - $162.84 (Width: 24.0%, %B: 0.860)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [SPCX, Finance, Analysis]
 
 ## Technical Notes
 - RSI 82 - Overbought
-- BB: $128.01 - $162.71 (Width: 23.9%)
-- %B: 0.84 - Near upper band
+- BB: $127.95 - $162.84 (Width: 24.0%)
+- %B: 0.86 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge | Neutral | 2026-12-29 06:58 |
-| Space Launch Shortage Will Peak In 2028 And 2029, Says Space Capital’s Chad Anderson — ‘But It’s Tem | Neutral | 2026-12-29 06:51 |
-| Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips | Neutral | 2026-12-29 06:36 |
-| Musk: “The Only Thing That Matters Is Calendar Efficiency” in AI Training. That’s Good News for Nvid | Neutral | 2026-12-29 06:20 |
-| SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That. | Neutral | 2026-12-29 06:05 |
+| Is SpaceX Stock a Buy Near $150? Here's My Honest Answer. | Neutral | 2026-12-29 09:35 |
+| Musk's Tesla and SpaceX see $1.2B paper loss on Bitcoin in 2026 | Neutral | 2026-12-29 09:30 |
+| Should You Forget SpaceX and Buy This Other IPO Stock Instead? | Neutral | 2026-12-29 09:11 |
+| The Fed could become the biggest risk to the stock market in 2027 | Neutral | 2026-12-29 09:05 |
+| Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race? | Neutral | 2026-12-29 09:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $157.34 | 61% upside to mean PT $254.10 |
+| Strong Buy | $157.95 | 61% upside to mean PT $254.10 |
 
 > **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 
