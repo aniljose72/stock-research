@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $154.47 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2097.9B
-- **P/E Ratio**: 671.61
+- **Current Price**: $157.34 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2136.2B
+- **P/E Ratio**: 683.87
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 83.7
-- **SMA20/SMA50**: $144.39 / $141.70
-- **Bollinger Bands**: $127.70 - $161.08 (Width: 23.1%, %B: 0.802)
+- **RSI**: 81.8
+- **SMA20/SMA50**: $145.36 / $141.92
+- **Bollinger Bands**: $128.01 - $162.71 (Width: 23.9%, %B: 0.845)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 84 - Overbought
-- BB: $127.70 - $161.08 (Width: 23.1%)
-- %B: 0.80 - Near upper band
+- RSI 82 - Overbought
+- BB: $128.01 - $162.71 (Width: 23.9%)
+- %B: 0.84 - Near upper band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Hiltzik: Who profits the most from Musk's donation of SpaceX shares to Trump Accounts? Musk and Spac | Neutral | 2026-12-29 05:00 |
-| Alphabet Has “Never Been This Cheap.” Its Cloud and TPU Growth Make That Hard to Justify | Neutral | 2026-12-29 04:50 |
-| Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 | Neutral | 2026-12-29 02:20 |
-| “Take the Capital” When It’s Available, Says Goldman’s CEO. SpaceX Needs It for a Reported $250 Bill | Neutral | 2026-12-29 00:42 |
-| Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why | Neutral | 2026-12-28 23:20 |
+| Salesforce CEO Marc Benioff unfollows everyone on X except Elon Musk in dramatic social media purge | Neutral | 2026-12-29 06:58 |
+| Space Launch Shortage Will Peak In 2028 And 2029, Says Space Capital’s Chad Anderson — ‘But It’s Tem | Neutral | 2026-12-29 06:51 |
+| Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips | Neutral | 2026-12-29 06:36 |
+| Musk: “The Only Thing That Matters Is Calendar Efficiency” in AI Training. That’s Good News for Nvid | Neutral | 2026-12-29 06:20 |
+| SpaceX Is Worth $2.1 Trillion. Here's What Has to Go Right in 2027 to Justify That. | Neutral | 2026-12-29 06:05 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $154.47 | 65% upside to mean PT $254.10 |
+| Strong Buy | $157.34 | 61% upside to mean PT $254.10 |
 
 > **Consensus**: Mean PT: $254.10; Median PT: $242.50; Analysts leaning bullish
 
