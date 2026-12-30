@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $26.57 (2026-12-24 09:30:22 UTC-06:00)
+- **Current Price**: $26.47 (2026-12-24 09:30:22 UTC-06:00)
 - **Market Cap**: $10.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 48.5
-- **SMA20/SMA50**: $27.19 / $31.22
-- **Bollinger Bands**: $21.83 - $32.54 (Width: 39.4%, %B: 0.442)
+- **RSI**: 48.3
+- **SMA20/SMA50**: $27.18 / $31.22
+- **Bollinger Bands**: $21.83 - $32.54 (Width: 39.4%, %B: 0.433)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -34,18 +34,18 @@ tags: [ASTS, Finance, Analysis]
 ## Technical Notes
 - RSI 48 - Neutral
 - BB: $21.83 - $32.54 (Width: 39.4%)
-- %B: 0.44 - Middle range
+- %B: 0.43 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| AST SpaceMobile Stock Has Plunged 80% From Its 2026 High — But Why Steve Grasso Is Buying Despite Sp | Neutral | 2026-12-29 02:53 |
-| 6 Space Stocks, Ranked From Best to Worst for 2027 | Neutral | 2026-12-28 20:20 |
-| Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says Space | Neutral | 2026-12-28 19:33 |
-| Hennessy Sees AST SpaceMobile’s Government Business Alone at $2.4 Billion to $4.4 Billion a Year. Ti | Neutral | 2026-12-28 14:14 |
-| Rocket Lab Is Down 23% This Year Even After Winning FCC Approval for Its $8 Billion Iridium Deal. Ca | Neutral | 2026-12-28 12:53 |
+| Kratos vs Rocket Lab: how the two space stocks compare | Neutral | 2026-12-29 15:10 |
+| Musk: No Rival Is Building for Mars, So “Their Goals Are Simply Too Low.” Is Rocket Lab Aiming Too S | Neutral | 2026-12-29 13:46 |
+| Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones? | Neutral | 2026-12-29 12:06 |
+| Jim Cramer’s Trust Bought SpaceX This Week, Calling It ‘Small but to Build.’ The Stock Has Gained 15 | Neutral | 2026-12-29 08:51 |
+| Can Viasat Capitalize on Rising Demand for Defense Connectivity? | Neutral | 2026-12-29 08:42 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $26.57 | 101% upside to mean PT $53.32 |
+| Strong Buy | $26.47 | 101% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 
