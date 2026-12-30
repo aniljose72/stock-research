@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $149.23 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2026.7B
-- **P/E Ratio**: 648.83
+- **Current Price**: $149.89 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2035.7B
+- **P/E Ratio**: 651.70
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 66.3
-- **SMA20/SMA50**: $145.81 / $141.89
-- **Bollinger Bands**: $129.14 - $162.47 (Width: 22.9%, %B: 0.603)
+- **RSI**: 67.5
+- **SMA20/SMA50**: $145.84 / $141.90
+- **Bollinger Bands**: $129.14 - $162.54 (Width: 22.9%, %B: 0.621)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 66 - Neutral
-- BB: $129.14 - $162.47 (Width: 22.9%)
-- %B: 0.60 - Middle range
+- RSI 68 - Neutral
+- BB: $129.14 - $162.54 (Width: 22.9%)
+- %B: 0.62 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla is headed for its biggest annual stock decline since 2022 | Neutral | 2026-12-30 09:32 |
-| Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow | Neutral | 2026-12-30 09:08 |
-| Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water | Neutral | 2026-12-30 09:05 |
-| 4 Million More Children Are Getting Free SpaceX Stock Today. Here’s What It Could Be Worth When They | Neutral | 2026-12-30 09:02 |
-| 2026’s Wildest AI Market Moments: The Biggest IPO Ever, Jensen Huang’s Comeback, Midterm Rout | Neutral | 2026-12-30 09:00 |
+| Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped | Neutral | 2026-12-30 13:52 |
+| Elon Musk's SpaceX Reportedly Got Caught Using Claude to Make Grok Smarter. He Denies It. | Neutral | 2026-12-30 13:48 |
+| Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027 | Neutral | 2026-12-30 13:47 |
+| Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim C | Neutral | 2026-12-30 13:12 |
+| Why Elon Musk's fanbase may be the key to winning the AI race | Neutral | 2026-12-30 13:00 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $149.23 | 69% upside to mean PT $251.71 |
+| Strong Buy | $149.89 | 68% upside to mean PT $251.71 |
 
 > **Consensus**: Mean PT: $251.71; Median PT: $235.00; Analysts leaning bullish
 

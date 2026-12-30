@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $52.41 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $35.3B
+- **Current Price**: $52.86 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $35.6B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 38.7
-- **SMA20/SMA50**: $56.64 / $55.30
-- **Bollinger Bands**: $52.13 - $61.14 (Width: 15.9%, %B: 0.031)
+- **RSI**: 39.4
+- **SMA20/SMA50**: $56.66 / $55.30
+- **Bollinger Bands**: $52.24 - $61.08 (Width: 15.6%, %B: 0.071)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -33,19 +33,19 @@ tags: [RKLB, Finance, Analysis]
 
 ## Technical Notes
 - RSI 39 - Neutral
-- BB: $52.13 - $61.14 (Width: 15.9%)
-- %B: 0.03 - Near lower band
+- BB: $52.24 - $61.08 (Width: 15.6%)
+- %B: 0.07 - Near lower band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Rocket Lab Flew 26 Flawless Missions and Still Sank—The Quiet Reason I’m Still Buying | Neutral | 2026-12-30 09:38 |
-| 3 Space Stocks Retail Investors Are Watching As Launch Demand Builds | Neutral | 2026-12-30 09:11 |
-| Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to  | Neutral | 2026-12-30 07:27 |
-| Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction | Neutral | 2026-12-30 06:17 |
-| A $40 Billion Hedge Fund Has 55% of Its Stock Portfolio in SpaceX. Its Next-Biggest Holding Is Just  | Neutral | 2026-12-30 05:36 |
+| The Final Frontier: Bank of America Says Buy These 2 Space Stocks | Neutral | 2026-12-30 13:15 |
+| Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim C | Neutral | 2026-12-30 13:12 |
+| Rocket Lab Is Up Nearly 10-Fold Since 2023. Too Late to Buy? | Neutral | 2026-12-30 12:50 |
+| Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Repor | Neutral | 2026-12-30 10:57 |
+| AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Tak | Neutral | 2026-12-30 10:54 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $52.41 | 71% upside to mean PT $89.77 |
+| Strong Buy | $52.86 | 70% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 
