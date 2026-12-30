@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $25.09 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $10.1B
+- **Current Price**: $24.44 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $9.8B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 45.7
-- **SMA20/SMA50**: $26.96 / $30.88
-- **Bollinger Bands**: $21.65 - $32.27 (Width: 39.4%, %B: 0.324)
+- **RSI**: 44.4
+- **SMA20/SMA50**: $26.93 / $30.87
+- **Bollinger Bands**: $21.56 - $32.30 (Width: 39.9%, %B: 0.268)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,9 +32,9 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 46 - Neutral
-- BB: $21.65 - $32.27 (Width: 39.4%)
-- %B: 0.32 - Middle range
+- RSI 44 - Neutral
+- BB: $21.56 - $32.30 (Width: 39.9%)
+- %B: 0.27 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $25.09 | 113% upside to mean PT $53.32 |
+| Strong Buy | $24.44 | 118% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 

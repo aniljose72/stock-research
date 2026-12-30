@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $153.58 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2085.8B
-- **P/E Ratio**: 667.74
+- **Current Price**: $149.23 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2026.7B
+- **P/E Ratio**: 648.83
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 75.8
-- **SMA20/SMA50**: $146.02 / $141.98
-- **Bollinger Bands**: $129.05 - $162.99 (Width: 23.2%, %B: 0.723)
+- **RSI**: 66.3
+- **SMA20/SMA50**: $145.81 / $141.89
+- **Bollinger Bands**: $129.14 - $162.47 (Width: 22.9%, %B: 0.603)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 76 - Overbought
-- BB: $129.05 - $162.99 (Width: 23.2%)
-- %B: 0.72 - Middle range
+- RSI 66 - Neutral
+- BB: $129.14 - $162.47 (Width: 22.9%)
+- %B: 0.60 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Elon Musk just revealed what makes Tesla and SpaceX different from other companies | Neutral | 2026-12-30 07:40 |
-| Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to  | Neutral | 2026-12-30 07:27 |
-| SpaceX Now Makes More From AI Than From Rockets and Starlink Combined | Neutral | 2026-12-30 07:07 |
-| SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Es | Neutral | 2026-12-30 07:06 |
-| Musk: SpaceX Has “Plenty of Excess Compute”; the Bottleneck Is NVLink and Ethernet. That’s Where Nvi | Neutral | 2026-12-30 07:06 |
+| Tesla is headed for its biggest annual stock decline since 2022 | Neutral | 2026-12-30 09:32 |
+| Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow | Neutral | 2026-12-30 09:08 |
+| Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water | Neutral | 2026-12-30 09:05 |
+| 4 Million More Children Are Getting Free SpaceX Stock Today. Here’s What It Could Be Worth When They | Neutral | 2026-12-30 09:02 |
+| 2026’s Wildest AI Market Moments: The Biggest IPO Ever, Jensen Huang’s Comeback, Midterm Rout | Neutral | 2026-12-30 09:00 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $153.58 | 64% upside to mean PT $251.71 |
+| Strong Buy | $149.23 | 69% upside to mean PT $251.71 |
 
 > **Consensus**: Mean PT: $251.71; Median PT: $235.00; Analysts leaning bullish
 
