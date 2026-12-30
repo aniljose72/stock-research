@@ -8,13 +8,13 @@ tags: [RKLB, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $53.67 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $36.1B
+- **Current Price**: $53.48 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $36.0B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $42.12 - $151.00
-- **RSI**: 43.0
-- **SMA20/SMA50**: $56.92 / $55.27
-- **Bollinger Bands**: $52.83 - $61.01 (Width: 14.4%, %B: 0.102)
+- **RSI**: 40.4
+- **SMA20/SMA50**: $56.69 / $55.32
+- **Bollinger Bands**: $52.37 - $61.01 (Width: 15.2%, %B: 0.129)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [RKLB, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 43 - Neutral
-- BB: $52.83 - $61.01 (Width: 14.4%)
-- %B: 0.10 - Near lower band
+- RSI 40 - Neutral
+- BB: $52.37 - $61.01 (Width: 15.2%)
+- %B: 0.13 - Near lower band
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to  | Neutral | 2026-12-30 07:27 |
+| Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction | Neutral | 2026-12-30 06:17 |
+| A $40 Billion Hedge Fund Has 55% of Its Stock Portfolio in SpaceX. Its Next-Biggest Holding Is Just  | Neutral | 2026-12-30 05:36 |
 | Rocket Lab: The Neutron-Iridium Combination Scenario | Neutral | 2026-12-29 22:39 |
 | Rocket Lab wraps record year with a massive test ahead | Neutral | 2026-12-29 18:00 |
-| Rocket Lab Fell Nearly Two-Thirds And Still Isn't Cheap | Neutral | 2026-12-29 15:44 |
-| Kratos vs Rocket Lab: how the two space stocks compare | Neutral | 2026-12-29 15:10 |
-| Rocket Lab Stock Jumps Nearly 4% After $8 Billion Iridium Deal Closes | Neutral | 2026-12-29 14:56 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [RKLB, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $53.67 | 67% upside to mean PT $89.77 |
+| Strong Buy | $53.48 | 68% upside to mean PT $89.77 |
 
 > **Consensus**: Mean PT: $89.77; Median PT: $95.00; Analysts leaning bullish
 

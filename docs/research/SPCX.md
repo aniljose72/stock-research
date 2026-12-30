@@ -8,13 +8,13 @@ tags: [SPCX, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $154.50 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $2098.3B
-- **P/E Ratio**: 671.74
+- **Current Price**: $153.58 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $2085.8B
+- **P/E Ratio**: 667.74
 - **52-Week Range**: $104.83 - $225.64
-- **RSI**: 80.2
-- **SMA20/SMA50**: $145.22 / $141.87
-- **Bollinger Bands**: $128.23 - $162.20 (Width: 23.4%, %B: 0.773)
+- **RSI**: 75.8
+- **SMA20/SMA50**: $146.02 / $141.98
+- **Bollinger Bands**: $129.05 - $162.99 (Width: 23.2%, %B: 0.723)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [SPCX, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 80 - Overbought
-- BB: $128.23 - $162.20 (Width: 23.4%)
-- %B: 0.77 - Middle range
+- RSI 76 - Overbought
+- BB: $129.05 - $162.99 (Width: 23.2%)
+- %B: 0.72 - Middle range
 - SMA20 > SMA50 (Bullish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
-| Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags | Neutral | 2026-12-30 05:06 |
-| Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall S | Neutral | 2026-12-30 04:52 |
-| Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks "Generational Companies." Nvidia  | Neutral | 2026-12-30 04:26 |
-| Elon Musk Holds a Surprising Advantage Over Amazon | Neutral | 2026-12-30 04:21 |
-| SpaceX Just Made History. The Stock Will Do This in 2027, According to Wall Street. | Neutral | 2026-12-30 04:18 |
+| Elon Musk just revealed what makes Tesla and SpaceX different from other companies | Neutral | 2026-12-30 07:40 |
+| Ackman’s 16-Stock Fortress vs. ARK’s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to  | Neutral | 2026-12-30 07:27 |
+| SpaceX Now Makes More From AI Than From Rockets and Starlink Combined | Neutral | 2026-12-30 07:07 |
+| SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Es | Neutral | 2026-12-30 07:06 |
+| Musk: SpaceX Has “Plenty of Excess Compute”; the Bottleneck Is NVLink and Ethernet. That’s Where Nvi | Neutral | 2026-12-30 07:06 |
 
 ## Recent SEC Filings
 
@@ -59,7 +59,7 @@ tags: [SPCX, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $154.50 | 63% upside to mean PT $251.71 |
+| Strong Buy | $153.58 | 64% upside to mean PT $251.71 |
 
 > **Consensus**: Mean PT: $251.71; Median PT: $235.00; Analysts leaning bullish
 

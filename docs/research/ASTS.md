@@ -8,13 +8,13 @@ tags: [ASTS, Finance, Analysis]
 > **Created at**: 2026-12-24 09:30:22 UTC-06:00 (US Central Time)
 
 ## Current Price & Key Metrics
-- **Current Price**: $26.47 (2026-12-24 09:30:22 UTC-06:00)
-- **Market Cap**: $10.6B
+- **Current Price**: $25.09 (2026-12-24 09:30:22 UTC-06:00)
+- **Market Cap**: $10.1B
 - **P/E Ratio**: N/A
 - **52-Week Range**: $21.74 - $133.86
-- **RSI**: 48.3
-- **SMA20/SMA50**: $27.18 / $31.22
-- **Bollinger Bands**: $21.83 - $32.54 (Width: 39.4%, %B: 0.433)
+- **RSI**: 45.7
+- **SMA20/SMA50**: $26.96 / $30.88
+- **Bollinger Bands**: $21.65 - $32.27 (Width: 39.4%, %B: 0.324)
 
 ## X/Twitter Sentiment & Key Discussions
 - **Estimated 24h Mentions**: 0
@@ -32,20 +32,20 @@ tags: [ASTS, Finance, Analysis]
 ---
 
 ## Technical Notes
-- RSI 48 - Neutral
-- BB: $21.83 - $32.54 (Width: 39.4%)
-- %B: 0.43 - Middle range
+- RSI 46 - Neutral
+- BB: $21.65 - $32.27 (Width: 39.4%)
+- %B: 0.32 - Middle range
 - SMA20 < SMA50 (Bearish)
 
 ## Key Catalysts
 
 | Event | Impact | Timeline |
 |-------|--------|----------|
+| AST SpaceMobile: Abandon Ship | Neutral | 2026-12-30 02:30 |
 | Kratos vs Rocket Lab: how the two space stocks compare | Neutral | 2026-12-29 15:10 |
 | Musk: No Rival Is Building for Mars, So “Their Goals Are Simply Too Low.” Is Rocket Lab Aiming Too S | Neutral | 2026-12-29 13:46 |
 | Why Is AST SpaceMobile (ASTS) Central To A New Push To End Dead Zones? | Neutral | 2026-12-29 12:06 |
 | Jim Cramer’s Trust Bought SpaceX This Week, Calling It ‘Small but to Build.’ The Stock Has Gained 15 | Neutral | 2026-12-29 08:51 |
-| Can Viasat Capitalize on Rising Demand for Defense Connectivity? | Neutral | 2026-12-29 08:42 |
 
 ## Recent SEC Filings
 
@@ -57,7 +57,7 @@ tags: [ASTS, Finance, Analysis]
 
 | Action | Price Range | Rationale |
 |--------|-------------|-----------|
-| Strong Buy | $26.47 | 101% upside to mean PT $53.32 |
+| Strong Buy | $25.09 | 113% upside to mean PT $53.32 |
 
 > **Consensus**: Mean PT: $53.32; Median PT: $44.00; Analysts leaning bullish
 
